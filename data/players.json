@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-11-28T18:42:44.744685+00:00",
+    "updated_at": "2026-11-28T19:03:26.526068+00:00",
     "players": [
       {
         "number": "1",
@@ -1418,6 +1418,26 @@
         "fta": "16",
         "game_log": [
           {
+            "date": "2026-11-28",
+            "opp": "静岡",
+            "ha": "A",
+            "wl": "L",
+            "start": false,
+            "pts": "0",
+            "fgm": "0",
+            "fga": "0",
+            "tpm": "0",
+            "tpa": "0",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "0",
+            "ast": "0",
+            "stl": "0",
+            "blk": "0",
+            "tov": "0",
+            "eff": "0"
+          },
+          {
             "date": "2026-11-21",
             "opp": "新潟",
             "ha": "H",
@@ -1500,27 +1520,6 @@
             "blk": "0",
             "tov": "2",
             "eff": "-7"
-          },
-          {
-            "date": "2026-11-01",
-            "opp": "岐阜",
-            "ha": "A",
-            "wl": "W",
-            "start": false,
-            "min": "17:42",
-            "pts": "0",
-            "fgm": "0",
-            "fga": "2",
-            "tpm": "0",
-            "tpa": "2",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "1",
-            "ast": "4",
-            "stl": "0",
-            "blk": "0",
-            "tov": "2",
-            "eff": "1"
           }
         ],
         "career": {
@@ -2351,7 +2350,7 @@
       ],
       "51000579": [
         "https://www.fukuiblowinds.com/v=1790296126/files/user/common/10_Khishigbaar_2026-27_HP.jpg",
-        "ヒシグバータル・オーギル"
+        "ヒシグバータル オーギル"
       ],
       "51000471": [
         "https://www.fukuiblowinds.com/v=1790296327/files/user/common/11_Naito_2026-27_HP.jpg",
@@ -3368,6 +3367,26 @@
         },
         "log": [
           {
+            "date": "2026-11-28",
+            "opp": "静岡",
+            "ha": "A",
+            "wl": "L",
+            "start": false,
+            "pts": "0",
+            "fgm": "0",
+            "fga": "0",
+            "tpm": "0",
+            "tpa": "0",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "0",
+            "ast": "0",
+            "stl": "0",
+            "blk": "0",
+            "tov": "0",
+            "eff": "0"
+          },
+          {
             "date": "2026-11-21",
             "opp": "新潟",
             "ha": "H",
@@ -3450,27 +3469,6 @@
             "blk": "0",
             "tov": "2",
             "eff": "-7"
-          },
-          {
-            "date": "2026-11-01",
-            "opp": "岐阜",
-            "ha": "A",
-            "wl": "W",
-            "start": false,
-            "min": "17:42",
-            "pts": "0",
-            "fgm": "0",
-            "fga": "2",
-            "tpm": "0",
-            "tpa": "2",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "1",
-            "ast": "4",
-            "stl": "0",
-            "blk": "0",
-            "tov": "2",
-            "eff": "1"
           }
         ]
       },
@@ -4564,7 +4562,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=1637&tab=1",
-    "updated_at": "2026-11-28T18:42:46.044814+00:00",
+    "updated_at": "2026-11-28T19:03:55.527021+00:00",
     "players": [
       {
         "number": "0",
