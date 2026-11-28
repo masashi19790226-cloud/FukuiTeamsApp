@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:8518446578078466805",
-    "team": "BLOWINDS",
-    "title": "昨季売上高 Ｂ２で４位 福井ＢＷＳ ２２４６万円黒字決算 グッズ１・５１倍伸び 福井ブローウィンズ",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2722270&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2uJ5VQ3ibfu8W1nJ3n-tx-",
-    "published": "2026-10-14T20:22:02Z",
-    "detected_at": "2026-10-14T21:13:02.822405+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:15773203391655064412",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ、第3Qの猛攻で山形撃破 B1昇格へ弾み | バスケットボールライン.com",
@@ -8799,5 +8791,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2126573251912466436&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw27S9N9ievoGdLqy8Ac4y4a",
     "published": "2026-11-28T15:24:53Z",
     "detected_at": "2026-11-28T19:21:06.969885+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/reader/2758715",
+    "team": "THUNDER",
+    "title": "福井永平寺 逆転で連勝 東京・神奈川に33－28 中村 古巣相手に躍動 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/reader/2758715",
+    "published": "2026-11-28T12:41:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.PpRxJ1CZCQR5lrHjZ-aq5w&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-28T20:41:14.906281+00:00"
   }
 ]
