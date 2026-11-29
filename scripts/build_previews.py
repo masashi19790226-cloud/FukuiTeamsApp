@@ -459,13 +459,23 @@ def parse_game_log(page):
 
 
 # 選手ページの「合計」の表のうち、リーグ戦ではない大会(プレーオフ PO・B3PO、チャンピオンシップ CS、アーリーカップ EC など)
+# (所属の流れ path と、元選手のいまのクラブでの今季 now_stats で使う)
 CAREER_NON_LEAGUE = re.compile(r"PO|CS|EC")
+# Bリーグ通算に数えないもの(2026/11/29 追加)。B.LEAGUE公式の記録(「リーグ通算400試合出場達成」など)に合わせる。
+#   B3(B3RS・B3PO):公式の記録に含まれない(B3は2023-24まで別のリーグ)
+#   入替・残留(英語のページでは Replacement・Residual):入替戦・残留プレーオフ。リーグ戦の数に入らない
+# 満田丈太郎選手で、B1・B2・B.ONE(BO)のリーグ戦だけを足すと公式の「通算400試合」とちょうど合うことを確かめた(2026/11/29)
+CAREER_B3 = re.compile(r"B3")
+CAREER_NOT_LEAGUE_GAME = re.compile(r"PO|CS|EC|入替|残留|Replacement|Residual")
+# この日までに作った通算は、B3などを含む前の数え方なので、覚えていても使わずに読み直す
+CAREER_RULE_DATE = "2026-11-29"
 
 
 def parse_career(page):
     """Bリーグ公式の選手ページの「シーズン成績(合計)」の表(全シーズン・全クラブ。通算の行は無い)を足して、Bリーグでの通算にする。
-    返り値 {"league": リーグ戦だけの合計, "all": プレーオフなども含めた合計, "from": いちばん古いシーズン,
-            "path": 所属の流れ [{"season", "club"}](古い順)}。表が無ければ None。
+    返り値 {"league": リーグ戦(B1・B2・B.ONE のレギュラーシーズン)だけの合計, "all": プレーオフなども含めた合計(B3は除く),
+            "from": いちばん古いシーズン, "path": 所属の流れ [{"season", "club"}](古い順。B3時代のクラブも入る)}。表が無ければ None。
+    B3・入替戦・残留プレーオフは league に数えない(B.LEAGUE公式の記録に合わせる。2026/11/29 から)。
     合計は g(試合)・pts(得点)・reb(リバウンド TR)・ast(アシスト AS)。"""
     return career_from_rows(career_rows(page))
 
@@ -477,12 +487,15 @@ def career_from_rows(rows):
 
     def total(rs):
         return {k: sum(r[k] for r in rs) for k in ("g", "pts", "reb", "ast")}
-    league = [r for r in rows if not CAREER_NON_LEAGUE.search(r["type"])]
+    not_b3 = [r for r in rows if not CAREER_B3.search(r["type"])]
+    league = [r for r in not_b3 if not CAREER_NOT_LEAGUE_GAME.search(r["type"])]
+    # 所属の流れは、これまでどおりプレーオフなど以外の行(B3時代も含む)から作る
+    regular = [r for r in rows if not CAREER_NON_LEAGUE.search(r["type"])]
     path = []
-    for r in sorted(league or rows, key=lambda x: x["season"]):
+    for r in sorted(regular or rows, key=lambda x: x["season"]):
         if r["club"] and not any(x["season"] == r["season"] and x["club"] == r["club"] for x in path):
             path.append({"season": r["season"], "club": r["club"]})
-    return {"league": total(league), "all": total(rows), "from": min(r["season"] for r in rows), "path": path}
+    return {"league": total(league), "all": total(not_b3), "from": min(r["season"] for r in rows), "path": path}
 
 
 def career_rows(page):
@@ -543,6 +556,9 @@ def former_now_stats(players, old_players, fetch_page=None):
         except ValueError:
             age = None
         fresh = prev_career and age is not None and (age < 1 if playing else age < FORMER_CAREER_RECHECK_DAYS)
+        # 前の数え方(B3なども含む)で作った通算は使わない(CAREER_RULE_DATE を見る)
+        if prev_date <= CAREER_RULE_DATE:
+            fresh = False
         if fresh and (not playing or (prev_stats and prev_stats.get("date") == today)):
             p["career"], p["career_date"] = prev_career, prev_date
             if playing and prev_stats:
@@ -590,7 +606,8 @@ def attach_careers(players, label, old_cache, pages):
         c = None
         if pid in pages:
             c = parse_career(pages[pid])
-        elif hit.get("date") == today and hit.get("c"):
+        elif hit.get("date") == today and hit.get("c") and hit.get("date", "") > CAREER_RULE_DATE:
+            # 覚えた通算は当日の分だけ使う(前の数え方で作った CAREER_RULE_DATE までの分は使わない)
             c = hit["c"]
         else:
             try:

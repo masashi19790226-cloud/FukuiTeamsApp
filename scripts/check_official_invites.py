@@ -519,7 +519,9 @@ def main():
     c.check_news_list("BLOWINDS", "https://www.fukuiblowinds.com/news/", r"/news/detail/(id=)?\d+", "ブローウィンズ公式")
     c.check_blowinds_invitation_pages()
     c.check_news_list("UNITED", "https://fukuiunited.co.jp/news/", r"news/detail\.php\?(post_)?id=\d+", "ユナイテッド公式")
-    c.check_united_store()
+    # ユナイテッド公式ストア(fukuiunited.stores.jp)は 2026/11/29 から読み取りを断られている(403)ので見に行かない。
+    # 読み取りを断られた情報元には無理をしない(01_共通ルール.md)。ストアが再び読めるようになっても、戻すときは手で確かめてから
+    # c.check_united_store()
     c.check_ruck_feed()
     c.check_news_list("THUNDER", "https://www.fukuieiheijihand.co.jp/topics/",
                       r"fukuieiheijihand\.co\.jp/topics/(?!page/)[^/?#]+/?$", "ブルーサンダー公式")
