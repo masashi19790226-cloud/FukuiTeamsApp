@@ -8899,5 +8899,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fukuiruck/status/2126666231076057339%3Flang%3Dar&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1evDMHaBAoIoFbRAYS8om4",
     "published": "2026-11-28T21:24:08Z",
     "detected_at": "2026-11-29T19:21:05.815647+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1429929925950232134",
+    "team": "BLOWINDS",
+    "title": "福井逆転勝ち、中地区２位に 静岡に８３－７５ 福井ブローウィンズ | 全国のニュース | 福井新聞Ｄ刊",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2759331&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0ZABt6PR6YoDapZyQ1ftTd",
+    "published": "2026-11-29T20:19:48Z",
+    "detected_at": "2026-11-29T21:01:07.238954+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2759331",
+    "team": "BLOWINDS",
+    "title": "福井逆転勝ち、中地区2位に 静岡に83－75 福井ブローウィンズ",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2759331",
+    "published": "2026-11-29T02:01:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.2axtFVvfmHgDZKAGEk_FuA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-29T21:01:08.594118+00:00"
   }
 ]
