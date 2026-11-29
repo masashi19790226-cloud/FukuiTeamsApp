@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-11-29T18:42:38.916659+00:00",
+    "updated_at": "2026-11-29T19:04:14.277667+00:00",
     "players": [
       {
         "number": "1",
@@ -587,10 +587,10 @@
         "three_pct": "20.0%",
         "ft_pct": "0.0%",
         "eff": "0.6",
-        "fgm": "5",
-        "fga": "15",
+        "fgm": "7",
+        "fga": "18",
         "three_m": "2",
-        "three_a": "9",
+        "three_a": "10",
         "ftm": "0",
         "fta": "2",
         "game_log": [
@@ -1419,6 +1419,26 @@
         "fta": "16",
         "game_log": [
           {
+            "date": "2026-11-29",
+            "opp": "静岡",
+            "ha": "A",
+            "wl": "W",
+            "start": false,
+            "pts": "0",
+            "fgm": "0",
+            "fga": "0",
+            "tpm": "0",
+            "tpa": "0",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "0",
+            "ast": "0",
+            "stl": "0",
+            "blk": "0",
+            "tov": "0",
+            "eff": "0"
+          },
+          {
             "date": "2026-11-28",
             "opp": "静岡",
             "ha": "A",
@@ -1500,27 +1520,6 @@
             "blk": "1",
             "tov": "3",
             "eff": "1"
-          },
-          {
-            "date": "2026-11-04",
-            "opp": "鹿児島",
-            "ha": "H",
-            "wl": "W",
-            "start": true,
-            "min": "13:39",
-            "pts": "0",
-            "fgm": "0",
-            "fga": "4",
-            "tpm": "0",
-            "tpa": "2",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "1",
-            "ast": "1",
-            "stl": "0",
-            "blk": "0",
-            "tov": "2",
-            "eff": "-7"
           }
         ],
         "career": {
@@ -2760,10 +2759,10 @@
         "type": "BO",
         "g": "19",
         "v": {
-          "fgm": "5",
-          "fga": "15",
+          "fgm": "7",
+          "fga": "18",
           "three_m": "2",
-          "three_a": "9",
+          "three_a": "10",
           "ftm": "0",
           "fta": "2"
         },
@@ -3369,6 +3368,26 @@
         },
         "log": [
           {
+            "date": "2026-11-29",
+            "opp": "静岡",
+            "ha": "A",
+            "wl": "W",
+            "start": false,
+            "pts": "0",
+            "fgm": "0",
+            "fga": "0",
+            "tpm": "0",
+            "tpa": "0",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "0",
+            "ast": "0",
+            "stl": "0",
+            "blk": "0",
+            "tov": "0",
+            "eff": "0"
+          },
+          {
             "date": "2026-11-28",
             "opp": "静岡",
             "ha": "A",
@@ -3450,27 +3469,6 @@
             "blk": "1",
             "tov": "3",
             "eff": "1"
-          },
-          {
-            "date": "2026-11-04",
-            "opp": "鹿児島",
-            "ha": "H",
-            "wl": "W",
-            "start": true,
-            "min": "13:39",
-            "pts": "0",
-            "fgm": "0",
-            "fga": "4",
-            "tpm": "0",
-            "tpa": "2",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "1",
-            "ast": "1",
-            "stl": "0",
-            "blk": "0",
-            "tov": "2",
-            "eff": "-7"
           }
         ]
       },
@@ -4564,7 +4562,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=714&tab=1",
-    "updated_at": "2026-11-29T18:42:41.473001+00:00",
+    "updated_at": "2026-11-29T19:04:46.958871+00:00",
     "players": [
       {
         "number": "1",
