@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:9338687155444173461",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズ on Instagram: \"       ---------------------- りそなグループ B.LEAGUE 2026-27 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Deglg_amcUw/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw08q7apK8jYmYY6HYms4oGK",
-    "published": "2026-10-15T09:01:37Z",
-    "detected_at": "2026-10-15T11:36:24.185091+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:6419519301535808619",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ 山形に快勝で連敗ストップ - NHKニュース",
@@ -8827,5 +8819,29 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.y1NX393EYGcS7ce80QoBmg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-11-29T09:01:12.884964+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6697307048802465467",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ終盤に逆転、ベルテックス静岡下す バスケＢリーグワン第12節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/reader/2759117&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw28Xr3abcFR-eGnLh1JofjK",
+    "published": "2026-11-29T08:51:36Z",
+    "detected_at": "2026-11-29T09:21:14.111150+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14679936472002497340",
+    "team": "BLOWINDS",
+    "title": "ベルテックス静岡 スタメン 2026-11-29 vs福井ブローウィンズ 山本愛哉 23歳 神奈川大 ジェイデン ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DgUG_nAEsFr/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1eA2MYoQwvmZzh-BLhpNLy",
+    "published": "2026-11-29T06:10:04Z",
+    "detected_at": "2026-11-29T09:21:14.111199+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:11669788799092031839",
+    "team": "BLOWINDS",
+    "title": "ニュース | 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/230101.html%3FpageID%3D6&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1vyjoQNcFJ_kQ8Ufrs8Cz8",
+    "published": "2026-11-29T00:57:51Z",
+    "detected_at": "2026-11-29T09:21:14.111226+00:00"
   }
 ]
