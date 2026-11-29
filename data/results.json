@@ -638,5 +638,11 @@
     "opponent_score": 0,
     "checked_at": "2026-11-28T09:21:42.603289",
     "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
+  },
+  "bw20": {
+    "my_score": 83,
+    "opponent_score": 75,
+    "checked_at": "2026-11-29T07:42:01.242482",
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507406"
   }
 }
