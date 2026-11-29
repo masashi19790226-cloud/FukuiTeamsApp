@@ -8865,5 +8865,21 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.d_Migx8zrQKUgwAsq78-9Q&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-11-29T10:21:09.848744+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16508213163651967908",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズが終盤逆転、ベルテックス静岡下す バスケＢリーグワン第12節 - 47NEWS",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15304166.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw19-Uj3oIt4A7sCRHITRk2v",
+    "published": "2026-11-29T11:17:52Z",
+    "detected_at": "2026-11-29T12:01:12.813065+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6226552735855136164",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ終盤に逆転、ベルテックス静岡下す バスケＢリーグワン第12節 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2759117&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0zKwVUMrhPZgr6gmoYkSAQ",
+    "published": "2026-11-29T08:47:32Z",
+    "detected_at": "2026-11-29T12:01:12.813123+00:00"
   }
 ]
