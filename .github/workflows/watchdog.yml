@@ -1,0 +1,32 @@
+name: Watchdog (data update)
+
+# データの自動更新(Check Alerts)が止まっていないかを見張る(2026/11/29 追加)。
+# data/status.json が3時間以上古ければ Issue を立てて知らせる(GitHub からメールが届く)。
+# 自動更新がまた動くと、Issue は自動で閉じる。
+# ※ GitHub Actions の定期実行そのものが全部止まったときは、この見張りも動かない
+on:
+  schedule:
+    # 2時間おき(毎時0分を避ける)
+    - cron: '37 */2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Check last update
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/data_health.py --watchdog

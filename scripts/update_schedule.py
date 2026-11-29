@@ -26,6 +26,7 @@ import re
 import urllib.request
 from datetime import datetime, timedelta
 
+import health
 import hjl
 import leagueh
 
@@ -66,6 +67,10 @@ def fetch_html(url: str) -> str:
         return res.read().decode("utf-8", errors="ignore")
 
 
+# このページの読み込みに失敗したチーム(消えた試合の判定に使う。一部のページが読めなかったときは判定しない)
+FETCH_FAILED = set()
+
+
 def safe_fetch(name, url):
     try:
         page = fetch_html(url)
@@ -73,6 +78,8 @@ def safe_fetch(name, url):
         return page
     except Exception as e:
         print(f"[WARN] {name}: {url} の取得に失敗 {e}")
+        FETCH_FAILED.add(name)
+        health.fail(f"schedule:{name}", f"{url} の取得に失敗 {e}")
         return None
 
 
@@ -392,6 +399,8 @@ def scrape_united():
         games.update(scrape_united_api())
     except Exception as e:
         print(f"[WARN] UNITED: 公式サイトの試合一覧の取得に失敗 {e!r}")
+        FETCH_FAILED.add("UNITED")
+        health.fail("schedule:UNITED", f"公式サイトの試合一覧の取得に失敗 {e!r}")
     pages = []
     first = safe_fetch("UNITED", UNITED_URLS[0])
     if first:
@@ -420,6 +429,42 @@ def scrape_united():
             games.setdefault(g["date"], g)
     print(f"[INFO] UNITED: {len(games)} 試合を読み取り")
     return list(games.values())
+
+
+# ---------- 公式サイトから消えた試合(2026/11/29 追加) ----------
+
+# 名前(ログ・記録で使う)→ games.json のチーム
+TEAM_OF = {"BW": "blowinds", "RUCK": "rac", "UNITED": "united", "THUNDER": "thunder", "VERCOSTA": "vercosta"}
+
+
+def check_missing(games, scraped_by_name):
+    """games.json にある明日以降の試合のうち、公式サイトから消えたもの(延期・日程変更の取り残し)を記録する。
+    自動では消さない(消すのは手で確認してから)。
+    - そのチームのページがすべて読めて、1試合以上読み取れたときだけ判定する
+    - サイトに載っている最後の日より先の試合は比べない(まだ載っていない時期のため)
+    - トップチーム以外の試合(category)・仮の行・相手が「未定」の試合(大会の枠だけの行)は比べない
+    - 手動の日程(ポスターなどから入れた試合)も比べる。公式サイトで日付が変わったのに手動の行が残る、を見つけるため"""
+    tomorrow = (NOW + timedelta(days=1)).strftime("%Y-%m-%d")
+    found = 0
+    for name, team in TEAM_OF.items():
+        scraped = scraped_by_name.get(name)
+        if not scraped or name in FETCH_FAILED:
+            continue
+        dates = {g["date"] for g in scraped}
+        last = max(dates)
+        for g in games:
+            if g.get("team") != team or g.get("category") or g.get("placeholder_until") or "未定" in g.get("opponent", ""):
+                continue
+            d = g.get("date", "")
+            if d < tomorrow or d > last or d in dates:
+                continue
+            found += 1
+            note = f"{d} vs {g.get('opponent', '')} が公式サイトの日程にありません(延期・日程変更の可能性)"
+            print(f"[WARN] {name}: {g['id']} {note}")
+            health.record(f"missing:{g['id']}", ok=False, note=note)
+    if not found:
+        print("[INFO] 公式サイトから消えた試合はありません")
+    return found
 
 
 # ---------- games.json への反映 ----------
@@ -517,6 +562,7 @@ def main():
 
     total_added = total_updated = 0
     errors = []
+    scraped_by_name = {}
     # 公式サイトを先に読み、最後に手動の日程で足りない分を補う
     for name, scraper in [("BW", scrape_blowinds), ("RUCK", scrape_ruck), ("UNITED", scrape_united),
                           ("THUNDER", scrape_thunder), ("VERCOSTA", scrape_vercosta), ("MANUAL", scrape_manual)]:
@@ -526,10 +572,20 @@ def main():
             # 1チームで失敗しても他のチームの更新は続ける
             print(f"[WARN] {name}: 読み取り中にエラー {e}")
             errors.append(name)
+            health.fail(f"schedule:{name}", f"読み取り中にエラー {e}")
             continue
+        # 読み取れた試合の数を残す(0件のときに失敗とみなすかは data_health.py で決める)
+        health.record(f"schedule:{name}", count=len(scraped))
+        scraped_by_name[name] = scraped
         a, u = merge(games, scraped)
         total_added += a
         total_updated += u
+
+    # 公式サイトから消えた試合を記録する(games.json は変えない)
+    try:
+        check_missing(games, scraped_by_name)
+    except Exception as e:
+        print(f"[WARN] 消えた試合の確認に失敗しました: {e!r}")
 
     removed = remove_settled_placeholders(games)
     if total_added or total_updated or removed:

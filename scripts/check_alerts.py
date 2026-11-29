@@ -14,6 +14,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
+import health
 from invite_filter import filter_invites, is_real_invite
 
 # 無料招待・プレゼント関連(「招待 OR プレゼント」で絞り込み済み)
@@ -266,14 +267,20 @@ def check_feeds(feeds: dict, path: str, label: str, is_news: bool = False) -> in
         existing_ids |= archived_ids()
     new_count = 0
 
+    # 取得状況の記録の名前(alert_news:BLOWINDS・alert_invite:RAC など)
+    kind = "alert_news" if is_news else "alert_invite"
     for team, url in feeds.items():
         try:
             xml_bytes = fetch_feed(url)
+            entries = parse_entries(xml_bytes)
         except Exception as e:
             print(f"[WARN] {label}/{team} のフィード取得に失敗しました: {e}")
+            health.fail(f"{kind}:{team}", f"Googleアラートの取得に失敗 {e}")
             continue
+        # フィードに載っていた件数(新着かどうかに関係なく)。0件が続くのは、アラートが止まった可能性がある
+        health.record(f"{kind}:{team}", count=len(entries))
 
-        for entry in parse_entries(xml_bytes):
+        for entry in entries:
             if not entry["id"] or entry["id"] in existing_ids:
                 continue
             if is_news and not is_good_news(entry["title"]):
@@ -360,8 +367,11 @@ def check_bing_news() -> int:
                 text = fetch_feed(url).decode("utf-8", errors="replace")
             except Exception as e:
                 print(f"[WARN] Bingニュース/{q} の取得に失敗しました: {e}")
+                health.fail(f"bing:{team}", f"{q} の取得に失敗 {e}")
                 continue
-            for entry in parse_bing_rss(text):
+            bing_entries = parse_bing_rss(text)
+            health.record(f"bing:{team}", count=len(bing_entries))
+            for entry in bing_entries:
                 if entry["id"] in existing_ids or entry["link"] in existing_links:
                     continue
                 # 古い記事(公開日が保存期間より前)・関係ない記事は入れない
@@ -415,6 +425,8 @@ def check_vercosta_news() -> int:
 
     try:
         page = fetch_feed(hjl.NEWS_URL).decode("utf-8", errors="replace")
+        # ホッケージャパンリーグ公式のニュース一覧の記事数(福井の記事かどうかに関係なく)。0件はページの作りが変わった可能性
+        health.record("vercosta_news:HJL", count=len(re.findall(r"hjl-hockey\.tv/news/\d{4}/\d{2}/\d{2}/\d+", page)))
         for n in hjl.news(page):
             if n["id"] in ids or n["link"] in links:
                 continue
@@ -426,10 +438,13 @@ def check_vercosta_news() -> int:
                  "source": "ホッケージャパンリーグ公式"})
     except Exception as e:
         print(f"[WARN] ヴェルコスタのニュース: ホッケージャパンリーグ公式の取得に失敗しました: {e!r}")
+        health.fail("vercosta_news:HJL", f"取得に失敗 {e!r}")
 
     # Googleアラート(Bingと同じ絞り込み。題名に「ヴェルコスタ」があり、通販・個人のX・古い情報ではないものだけ)
     try:
-        for entry in parse_entries(fetch_feed(VERCOSTA_GOOGLE_FEED)):
+        google_entries = parse_entries(fetch_feed(VERCOSTA_GOOGLE_FEED))
+        health.record("vercosta_news:GOOGLE", count=len(google_entries))
+        for entry in google_entries:
             if not entry["id"] or entry["id"] in ids or entry["link"] in links:
                 continue
             title = entry["title"]
@@ -441,14 +456,18 @@ def check_vercosta_news() -> int:
                  "source": "Googleアラート"})
     except Exception as e:
         print(f"[WARN] ヴェルコスタのニュース: Googleアラートの取得に失敗しました: {e!r}")
+        health.fail("vercosta_news:GOOGLE", f"取得に失敗 {e!r}")
 
     for q in VERCOSTA_BING_QUERIES:
         try:
             text = fetch_feed(BING_NEWS_URL.format(q=urllib.request.quote(q))).decode("utf-8", errors="replace")
         except Exception as e:
             print(f"[WARN] ヴェルコスタのニュース: Bingニュース/{q} の取得に失敗しました: {e}")
+            health.fail("vercosta_news:BING", f"{q} の取得に失敗 {e}")
             continue
-        for entry in parse_bing_rss(text):
+        vercosta_bing = parse_bing_rss(text)
+        health.record("vercosta_news:BING", count=len(vercosta_bing))
+        for entry in vercosta_bing:
             if entry["id"] in ids or entry["link"] in links:
                 continue
             title = entry["title"]
@@ -475,23 +494,27 @@ def main():
         archive_old_news()
     except Exception as e:
         print(f"[WARN] 過去のニュースの保管に失敗しました: {e!r}")
+        health.fail("news:archive", f"処理に失敗 {e!r}")
     check_feeds(NEWS_FEEDS, NEWS_PATH, "ニュース", is_news=True)
     # Bingニュースは1か所が失敗しても、ほかの処理の結果は残す
     try:
         check_bing_news()
     except Exception as e:
         print(f"[WARN] Bingニュースの処理に失敗しました: {e!r}")
+        health.fail("bing:ALL", f"処理に失敗 {e!r}")
     # ヴェルコスタ福井のニュース(Web版だけで使う別のファイル)。失敗しても、ほかの処理の結果は残す
     try:
         check_vercosta_news()
     except Exception as e:
         print(f"[WARN] ヴェルコスタのニュースの処理に失敗しました: {e!r}")
+        health.fail("vercosta_news:ALL", f"処理に失敗 {e!r}")
     # 選手ごとのニュース(Web版の選手ページ・推し選手で使う別のファイル)。1回に10人ずつ順番に調べる
     try:
         import player_news
         player_news.check_player_news(fetch_feed, parse_bing_rss, BING_NEWS_URL)
     except Exception as e:
         print(f"[WARN] 選手のニュースの処理に失敗しました: {e!r}")
+        health.fail("player_news:ALL", f"処理に失敗 {e!r}")
 
 
 if __name__ == "__main__":

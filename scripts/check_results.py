@@ -19,6 +19,7 @@ import re
 import urllib.request
 from datetime import datetime, timedelta
 
+import health
 import hjl
 import leagueh
 
@@ -346,6 +347,7 @@ def safe_fetch(name, url):
         return page
     except Exception as e:
         print(f"[WARN] {name}: 取得失敗 {e}")
+        health.fail(f"results:{name}", f"取得失敗 {e}")
         return None
 
 
@@ -401,6 +403,7 @@ def main():
         except Exception as e:
             # ヴェルコスタの読み取りで失敗しても、ほかのチームの結果の確認は続ける
             print(f"[WARN] VERCOSTA: 結果の読み取り中にエラー {e!r}")
+            health.fail("results:VERCOSTA", f"結果の読み取り中にエラー {e!r}")
 
     ruck_parsed = parse_ruck_page(ruck_page) if ruck_page else None
     if ruck_parsed:

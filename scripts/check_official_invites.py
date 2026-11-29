@@ -23,6 +23,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 
+import health
 from invite_filter import ALWAYS_KEEP_SOURCES, clean_title, filter_invites, is_real_invite
 
 BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
@@ -260,9 +261,12 @@ class Collector:
             page = fetch(list_url)
         except Exception as e:
             print(f"[WARN] {source}: 一覧の取得に失敗 {e}")
+            health.fail(f"official:{team}", f"{source}: 一覧の取得に失敗 {e}")
             return
         entries = links(page, list_url, href_pattern)
         print(f"[{source}] 一覧から {len(entries)} 件")
+        # 一覧の記事数(0件が続くのは、お知らせのページの作りが変わった可能性)
+        health.record(f"official:{team}", count=len(entries))
         read = 0
         for url, label in entries:
             title, date = split_label(label)
@@ -298,6 +302,7 @@ class Collector:
                 page = fetch(list_url)
             except Exception as e:
                 print(f"[WARN] {source}: 一覧の取得に失敗 {list_url} {e}")
+                health.fail("official:CITY", f"{source}: 一覧の取得に失敗 {list_url} {e}")
                 continue
             for url, label in links(page, list_url, href_pattern):
                 if url not in entries or len(label) > len(entries[url]):
@@ -342,6 +347,7 @@ class Collector:
             page = fetch(url)
         except Exception as e:
             print(f"[WARN] ブローウィンズ特設: 取得に失敗 {e}")
+            health.fail("official:BLOWINDS_TOP", f"トップページの取得に失敗 {e}")
             return
         for link, label in links(page, url, r"/invitation/[\w-]+"):
             if self.is_seen(link):
@@ -363,6 +369,7 @@ class Collector:
                 page = fetch(page_url)
             except Exception as e:
                 print(f"[WARN] ユナイテッド公式ストア: 取得に失敗 {e}")
+                health.fail("official:UNITED_STORE", f"{page_url} の取得に失敗 {e}")
                 continue
             for url, label in links(page, page_url, r"/items/[0-9a-f]{12,}"):
                 if self.is_seen(url):
@@ -382,6 +389,7 @@ class Collector:
             root = ET.fromstring(fetch(MANABI_FEED).encode("utf-8"))
         except Exception as e:
             print(f"[WARN] {source}: RSSの取得に失敗 {e}")
+            health.fail("official:MANABI", f"RSSの取得に失敗 {e}")
             return
         count, read = 0, 0
         for item in root.iter("item"):
@@ -425,6 +433,7 @@ class Collector:
             root = ET.fromstring(fetch(url).encode("utf-8"))
         except Exception as e:
             print(f"[WARN] 丸岡RUCK: RSSの取得に失敗 {e}")
+            health.fail("official:RAC", f"RSSの取得に失敗 {e}")
             return
         ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
         count = 0
@@ -452,6 +461,7 @@ class Collector:
             if snippet:
                 self.add("RAC", title, link, date, snippet, "公式サイト")
         print(f"[丸岡RUCK] RSSから {count} 件")
+        health.record("official:RAC", count=count)
 
     def fill_news_images(self, limit=15):
         """

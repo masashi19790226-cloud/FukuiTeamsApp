@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  # 取得がうまくいかないときに Issue で知らせる(scripts/data_health.py。2026/11/29 追加)
+  issues: write
 
 # 同じ処理が同時に2つ動くと保存(push)がぶつかるので、前の実行が終わるまで次は待たせる
 concurrency:
@@ -66,6 +68,21 @@ jobs:
         continue-on-error: true
         run: python3 scripts/build_game_lp.py
 
+      - name: Check data health
+        id: health
+        # 保存前の点検(おかしいファイルは前回の版に戻す)・取得状況のまとめ(data/health.json)・
+        # 続けて失敗している項目を Issue で知らせる(2026/11/29 追加)。ここが失敗しても保存は続ける
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          S_ALERTS: ${{ steps.alerts.outcome }}
+          S_OFFICIAL: ${{ steps.official.outcome }}
+          S_SCHEDULE: ${{ steps.schedule.outcome }}
+          S_RESULTS: ${{ steps.results.outcome }}
+          S_PREVIEWS: ${{ steps.previews.outcome }}
+          S_GAMELP: ${{ steps.gamelp.outcome }}
+        run: python3 scripts/data_health.py
+
       - name: Write status
         # アプリの「データの最終更新」表示用。各処理が成功したかどうかも残す
         env:
@@ -104,6 +121,8 @@ jobs:
           if [ -f data/player_news.json ]; then git add data/player_news.json; fi
           # 過去の試合の記録(アプリの「過去の記録」)
           if [ -f data/history.json ]; then git add data/history.json; fi
+          # 取得状況のまとめ(scripts/data_health.py。2026/11/29 追加)
+          if [ -f data/health.json ]; then git add data/health.json; fi
           if git diff --cached --quiet; then
             echo "変更なし"
             exit 0
