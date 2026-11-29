@@ -59,6 +59,8 @@ VERCOSTA_NEWS_PATH = os.path.join(BASE_DIR, "news_vercosta.json")
 VERCOSTA_KEEP_DAYS = 120
 VERCOSTA_BING_QUERIES = ["ヴェルコスタ福井", "ヴェルコスタ ホッケー"]
 VERCOSTA_WORDS = re.compile(r"ヴェルコスタ|VERCOSTA", re.I)
+# Googleアラート「ヴェルコスタ福井」(2026年11月に登録)
+VERCOSTA_GOOGLE_FEED = "https://www.google.com/alerts/feeds/17849435109291614678/11220968654892690385"
 
 ATOM_NS = "{http://www.w3.org/2005/Atom}"
 
@@ -393,6 +395,7 @@ def check_vercosta_news() -> int:
     """ヴェルコスタ福井のニュースを data/news_vercosta.json に入れる(Web版だけが読む)。
     - ホッケージャパンリーグ公式のニュースのうち、題名に「ヴェルコスタ」「福井」がある記事
     - Bingニュースの検索結果のうち、題名に「ヴェルコスタ」がある記事
+    - Googleアラート「ヴェルコスタ福井」のうち、題名に「ヴェルコスタ」がある記事
     VERCOSTA_KEEP_DAYS 日より前の記事は消す"""
     import hjl
 
@@ -423,6 +426,21 @@ def check_vercosta_news() -> int:
                  "source": "ホッケージャパンリーグ公式"})
     except Exception as e:
         print(f"[WARN] ヴェルコスタのニュース: ホッケージャパンリーグ公式の取得に失敗しました: {e!r}")
+
+    # Googleアラート(Bingと同じ絞り込み。題名に「ヴェルコスタ」があり、通販・個人のX・古い情報ではないものだけ)
+    try:
+        for entry in parse_entries(fetch_feed(VERCOSTA_GOOGLE_FEED)):
+            if not entry["id"] or entry["id"] in ids or entry["link"] in links:
+                continue
+            title = entry["title"]
+            when = item_time(entry)
+            if when is None or when < cutoff or not VERCOSTA_WORDS.search(title) or is_personal_x_post(title) \
+                    or NEWS_NOISE.search(title) or is_old_title(title):
+                continue
+            add({"id": entry["id"], "title": title, "link": entry["link"], "published": entry["published"],
+                 "source": "Googleアラート"})
+    except Exception as e:
+        print(f"[WARN] ヴェルコスタのニュース: Googleアラートの取得に失敗しました: {e!r}")
 
     for q in VERCOSTA_BING_QUERIES:
         try:
