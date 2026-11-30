@@ -72,7 +72,7 @@ KIND_LABEL = {
 NAME_LABEL = {
     "BW": "ブローウィンズ", "BLOWINDS": "ブローウィンズ", "BLEAGUE": "B.LEAGUE公式", "RUCK": "丸岡RUCK", "RAC": "丸岡RUCK",
     "UNITED": "ユナイテッド", "THUNDER": "ブルーサンダー", "VERCOSTA": "ヴェルコスタ", "MANUAL": "手動の日程",
-    "HJL": "ホッケージャパンリーグ公式", "GOOGLE": "Googleアラート", "BING": "Bing", "ALL": "全体",
+    "HJL": "ホッケージャパンリーグ公式", "GOOGLE": "Googleアラート", "BING": "Bing", "GNEWS": "Googleニュース", "ALL": "全体",
     "CITY": "福井市", "MANABI": "ふくい生涯学習ネット", "UNITED_STORE": "ユナイテッド公式ストア",
     "BLOWINDS_TOP": "ブローウィンズ公式トップ", "archive": "過去のニュースの保管",
 }

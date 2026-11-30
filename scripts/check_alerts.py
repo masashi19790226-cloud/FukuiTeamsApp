@@ -8,6 +8,7 @@ GitHub Actions (.github/workflows/check-invitations.yml) から定期実行さ�
 
 import html
 import json
+import unicodedata
 import os
 import re
 import urllib.request
@@ -57,10 +58,17 @@ ARCHIVE_KEEP_DAYS = 365
 # ヴェルコスタ福井(ホッケー)のニュース。Web版だけで使うので、ほかの4チームのニュース(news_raw.json)とは別のファイルに入れる
 # (news_raw.json に入れると、Android版のアプリが知らないチームのニュースとして通知を出してしまうため)
 VERCOSTA_NEWS_PATH = os.path.join(BASE_DIR, "news_vercosta.json")
-VERCOSTA_KEEP_DAYS = 120
+# ヴェルコスタは記事が少ない(シーズン外は数か月出ないこともある)ので、1年分残す(2026/11/30 に 120日→365日)
+VERCOSTA_KEEP_DAYS = 365
 VERCOSTA_BING_QUERIES = ["ヴェルコスタ福井", "ヴェルコスタ ホッケー"]
 VERCOSTA_WORDS = re.compile(r"ヴェルコスタ|VERCOSTA", re.I)
 # Googleアラート「ヴェルコスタ福井」(2026年11月に登録)
+# Googleニュースの検索フィード(ヴェルコスタだけ。2026/11/30 追加)。Bingで見つからない地元紙・テレビの記事が多い
+VERCOSTA_GNEWS_URL = "https://news.google.com/rss/search?q={q}&hl=ja&gl=JP&ceid=JP:ja"
+VERCOSTA_GNEWS_QUERIES = ["ヴェルコスタ"]
+# Googleニュースの記事は、題名に「ヴェルコスタ」が無くても「ホッケー」と「福井」があれば残す
+# (「GIFU ASAHIが福井に3-0で勝利/高円宮牌ホッケー日本リーグ」など。「ヴェルコスタ」で検索した結果なので福井=ヴェルコスタ)
+VERCOSTA_HOCKEY_FUKUI = re.compile(r"(?=.*ホッケー)(?=.*福井)")
 VERCOSTA_GOOGLE_FEED = "https://www.google.com/alerts/feeds/17849435109291614678/11220968654892690385"
 
 ATOM_NS = "{http://www.w3.org/2005/Atom}"
@@ -353,6 +361,43 @@ def parse_bing_rss(xml_text: str):
     return entries
 
 
+def parse_google_news_rss(xml_text: str):
+    """Googleニュースの検索フィードから記事を取り出す。
+    題名の後ろに付く媒体名(「 - 福井新聞社」「 | スポーツ | 福井のニュース」「:日刊県民福井Web」)は外す。
+    リンクは Googleニュースを経由するURL(押すと元の記事に飛ぶ)"""
+    from email.utils import parsedate_to_datetime
+
+    entries = []
+    for item in re.findall(r"<item>(.*?)</item>", xml_text, flags=re.S):
+        def tag(name):
+            m = re.search(rf"<{name}\b[^>]*>(.*?)</{name}>", item, flags=re.S)
+            return html.unescape(m.group(1)).strip() if m else ""
+
+        source = strip_html(tag("source"))
+        title = strip_html(tag("title"))
+        if source and title.endswith(" - " + source):
+            title = title[: -len(" - " + source)].strip()
+        title = re.sub(r"\s+[|｜]\s.*$", "", title)
+        title = re.sub(r"[:：]日刊県民福井Web$", "", title).strip()
+        link = tag("link")
+        guid = tag("guid") or link
+        try:
+            published = parsedate_to_datetime(tag("pubDate")).astimezone(timezone.utc).isoformat()
+        except Exception:
+            published = ""
+        if title and link:
+            entries.append({"id": "gnews:" + guid, "title": title, "link": link, "published": published,
+                            "source": source or "Googleニュース", "image": ""})
+    return entries
+
+
+def title_key(title: str) -> str:
+    """同じ記事かどうかを比べるための題名(全角・半角をそろえ、空白と「...」を外して先頭15文字)"""
+    t = unicodedata.normalize("NFKC", title or "")
+    t = re.sub(r"\s+|\.{3}$|…$", "", t)
+    return t[:15]
+
+
 def check_bing_news() -> int:
     """Bingニュースの新着を、ニュース(news_raw.json)に加える。Googleアラートと同じ基準で絞り込む。"""
     existing = load_existing(NEWS_PATH)
@@ -406,6 +451,7 @@ def check_vercosta_news() -> int:
     - ホッケージャパンリーグ公式のニュースのうち、題名に「ヴェルコスタ」「福井」がある記事
     - Bingニュースの検索結果のうち、題名に「ヴェルコスタ」がある記事
     - Googleアラート「ヴェルコスタ福井」のうち、題名に「ヴェルコスタ」がある記事
+    - Googleニュースの検索「ヴェルコスタ」のうち、題名に「ヴェルコスタ」か「ホッケー」と「福井」がある記事(2026/11/30 追加)
     VERCOSTA_KEEP_DAYS 日より前の記事は消す"""
     import hjl
 
@@ -414,6 +460,8 @@ def check_vercosta_news() -> int:
     existing = [x for x in load_existing(VERCOSTA_NEWS_PATH) if (item_time(x) or now) >= cutoff]
     ids = {x["id"] for x in existing}
     links = {x.get("link") for x in existing}
+    # 同じ記事が Bing と Googleニュースの両方から来ることがあるので、題名でも重ならないようにする
+    titles = {title_key(x.get("title")) for x in existing}
     new_count = 0
 
     def add(entry):
@@ -421,6 +469,7 @@ def check_vercosta_news() -> int:
         existing.append({"team": "VERCOSTA", "detected_at": now.isoformat(), **entry})
         ids.add(entry["id"])
         links.add(entry["link"])
+        titles.add(title_key(entry["title"]))
         new_count += 1
 
     try:
@@ -468,7 +517,7 @@ def check_vercosta_news() -> int:
         vercosta_bing = parse_bing_rss(text)
         health.record("vercosta_news:BING", count=len(vercosta_bing))
         for entry in vercosta_bing:
-            if entry["id"] in ids or entry["link"] in links:
+            if entry["id"] in ids or entry["link"] in links or title_key(entry["title"]) in titles:
                 continue
             title = entry["title"]
             try:
@@ -480,6 +529,30 @@ def check_vercosta_news() -> int:
                 continue
             add({"id": entry["id"], "title": title, "link": entry["link"], "published": entry["published"],
                  "source": entry["source"], "image": entry["image"]})
+
+    # Googleニュース(Bingの後に読む。同じ記事は Bing の方を残す。元の記事へのリンクと画像があるため)
+    for q in VERCOSTA_GNEWS_QUERIES:
+        try:
+            text = fetch_feed(VERCOSTA_GNEWS_URL.format(q=urllib.request.quote(q))).decode("utf-8", errors="replace")
+        except Exception as e:
+            print(f"[WARN] ヴェルコスタのニュース: Googleニュース/{q} の取得に失敗しました: {e}")
+            health.fail("vercosta_news:GNEWS", f"{q} の取得に失敗 {e}")
+            continue
+        gnews_entries = parse_google_news_rss(text)
+        health.record("vercosta_news:GNEWS", count=len(gnews_entries))
+        for entry in gnews_entries:
+            title = entry["title"]
+            if entry["id"] in ids or entry["link"] in links or title_key(title) in titles:
+                continue
+            try:
+                old = datetime.fromisoformat(entry["published"]) < cutoff
+            except ValueError:
+                continue  # 公開日が分からない記事は入れない
+            if old or not (VERCOSTA_WORDS.search(title) or VERCOSTA_HOCKEY_FUKUI.search(title)) \
+                    or is_personal_x_post(title) or NEWS_NOISE.search(title) or is_old_title(title):
+                continue
+            add({"id": entry["id"], "title": title, "link": entry["link"], "published": entry["published"],
+                 "source": entry["source"]})
 
     existing.sort(key=lambda a: str(a.get("published") or a.get("detected_at") or ""), reverse=True)
     save(VERCOSTA_NEWS_PATH, existing)
