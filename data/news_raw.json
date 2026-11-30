@@ -8927,5 +8927,21 @@
     "source": "note",
     "image": "https://www.bing.com/th?id=ONUT.YHT4FcVnzwplRnCD89tUNA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-11-30T16:01:17.281750+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1329030260129014140",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズはアウェーで1勝1敗 今シーズン10勝で中地区2位に浮上 ブルー ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://tver.jp/episodes/ep26c33knt&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw1SC5GqAfir6akzJhGFGXhT",
+    "published": "2026-11-30T12:27:16Z",
+    "detected_at": "2026-11-30T17:41:07.145514+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13003091704766827060",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズはアウェーで1勝1敗 今シーズン10勝で中地区2位に浮上 ブルー ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/category/sports/fb1cca62bdb9714804bfbac38cfccb3e06&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw3DUSljIGYm8zEg1wVeDpUl",
+    "published": "2026-11-30T12:03:27Z",
+    "detected_at": "2026-11-30T17:41:07.145549+00:00"
   }
 ]
