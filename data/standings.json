@@ -556,7 +556,9 @@
           "pk": 0,
           "shots": 28,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg",
+          "number": "17",
+          "position": "FP"
         },
         {
           "rank": 25,
@@ -566,7 +568,9 @@
           "pk": 0,
           "shots": 28,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-10-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-10-150x150.jpg",
+          "number": "10",
+          "position": "FP"
         },
         {
           "rank": 25,
@@ -598,7 +602,9 @@
           "pk": 0,
           "shots": 37,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg",
+          "number": "9",
+          "position": "FP"
         },
         {
           "rank": 25,
@@ -727,7 +733,9 @@
           "pk": 0,
           "shots": 30,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-06-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-06-150x150.jpg",
+          "number": "6",
+          "position": "FP"
         },
         {
           "rank": 37,
@@ -970,7 +978,9 @@
           "pk": 0,
           "shots": 20,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-11-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-11-150x150.jpg",
+          "number": "11",
+          "position": "FP"
         },
         {
           "rank": 58,
@@ -1002,7 +1012,9 @@
           "pk": 0,
           "shots": 22,
           "games": 11,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-04-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-04-150x150.jpg",
+          "number": "4",
+          "position": "FP"
         },
         {
           "rank": 58,
@@ -1012,7 +1024,9 @@
           "pk": 0,
           "shots": 23,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-01-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-01-150x150.jpg",
+          "number": "1",
+          "position": "GK"
         },
         {
           "rank": 58,
@@ -1202,7 +1216,9 @@
           "pk": 0,
           "shots": 5,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg",
+          "number": "19",
+          "position": "FP"
         },
         {
           "rank": 82,
@@ -1370,7 +1386,9 @@
           "pk": 0,
           "shots": 20,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-05-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-05-150x150.jpg",
+          "number": "5",
+          "position": "FP"
         },
         {
           "rank": 82,
@@ -1380,7 +1398,9 @@
           "pk": 0,
           "shots": 25,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg",
+          "number": "7",
+          "position": "FP"
         },
         {
           "rank": 82,
@@ -1404,14 +1424,14 @@
         }
       ],
       "photo_report": {
-        "福井丸岡ラック": "取得失敗 URLError(前回の写真を81人分引き継ぎ)",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に0人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に0人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に0人",
-        "SWHレディース西宮": "14人(前回の分)・得点表に0人",
-        "アルコ神戸": "12人(前回の分)・得点表に0人",
-        "ミネルバ宇部": "6人(前回の分)・得点表に0人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に0人"
+        "福井丸岡ラック": "ok",
+        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
+        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
+        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
+        "SWHレディース西宮": "14人(前回の分)・得点表に14人",
+        "アルコ神戸": "12人(前回の分)・得点表に12人",
+        "ミネルバ宇部": "6人(前回の分)・得点表に6人",
+        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
@@ -1712,7 +1732,7 @@
         }
       }
     },
-    "updated_at": "2026-11-30T03:04:33.391672+00:00"
+    "updated_at": "2026-11-30T03:22:39.484332+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3454,7 +3474,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-30T03:04:33.391672+00:00"
+    "updated_at": "2026-11-30T03:22:39.484332+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-11-30",
@@ -9656,7 +9676,7 @@
         }
       ]
     },
-    "updated_at": "2026-11-30T03:04:33.391672+00:00"
+    "updated_at": "2026-11-30T03:22:39.484332+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -12791,7 +12811,7 @@
         }
       }
     },
-    "updated_at": "2026-11-30T03:04:33.391672+00:00"
+    "updated_at": "2026-11-30T03:22:39.484332+00:00"
   },
   "ALUMNI": {
     "date": "2026-11-30",
@@ -16299,6 +16319,6 @@
         }
       ]
     },
-    "updated_at": "2026-11-30T03:04:33.391672+00:00"
+    "updated_at": "2026-11-30T03:22:39.484332+00:00"
   }
 }
