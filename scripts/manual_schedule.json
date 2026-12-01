@@ -64,7 +64,7 @@
     {"team": "thunder", "date": "2026-11-23", "time": "14:00", "opponent": "ゴールデンウルヴス福岡", "venue": "北陸電力福井体育館フレア", "is_home": true},
     {"team": "thunder", "date": "2026-11-28", "time": "14:00", "opponent": "アースフレンズBM東京・神奈川", "venue": "北陸電力福井体育館フレア", "is_home": true},
     {"team": "thunder", "date": "2026-12-05", "time": "13:30", "opponent": "トヨタ自動車東日本レガロッソ宮城", "venue": "福島県 本宮市総合体育館", "is_home": false},
-    {"team": "thunder", "date": "2026-12-16", "time": "19:00", "opponent": "ブレイヴキングス刈谷", "venue": "北陸電力福井体育館フレア", "is_home": true},
+    {"team": "thunder", "date": "2026-12-16", "time": "19:00", "opponent": "ブレイヴキングス刈谷", "venue": "セーレン・ドリームアリーナ", "is_home": true},
     {"team": "thunder", "date": "2026-12-20", "time": "13:00", "opponent": "富山ドリームス", "venue": "富山県 富山県西部体育センター", "is_home": false},
     {"team": "thunder", "date": "2027-02-06", "time": "14:00", "opponent": "安芸高田わくながハンドボールクラブ", "venue": "北陸電力福井体育館フレア", "is_home": true},
     {"team": "thunder", "date": "2027-02-11", "time": "14:00", "opponent": "レッドトルネード佐賀", "venue": "セーレン・ドリームアリーナ", "is_home": true},

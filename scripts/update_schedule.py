@@ -481,7 +481,8 @@ def next_id(games, team):
     return f"{prefix}{(max(nums) + 1 if nums else 1):02d}"
 
 
-def merge(games, scraped):
+def merge(games, scraped, official=True):
+    """official=False は手動の日程(manual_schedule.json)。手動の行で公式の会場を上書きしないために使う"""
     added, updated = 0, 0
     for s in scraped:
         until = s.get("placeholder_until")
@@ -530,10 +531,15 @@ def merge(games, scraped):
             changes.append(f"開始時刻 {g['time']}→{s['time']}")
             g["time"] = s["time"]
             g["sort_key"] = sort_key_of(g)
-        if any(w in g.get("venue", "") for w in ["調整中", "未定"]) and s["venue"] and "調整中" not in s["venue"] \
-                and s["venue"] != g.get("venue"):
-            g["venue"] = s["venue"]
-            changes.append(f"会場 {s['venue']}")
+        # 会場:もとが「調整中」「未定」なら、公式で決まった会場にする。
+        # ブローウィンズ・ブルーサンダー・ヴェルコスタは公式サイトの会場が正しいので、別の会場に変わったときも合わせる
+        # (2026/12/1 追加。ブルーサンダー 12/16 がフレア→セーレン・ドリームアリーナに変わったのに直らなかったため)
+        new_venue = s.get("venue") or ""
+        if new_venue and not any(w in new_venue for w in ["調整中", "未定"]) and new_venue != g.get("venue") \
+                and (any(w in g.get("venue", "") for w in ["調整中", "未定"])
+                     or (official and s["team"] in ("blowinds", "thunder", "vercosta"))):
+            changes.append(f"会場 {g.get('venue', '')}→{new_venue}")
+            g["venue"] = new_venue
         if s.get("gid") and not g.get("gid"):
             g["gid"] = s["gid"]
             changes.append(f"gid {s['gid']}")
@@ -577,7 +583,7 @@ def main():
         # 読み取れた試合の数を残す(0件のときに失敗とみなすかは data_health.py で決める)
         health.record(f"schedule:{name}", count=len(scraped))
         scraped_by_name[name] = scraped
-        a, u = merge(games, scraped)
+        a, u = merge(games, scraped, official=(name != "MANUAL"))
         total_added += a
         total_updated += u
 
