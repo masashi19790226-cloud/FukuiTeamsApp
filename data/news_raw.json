@@ -8765,5 +8765,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51927&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0nRwfzMiwd7QozVtURHwm7",
     "published": "2026-12-01T03:14:01Z",
     "detected_at": "2026-12-01T08:01:08.660713+00:00"
+  },
+  {
+    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7116",
+    "team": "UNITED",
+    "title": "【予約受付】「クリスマスパック2026」販売のお知らせ",
+    "link": "https://fukuiunited.co.jp/news/detail.php?id=7116",
+    "published": "2026-12-01T09:00:00+09:00",
+    "detected_at": "2026-12-01T11:01:21.091309+00:00",
+    "source": "ユナイテッド公式",
+    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
   }
 ]
