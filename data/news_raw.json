@@ -8,22 +8,6 @@
     "detected_at": "2026-10-17T02:33:54.295074+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:12813545597177881969",
-    "team": "UNITED",
-    "title": "丸岡RUCK×ブローウィンズ12.20同日開催決定‼️ 2026年12月20日（日）、セーレン - Instagram",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Deiw5aIPka-/&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw3ybOX87N4bX0MVI0Vkx6T8",
-    "published": "2026-10-17T01:23:52Z",
-    "detected_at": "2026-10-17T02:33:54.295112+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:17043529263056018436",
-    "team": "BLOWINDS",
-    "title": "丸岡RUCK×ブローウィンズ12.20同日開催決定‼️ 2026年12月20日（日）、セーレン - Instagram",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Deiw5aIPka-/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3ybOX87N4bX0MVI0Vkx6T8",
-    "published": "2026-10-17T01:23:52Z",
-    "detected_at": "2026-10-17T03:11:08.732174+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2559896552233365687",
     "team": "BLOWINDS",
     "title": "MVP   10月17日(土)14:05TIPOFF #福井ブローウィンズ アオーレ長岡 試合情報 albirex ...",
@@ -8945,5 +8929,13 @@
     "detected_at": "2026-12-01T01:01:22.233902+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/HP%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%BB%E5%83%8F-2.jpeg"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2473124963797657332",
+    "team": "BLOWINDS",
+    "title": "選手サイン入りグッズが当たる！SNSハッシュタグキャンペーン開催！ | 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51928&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1641U9sp4sGa2nWTmvTLYx",
+    "published": "2026-12-01T01:09:06Z",
+    "detected_at": "2026-12-01T01:41:08.386793+00:00"
   }
 ]
