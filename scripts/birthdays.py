@@ -38,6 +38,10 @@ BLEAGUE_ROSTER = "https://www.bleague.jp/roster_detail/?PlayerID="
 
 # 手で直すプロフィール(公式サイトに載っていない出身高校など)
 MANUAL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual_profiles.json")
+# ユナイテッドのリーグ戦の記録(standings.json の UNITED.scorers)。背番号はリーグ戦の記録を正にするために読む
+STANDINGS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "standings.json")
+# ユナイテッド公式サイトの選手一覧の見出し → ポジション
+UNITED_POSITIONS = (("GOAL KEEPER", "GK"), ("GOALKEEPER", "GK"), ("DEFENDER", "DF"), ("MIDFIELDER", "MF"), ("FORWARD", "FW"))
 MANUAL_KEYS = ("height", "weight", "hometown", "high_school", "school", "position", "reading")
 
 
@@ -57,7 +61,7 @@ def _load_manual():
 # 7: ブルーサンダーの選手を追加
 # 8: 丸岡RUCKの選手のXのアカウント(x)を追加
 # 9: ユナイテッド・ブルーサンダーの選手の経歴(career)と、選手紹介の短い項目(qa:趣味・座右の銘など)を追加
-VERSION = 9
+VERSION = 10  # 10: ユナイテッドの背番号・ポジションを公式サイトの選手一覧から入れる(2026/12/1)
 
 
 def _text(fragment: str) -> str:
@@ -254,15 +258,40 @@ def blowinds(fetch, cache, today):
     return out
 
 
+def _united_league_numbers():
+    """リーグ戦の記録(試合の先発・控え)にある背番号 {名前(空白なし): 背番号}。読めなければ {}"""
+    try:
+        with open(STANDINGS_PATH, "r", encoding="utf-8") as f:
+            rows = ((json.load(f).get("UNITED") or {}).get("scorers") or {}).get("rows") or []
+    except (OSError, ValueError):
+        return {}
+    return {re.sub(r"[\s　]+", "", r.get("name", "")): str(r.get("number", "")).strip()
+            for r in rows if r.get("name") and str(r.get("number", "")).strip()}
+
+
 def united(fetch, cache, today):
     page = fetch(UNITED_TEAM)
+    # 選手一覧の見出し(GOAL KEEPER など)の位置。選手のリンクより前にある、いちばん近い見出しがその選手のポジション
+    headings = []
+    for m in re.finditer(r">\s*(GOAL\s*KEEPER|DEFENDER|MIDFIELDER|FORWARD)\s*<", page, flags=re.I):
+        word = re.sub(r"\s+", " ", m.group(1).upper())
+        headings.append((m.start(), next(pos for w, pos in UNITED_POSITIONS if w == word or w == word.replace(" ", ""))))
     links = []
     for m in re.finditer(r"<a\b[^>]*href=[\"']([^\"']*detail\.php\?id=(\d+))[\"'][^>]*>(.*?)</a>", page, flags=re.S | re.I):
         pid = m.group(2)
         if any(x[0] == pid for x in links):
             continue
         num = re.match(r"\s*(\d+)", _text(m.group(3)))
-        links.append((pid, num.group(1) if num else ""))
+        number = num.group(1) if num else ""
+        if not number:
+            # 背番号は数字の画像(21番なら alt="2" と alt="1" の2枚)。2026/12/1 追加
+            number = "".join(re.findall(r"<img\b[^>]*\balt=[\"'](\d)[\"']", m.group(3), flags=re.I))
+        position = ""
+        for at, pos in headings:
+            if at < m.start():
+                position = pos
+        links.append((pid, number, position))
+    league_numbers = _united_league_numbers()
     photos = {}
     for tag in re.findall(r"<img[^>]+teammate__photo[^>]*>", page):
         src = re.search(r'src="([^"]+)"', tag)
@@ -270,7 +299,7 @@ def united(fetch, cache, today):
         if src and alt and alt.group(1).strip():
             photos[re.sub(r"[\s　]+", "", htmllib.unescape(alt.group(1)))] = src.group(1)
     out, fetched = [], 0
-    for pid, number in links:
+    for pid, number, position in links:
         key = f"united:{pid}"
         hit = cache.get(key)
         # 経歴(career)・選手紹介の項目(qa)を入れる前に覚えた分も読み直す
@@ -295,8 +324,15 @@ def united(fetch, cache, today):
                    "birthday": _birthday_in(body), **profile, "high_school": _high_school_career(body),
                    "career": _career_line(body), "qa": _qa_items(body, UNITED_QA),
                    "checked": today.isoformat()}
+        # 背番号・ポジションは、覚えていた分でも毎回選手一覧の今の値にする(選手ページには載っていないため)
+        # 背番号はリーグ戦の記録にあればそちらを正にする(試合に出ていない選手は選手一覧の値)
+        hit = dict(hit)
+        hit["number"] = league_numbers.get(re.sub(r"[\s　]+", "", hit.get("name", ""))) or number or hit.get("number", "")
+        if position:
+            hit["position"] = position
         out.append((key, hit))
-    print(f"[誕生日] ユナイテッド: {len(out)}人(詳細ページ{fetched}件を読み込み)")
+    print(f"[誕生日] ユナイテッド: {len(out)}人(詳細ページ{fetched}件を読み込み。背番号あり"
+          f"{sum(1 for _, h in out if h.get('number'))}人・ポジションあり{sum(1 for _, h in out if h.get('position'))}人)")
     return out
 
 
