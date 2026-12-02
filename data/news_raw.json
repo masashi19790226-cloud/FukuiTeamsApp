@@ -8,14 +8,6 @@
     "detected_at": "2026-10-18T21:04:58.742613+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:16318431639840308910",
-    "team": "RAC",
-    "title": "福井丸岡RUCK【公式】 on X: \"U-20の選手たちがサテライトを応援❣️\" / X",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2111726121767329866&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1yCGieBtrkdcPvkb8MSBvK",
-    "published": "2026-10-18T16:01:53Z",
-    "detected_at": "2026-10-18T21:04:58.742648+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13151821824714139046",
     "team": "BLOWINDS",
     "title": "ただ長くいるだけのジョーではなく（福井ブローウィンズ 満田丈太郎） … - Yahoo!ニュース",
@@ -8585,5 +8577,21 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/htorrMaXxRE&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0E9vm3VGArqZ4LemM-PZ9H",
     "published": "2026-12-02T12:22:59Z",
     "detected_at": "2026-12-02T15:21:18.276074+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17985343726560900746",
+    "team": "BLOWINDS",
+    "title": "福井丸岡RUCK⚽️と福井ブローウィンズ  の同日開催に向けて練習中‼️#福井丸岡 ... - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/htorrMaXxRE&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0E9vm3VGArqZ4LemM-PZ9H",
+    "published": "2026-12-02T12:22:59Z",
+    "detected_at": "2026-12-02T16:21:07.864815+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:200024571727534759",
+    "team": "BLOWINDS",
+    "title": "12月20日（日）12:10 福井ブローウィンズvs岐阜スゥーブス戦 ハーフタイムに福井丸岡RUCKの3 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fukuiruck/status/2128041345474543685&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3lXgyP4rhlqL2LNNNW5WXR",
+    "published": "2026-12-02T09:41:58Z",
+    "detected_at": "2026-12-02T16:21:07.864862+00:00"
   }
 ]
