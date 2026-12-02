@@ -1,21 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:9777956653759502762",
-    "team": "RAC",
-    "title": "福井丸岡RUCK【公式】 on X: \"               試合速報   日本AMCカップ2026",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2111624390903549988/photo/3&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw3joivIqfY5ABsBWZ8XYuOJ",
-    "published": "2026-10-18T01:22:16Z",
-    "detected_at": "2026-10-18T02:33:35.001150+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:12998838984002454766",
-    "team": "RAC",
-    "title": "福井丸岡RUCK【公式】 on X: \"                       MATCH DAY REPO ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2111625101120798813/photo/1&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2-FBHBQ7etmZYsDAXWi6Rt",
-    "published": "2026-10-18T01:22:16Z",
-    "detected_at": "2026-10-18T02:33:35.001190+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:14311484316261087693",
     "team": "RAC",
     "title": "福井丸岡RUCK【公式】 on X: \"                               AMCカップ2日目始まります ...",
@@ -214,14 +198,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/NiigataAlbirexBB/posts/%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0510%25E6%259C%258818%25E6%2597%25A5%25E6%2597%25A51405tipoff%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%25EF%25B8%258F%25E3%2582%25A2%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25AC%25E9%2595%25B7%25E5%25B2%25A1-%25E3%2583%2590%25E3%2582%25B9%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588live/1786605473472079/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw18-W3N3Hw_y8hg9OS60mAu",
     "published": "2026-10-18T10:49:28Z",
     "detected_at": "2026-10-19T01:30:19.163576+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:8903911757724161931",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 | ・ ⁡ 【 #Uniteファンディング 】 11/13(金)からはじまる全国地域SCL ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DenfoeHKORT/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2wr548zigQ36Aa8UlyV65-",
-    "published": "2026-10-18T01:30:08Z",
-    "detected_at": "2026-10-19T01:30:19.434943+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:13151821824714139046",
@@ -8685,5 +8661,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/%3Fyear%3D2026%26month%3D12%26contents_type%3D4&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2rAJYPO8hR1ZaJOk9EIA5O",
     "published": "2026-12-01T23:26:08Z",
     "detected_at": "2026-12-02T00:01:15.010260+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14112019696511610710",
+    "team": "BLOWINDS",
+    "title": "【新商品】BWZRS DAY限定！ BWZRS会員限定グッズ販売！ | 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51929&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw33ev6P0H7DSNNvG8C5zN-s",
+    "published": "2026-12-02T01:13:53Z",
+    "detected_at": "2026-12-02T01:41:12.695862+00:00"
   }
 ]
