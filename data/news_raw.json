@@ -8623,5 +8623,21 @@
     "source": "47NEWS",
     "image": "https://www.bing.com/th?id=ONUT.rObCpRBd4i3hC5F7-E1XDw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-02T22:21:18.982225+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15513151333516752614",
+    "team": "UNITED",
+    "title": "福井ユナイテッドの柴田峡監督が来季も続投 サッカー北信越リーグ1部 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2761868&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0LPJ8qgQ_5PO58eU2TihdI",
+    "published": "2026-12-02T21:57:46Z",
+    "detected_at": "2026-12-02T23:01:16.280610+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6363581167560867009",
+    "team": "UNITED",
+    "title": "福井ユナイテッドの柴田峡監督が来季も続投 サッカー北信越リーグ1部 - UQライフ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261203_1796245508050452&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3LkJdOxwU1G5lgmWLxZCEV",
+    "published": "2026-12-02T21:14:48Z",
+    "detected_at": "2026-12-02T23:01:16.280634+00:00"
   }
 ]
