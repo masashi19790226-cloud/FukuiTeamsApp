@@ -8613,5 +8613,15 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.6Do30ZGiP8vLYJCuJUWyJg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-02T21:21:13.426334+00:00"
+  },
+  {
+    "id": "bing:https://www.47news.jp/15322290.html",
+    "team": "UNITED",
+    "title": "福井ユナイテッドの柴田峡監督が来季も続投 サッカー北信越リーグ1部",
+    "link": "https://www.47news.jp/15322290.html",
+    "published": "2026-12-02T01:59:00+00:00",
+    "source": "47NEWS",
+    "image": "https://www.bing.com/th?id=ONUT.rObCpRBd4i3hC5F7-E1XDw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-02T22:21:18.982225+00:00"
   }
 ]
