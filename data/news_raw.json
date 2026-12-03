@@ -8527,5 +8527,13 @@
     "source": "note",
     "image": "https://www.bing.com/th?id=ONUT.jKrrWkIhZEpbBdLMWNHlmg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-03T13:21:17.343399+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5839629921916057800",
+    "team": "RAC",
+    "title": "D刊｜福井丸岡RUCK",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/category/dkan-all/%25E7%25A6%258F%25E4%25BA%2595%25E4%25B8%25B8%25E5%25B2%25A1RUCK&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw17VPpvgaZubsFOobXBAp2s",
+    "published": "2026-12-03T09:34:00Z",
+    "detected_at": "2026-12-03T14:21:20.360365+00:00"
   }
 ]
