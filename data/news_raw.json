@@ -16,26 +16,6 @@
     "detected_at": "2026-10-19T06:56:22.328952+00:00"
   },
   {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51729",
-    "team": "BLOWINDS",
-    "title": "【第6節】会場アクセス・駐車場情報について",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51729",
-    "published": "2026-10-19T09:00:00+09:00",
-    "detected_at": "2026-10-19T06:56:24.462914+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
-  },
-  {
-    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7024",
-    "team": "UNITED",
-    "title": "「Uniteファンディング2026」 支援者一覧",
-    "link": "https://fukuiunited.co.jp/news/detail.php?id=7024",
-    "published": "2026-10-19T09:00:00+09:00",
-    "detected_at": "2026-10-19T06:56:24.462914+00:00",
-    "source": "ユナイテッド公式",
-    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11258701926251987014",
     "team": "BLOWINDS",
     "title": "B LEAGUE 福井ブローウィンズ BOOZ キーホルダー バスケ ビーリーグ - Yahoo!フリマ",
@@ -78,26 +58,6 @@
     "source": "Yahoo!ニュース",
     "image": "",
     "detected_at": "2026-10-19T14:37:07.136743+00:00"
-  },
-  {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51734",
-    "team": "BLOWINDS",
-    "title": "【FUKUI CONNECTED SERIES 】「ふくしん」特別出店決定のお知らせ",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51734",
-    "published": "2026-10-19T09:00:00+09:00",
-    "detected_at": "2026-10-19T14:37:28.745819+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/LINE_ALBUM_2026.10.19_261019_2.jpg"
-  },
-  {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51735",
-    "team": "BLOWINDS",
-    "title": "【第6節】ベビーシッターの派遣及び託児所スペースの設置について",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51735",
-    "published": "2026-10-19T09:00:00+09:00",
-    "detected_at": "2026-10-19T14:37:28.745819+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/202409301801_1-394x296.jpg"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:1037083407187799833",
@@ -8639,5 +8599,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261203_1796245508050452&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3LkJdOxwU1G5lgmWLxZCEV",
     "published": "2026-12-02T21:14:48Z",
     "detected_at": "2026-12-02T23:01:16.280634+00:00"
+  },
+  {
+    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7024",
+    "team": "UNITED",
+    "title": "「Uniteファンディング2026」 支援者一覧",
+    "link": "https://fukuiunited.co.jp/news/detail.php?id=7024",
+    "published": "2026-11-26T09:00:00+09:00",
+    "detected_at": "2026-11-26T00:00:00+00:00",
+    "source": "ユナイテッド公式",
+    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
   }
 ]
