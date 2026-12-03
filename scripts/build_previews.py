@@ -1221,6 +1221,20 @@ def thunder_extra(next_game, preview):
             for x in top
         ]
         preview["players_note"] = "リーグH公式の個人ランキング(得点)から"
+    elif st:
+        # 個人ランキングは上位10人だけなので、相手の選手が1人もいないことがある(2026/12/2 追加)。
+        # そのときは、相手の試合ごとのページから数えた今季の得点(thunder_opponent が scorers に入れた分)の上位3人
+        rows = [r for r in (st.get("scorers") or {}).get("rows") or []
+                if "ブルーサンダー" not in r.get("team", "") and leagueh.same_team(next_game["opponent"], r.get("team", ""))
+                and r.get("goals", 0) > 0]
+        rows.sort(key=lambda r: (-r.get("goals", 0), -r.get("shots", 0)))
+        if rows:
+            preview["key_players"] = [
+                {"number": r.get("number", ""), "name": r["name"], "position": r.get("position", ""),
+                 "stat": f"今季{r['goals']}得点({r.get('games', 0)}試合)", "photo": r.get("photo", "")}
+                for r in rows[:3]
+            ]
+            preview["players_note"] = "リーグH公式の試合ごとの記録から数えた今季の得点"
 
 
 # 丸岡RUCK公式の選手紹介(写真・身長・出身地)。1回の実行で読めた分を、得点の表と誕生日のデータの両方で使う
