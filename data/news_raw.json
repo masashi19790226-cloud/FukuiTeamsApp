@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:1431589420759227082",
-    "team": "RAC",
-    "title": "福井丸岡ＲＵＣＫ Ｕ２０頂点 フットサル日本ＡＭＣカップ | スポーツ | 福井のニュース - 福井新聞",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/reader/2726314&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1NIrj9nKJjc9Mw3iVHBtSK",
-    "published": "2026-10-19T20:26:27Z",
-    "detected_at": "2026-10-19T23:51:38.634481+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:1509001780084818410",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ パブリックビューイング 先日の新潟戦 - Instagram",
@@ -8575,5 +8567,21 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://spaia.jp/basketball/bleague/b2/game-detail%3Fgame_id%3D507429&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0tUXt9zuY7muhQ-Cy_Kadc",
     "published": "2026-12-03T17:39:15Z",
     "detected_at": "2026-12-03T20:01:18.679120+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8328146690978444511",
+    "team": "BLOWINDS",
+    "title": "東京ユナイテッドバスケットボールクラブ vs 福井ブローウィンズリセールチケット一覧 - チケジャム",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ticketjam.jp/tickets/fukuiblowinds/event_groups/362967&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3HTc3ifEajn2YB8LS2M2yI",
+    "published": "2026-12-03T14:53:40Z",
+    "detected_at": "2026-12-03T20:41:06.313063+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8271347191632139336",
+    "team": "BLOWINDS",
+    "title": "【企業連携】吉勝重建×福井ブローウィンズ バスケットボール寄贈 - 福井県立丸岡高等学校",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.maruoka-h.ed.jp/archives/12026&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0pzkj-3iBRCFJqtrGNlOZ4",
+    "published": "2026-12-03T14:14:12Z",
+    "detected_at": "2026-12-03T20:41:06.313088+00:00"
   }
 ]
