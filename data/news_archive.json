@@ -1,5 +1,15 @@
 [
   {
+    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261021de63032",
+    "team": "THUNDER",
+    "title": "ハンドボール 福井永平寺ブルーサンダー 開幕戦は黒星 福井",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261021de63032",
+    "published": "2026-10-20T20:57:00+00:00",
+    "source": "news.web",
+    "image": "https://www.bing.com/th?id=ONUT.ZhHLvWM0EsUdS79Kj8Qt7Q&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-21T10:26:07.573773+00:00"
+  },
+  {
     "id": "bing:https://www.fukuishimbun.co.jp/articles/reader/2727230",
     "team": "THUNDER",
     "title": "ハンドボールリーグH 福井永平寺 初戦惜敗 前半リード ミスから失点",
