@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T04:01:17.185853+00:00",
- "cursor": 3,
+ "updated_at": "2026-12-04T04:21:21.500237+00:00",
+ "cursor": 13,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -940,6 +940,13 @@
    }
   ],
   "BLOWINDS|トレイボイド": [
+   {
+    "title": "42点で負けた夜から2か月、ボイドは負けた日ほど多く打っていた ...",
+    "link": "https://note.com/ballbeats_jp/n/n440748071afa",
+    "published": "2026-12-03T20:21:00+00:00",
+    "source": "note",
+    "detected_at": "2026-12-04T04:21:21.500237+00:00"
+   },
    {
     "title": "自分が一番輝ける場所へ（横浜エクセレンス 長谷川比源）",
     "link": "https://news.yahoo.co.jp/articles/ae30fc5642037f12e860a319ff579137f59d3a3c",
