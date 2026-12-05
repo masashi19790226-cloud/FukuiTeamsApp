@@ -72,28 +72,12 @@
     "detected_at": "2026-10-21T15:31:53.105290+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:6328453556466093098",
-    "team": "THUNDER",
-    "title": "2026-27リーグH レギュラーシーズン VS 福井永平寺ブルーサンダー | 大同特殊鋼PhenixTOKAI",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.daido-sports.jp/phenix/games/51th_league_261020/&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw26K3760NSzkuWkQrppfqGG",
-    "published": "2026-10-21T03:17:33Z",
-    "detected_at": "2026-10-21T15:31:53.105340+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13313939466900835833",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【イベント】 第6回大人サッカー教室を開催しました⚽️ ゲスト ...",
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2112861459784802637&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw17oBA7xkjh-S7XI5gWPzyx",
     "published": "2026-10-21T11:03:22Z",
     "detected_at": "2026-10-21T19:40:55.843366+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:16800665336927886360",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"  HAPPY BIRTHDAY   本日10月21日は #野村魁 選手26歳のお ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2112740661355270363&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1Iaf93-4txWEsE_l1Fq6Ty",
-    "published": "2026-10-21T03:19:03Z",
-    "detected_at": "2026-10-21T19:40:55.843407+00:00"
   },
   {
     "id": "bing:https://digitalpr.jp/r/146531",
@@ -8531,5 +8515,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/FBC_PR/status/2128814424567992583/video/1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2H-IFNEiSu0mhw_UXJo77U",
     "published": "2026-12-04T12:44:01Z",
     "detected_at": "2026-12-04T23:21:16.695094+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1386394196702602867",
+    "team": "BLOWINDS",
+    "title": ". Game day   アウェーで同地区2位の福井ブローウィンズとの直接対決     チーム一丸となって ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/photo.php%3Ffbid%3D1685236812969484%26set%3Da.280853890074457%26type%3D3&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1rHjClnHVr2p_uZ5Bmyeis",
+    "published": "2026-12-05T01:13:25Z",
+    "detected_at": "2026-12-05T03:21:07.386971+00:00"
   }
 ]
