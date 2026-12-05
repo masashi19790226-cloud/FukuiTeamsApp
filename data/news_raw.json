@@ -8489,5 +8489,15 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-05T10:21:16.134775+00:00"
+  },
+  {
+    "id": "bing:https://www.47news.jp/15335412.html",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、かつての同僚から「痛い恩返し」 Bリーグ ...",
+    "link": "https://www.47news.jp/15335412.html",
+    "published": "2026-12-05T02:02:00+00:00",
+    "source": "47NEWS",
+    "image": "",
+    "detected_at": "2026-12-05T10:41:08.366055+00:00"
   }
 ]
