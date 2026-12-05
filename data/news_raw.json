@@ -48,22 +48,6 @@
     "detected_at": "2026-10-21T15:31:53.105191+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:15623934445165868545",
-    "team": "THUNDER",
-    "title": "141 ゲスト：福井永平寺ブルーサンダー 熊谷選手・玉井選手・落田選手 登場！ - JFN Pods",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://jfn-pods.com/program/300007078/voice/8Rvg7JGKM0&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw160NLsTmHZRljUj0-MDcXK",
-    "published": "2026-10-21T07:51:32Z",
-    "detected_at": "2026-10-21T15:31:53.105224+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:12781521128281742762",
-    "team": "THUNDER",
-    "title": "141 ゲスト：福井永平寺ブルーサンダー 熊谷選手・玉井選手・落田選手 登場！ - radiko",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://radiko.jp/podcast/episodes/8803a1fa-b0ad-4337-a8ee-ee21d51d550d%3Fplay%3Dauto&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw26jv4N00xt_DgX0nqTZUMw",
-    "published": "2026-10-21T07:46:25Z",
-    "detected_at": "2026-10-21T15:31:53.105290+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13313939466900835833",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【イベント】 第6回大人サッカー教室を開催しました⚽️ ゲスト ...",
@@ -8523,5 +8507,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DT9LJxI8DjQc&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw0BAFkYEt5Itj-2TI8p1dVx",
     "published": "2026-12-04T19:18:00Z",
     "detected_at": "2026-12-05T04:41:06.374869+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2764597",
+    "team": "THUNDER",
+    "title": "福井永平寺ブルーサンダー、宮城に競り負け3連勝ならず ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2764597",
+    "published": "2026-12-04T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.mrWhIvS3eFEvTJNyxewdRQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-05T08:01:22.802669+00:00"
   }
 ]
