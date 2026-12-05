@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:13313939466900835833",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"【イベント】 第6回大人サッカー教室を開催しました⚽️ ゲスト ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2112861459784802637&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw17oBA7xkjh-S7XI5gWPzyx",
-    "published": "2026-10-21T11:03:22Z",
-    "detected_at": "2026-10-21T19:40:55.843366+00:00"
-  },
-  {
     "id": "bing:https://digitalpr.jp/r/146531",
     "team": "BLOWINDS",
     "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
@@ -8515,5 +8507,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2764633&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0C6pNUpmQ2hTEfNjHb2YyN",
     "published": "2026-12-05T10:10:26Z",
     "detected_at": "2026-12-05T11:01:12.660996+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1769139787672049890",
+    "team": "BLOWINDS",
+    "title": "「福井ブローウィンズ アイシン」の検索結果 - Yahoo!ニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/search%3Fp%3D%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%2B%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25B7%25E3%2583%25B3&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw14vrkc7SfhJV7QhSl_qbrw",
+    "published": "2026-12-05T08:46:30Z",
+    "detected_at": "2026-12-05T11:21:06.220479+00:00"
+  },
+  {
+    "id": "bing:https://www.msn.com/ja-jp/sports/basketball/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%90%8C%E5%83%9A%E3%81%8B%E3%82%89-%E7%97%9B%E3%81%84%E6%81%A9%E8%BF%94%E3%81%97-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC13%E7%AF%80-%E9%A6%96%E4%BD%8D-%E6%A8%AA%E6%B5%9C%E6%88%A6/ar-AA2iUAnE",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、かつての同僚から「痛い恩返し」 Bリーグ ...",
+    "link": "https://www.msn.com/ja-jp/sports/basketball/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%90%8C%E5%83%9A%E3%81%8B%E3%82%89-%E7%97%9B%E3%81%84%E6%81%A9%E8%BF%94%E3%81%97-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC13%E7%AF%80-%E9%A6%96%E4%BD%8D-%E6%A8%AA%E6%B5%9C%E6%88%A6/ar-AA2iUAnE",
+    "published": "2026-12-05T02:02:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.IPM95Kz0kOJgbsjfx7QUwA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-05T11:21:06.656158+00:00"
   }
 ]
