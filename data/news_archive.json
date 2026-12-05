@@ -1,5 +1,35 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51743",
+    "team": "BLOWINDS",
+    "title": "【10/23(金)新商品】第6節 さいたまブロンコス戦 新グッズ販売のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51743",
+    "published": "2026-10-21T09:00:00+09:00",
+    "detected_at": "2026-10-21T10:26:07.893415+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/KV_1023_newitem.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51728",
+    "team": "BLOWINDS",
+    "title": "【第11節】11/21（土）、22（日）vs 新潟アルビレックスBB戦 冠パートナー決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51728",
+    "published": "2026-10-21T09:00:00+09:00",
+    "detected_at": "2026-10-21T10:26:07.893415+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E6%95%A6%E8%B3%80%E9%96%8B%E5%82%AC%E3%83%8F%E3%82%99%E3%83%8A%E3%83%BC.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51742",
+    "team": "BLOWINDS",
+    "title": "2025-26シーズン クラブ決算概要および2027-28シーズン「B.ONEライセンス」交付のご報告～地域とともに成長し、さらなる挑戦へ～",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51742",
+    "published": "2026-10-21T09:00:00+09:00",
+    "detected_at": "2026-10-21T10:26:07.893415+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:6340889385745297511",
     "team": "THUNDER",
     "title": "福井永平寺ブルーサンダー、黒星発進 ハンドボール「リーグH」",
