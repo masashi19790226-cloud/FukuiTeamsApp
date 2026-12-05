@@ -213,19 +213,85 @@
     "my_score": 84,
     "opponent_score": 64,
     "checked_at": "2026-10-14T13:09:41.294748",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507235"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507235",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 20,
+        "opp": 20
+      },
+      {
+        "label": "2Q",
+        "my": 17,
+        "opp": 18
+      },
+      {
+        "label": "3Q",
+        "my": 29,
+        "opp": 11
+      },
+      {
+        "label": "4Q",
+        "my": 18,
+        "opp": 15
+      }
+    ]
   },
   "bw08": {
     "my_score": 60,
     "opponent_score": 89,
     "checked_at": "2026-10-17T07:56:08.973840",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507253"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507253",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 17,
+        "opp": 27
+      },
+      {
+        "label": "2Q",
+        "my": 15,
+        "opp": 19
+      },
+      {
+        "label": "3Q",
+        "my": 2,
+        "opp": 19
+      },
+      {
+        "label": "4Q",
+        "my": 26,
+        "opp": 24
+      }
+    ]
   },
   "bw09": {
     "my_score": 67,
     "opponent_score": 73,
     "checked_at": "2026-10-18T08:34:29.074739",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507254"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507254",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 20,
+        "opp": 20
+      },
+      {
+        "label": "2Q",
+        "my": 24,
+        "opp": 13
+      },
+      {
+        "label": "3Q",
+        "my": 14,
+        "opp": 21
+      },
+      {
+        "label": "4Q",
+        "my": 9,
+        "opp": 19
+      }
+    ]
   },
   "th01": {
     "my_score": 26,
@@ -267,19 +333,85 @@
     "my_score": 65,
     "opponent_score": 78,
     "checked_at": "2026-10-24T11:54:16.034805",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507277"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507277",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 14,
+        "opp": 21
+      },
+      {
+        "label": "2Q",
+        "my": 25,
+        "opp": 23
+      },
+      {
+        "label": "3Q",
+        "my": 9,
+        "opp": 17
+      },
+      {
+        "label": "4Q",
+        "my": 17,
+        "opp": 17
+      }
+    ]
   },
   "bw11": {
     "my_score": 64,
     "opponent_score": 89,
     "checked_at": "2026-10-28T15:19:30.908807",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507278"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507278",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 15,
+        "opp": 26
+      },
+      {
+        "label": "2Q",
+        "my": 15,
+        "opp": 22
+      },
+      {
+        "label": "3Q",
+        "my": 12,
+        "opp": 22
+      },
+      {
+        "label": "4Q",
+        "my": 22,
+        "opp": 19
+      }
+    ]
   },
   "bw12": {
     "my_score": 83,
     "opponent_score": 62,
     "checked_at": "2026-10-31T09:01:32.521618",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507305"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507305",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 11,
+        "opp": 24
+      },
+      {
+        "label": "2Q",
+        "my": 22,
+        "opp": 13
+      },
+      {
+        "label": "3Q",
+        "my": 25,
+        "opp": 13
+      },
+      {
+        "label": "4Q",
+        "my": 25,
+        "opp": 12
+      }
+    ]
   },
   "th03": {
     "my_score": 35,
@@ -303,25 +435,113 @@
     "my_score": 80,
     "opponent_score": 78,
     "checked_at": "2026-11-01T08:41:36.758437",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507306"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507306",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 19,
+        "opp": 15
+      },
+      {
+        "label": "2Q",
+        "my": 22,
+        "opp": 21
+      },
+      {
+        "label": "3Q",
+        "my": 22,
+        "opp": 15
+      },
+      {
+        "label": "4Q",
+        "my": 17,
+        "opp": 27
+      }
+    ]
   },
   "bw14": {
     "my_score": 78,
     "opponent_score": 75,
     "checked_at": "2026-11-04T13:21:38.195009",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507318"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507318",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 20,
+        "opp": 22
+      },
+      {
+        "label": "2Q",
+        "my": 21,
+        "opp": 13
+      },
+      {
+        "label": "3Q",
+        "my": 15,
+        "opp": 23
+      },
+      {
+        "label": "4Q",
+        "my": 22,
+        "opp": 17
+      }
+    ]
   },
   "bw15": {
     "my_score": 66,
     "opponent_score": 77,
     "checked_at": "2026-11-07T09:01:44.873801",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507333"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507333",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 17,
+        "opp": 21
+      },
+      {
+        "label": "2Q",
+        "my": 18,
+        "opp": 18
+      },
+      {
+        "label": "3Q",
+        "my": 14,
+        "opp": 25
+      },
+      {
+        "label": "4Q",
+        "my": 17,
+        "opp": 13
+      }
+    ]
   },
   "bw16": {
     "my_score": 69,
     "opponent_score": 85,
     "checked_at": "2026-11-08T07:41:38.313774",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507334"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507334",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 15,
+        "opp": 23
+      },
+      {
+        "label": "2Q",
+        "my": 23,
+        "opp": 24
+      },
+      {
+        "label": "3Q",
+        "my": 11,
+        "opp": 18
+      },
+      {
+        "label": "4Q",
+        "my": 20,
+        "opp": 20
+      }
+    ]
   },
   "vc01": {
     "my_score": 2,
@@ -523,7 +743,19 @@
     "my_score": 1,
     "opponent_score": 0,
     "checked_at": "2026-11-13T07:24:25.915706",
-    "source_url": "https://fukuiunited.co.jp/"
+    "source_url": "https://fukuiunited.co.jp/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 0
+      }
+    ]
   },
   "th04": {
     "my_score": 24,
@@ -547,19 +779,44 @@
     "my_score": 1,
     "opponent_score": 1,
     "checked_at": "2026-11-14T08:55:16.693831",
-    "source_url": "https://fukuiunited.co.jp/"
+    "source_url": "https://fukuiunited.co.jp/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 1
+      }
+    ]
   },
   "rc16": {
     "my_score": 1,
     "opponent_score": 2,
     "checked_at": "2026-11-15T07:01:44.079672",
-    "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
+    "source_url": "https://w-fleague.jp/club/maruoka/schedule.html",
+    "periods_tried": "2026-12-06"
   },
   "un23": {
     "my_score": 0,
     "opponent_score": 0,
     "checked_at": "2026-11-15T14:22:06.409101",
-    "source_url": "https://fukuiunited.co.jp/"
+    "source_url": "https://fukuiunited.co.jp/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 0
+      }
+    ]
   },
   "th05": {
     "my_score": 27,
@@ -583,13 +840,57 @@
     "my_score": 81,
     "opponent_score": 59,
     "checked_at": "2026-11-21T09:22:15.253938",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507381"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507381",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 19,
+        "opp": 23
+      },
+      {
+        "label": "2Q",
+        "my": 25,
+        "opp": 11
+      },
+      {
+        "label": "3Q",
+        "my": 19,
+        "opp": 11
+      },
+      {
+        "label": "4Q",
+        "my": 18,
+        "opp": 14
+      }
+    ]
   },
   "bw18": {
     "my_score": 84,
     "opponent_score": 69,
     "checked_at": "2026-11-22T07:41:47.442250",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507382"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507382",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 30,
+        "opp": 23
+      },
+      {
+        "label": "2Q",
+        "my": 11,
+        "opp": 17
+      },
+      {
+        "label": "3Q",
+        "my": 13,
+        "opp": 16
+      },
+      {
+        "label": "4Q",
+        "my": 30,
+        "opp": 13
+      }
+    ]
   },
   "th06": {
     "my_score": 27,
@@ -631,19 +932,64 @@
     "my_score": 60,
     "opponent_score": 80,
     "checked_at": "2026-11-28T07:41:56.964664",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507405"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507405",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 16,
+        "opp": 18
+      },
+      {
+        "label": "2Q",
+        "my": 17,
+        "opp": 15
+      },
+      {
+        "label": "3Q",
+        "my": 18,
+        "opp": 21
+      },
+      {
+        "label": "4Q",
+        "my": 9,
+        "opp": 26
+      }
+    ]
   },
   "rc12": {
     "my_score": 0,
     "opponent_score": 0,
     "checked_at": "2026-11-28T09:21:42.603289",
-    "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
+    "source_url": "https://w-fleague.jp/club/maruoka/schedule.html",
+    "periods_tried": "2026-12-06"
   },
   "bw20": {
     "my_score": 83,
     "opponent_score": 75,
     "checked_at": "2026-11-29T07:42:01.242482",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507406"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507406",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 17,
+        "opp": 25
+      },
+      {
+        "label": "2Q",
+        "my": 20,
+        "opp": 15
+      },
+      {
+        "label": "3Q",
+        "my": 20,
+        "opp": 24
+      },
+      {
+        "label": "4Q",
+        "my": 26,
+        "opp": 11
+      }
+    ]
   },
   "th08": {
     "my_score": 28,
@@ -667,6 +1013,28 @@
     "my_score": 76,
     "opponent_score": 90,
     "checked_at": "2026-12-05T09:01:44.624702",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507429"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507429",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 12,
+        "opp": 25
+      },
+      {
+        "label": "2Q",
+        "my": 24,
+        "opp": 24
+      },
+      {
+        "label": "3Q",
+        "my": 22,
+        "opp": 19
+      },
+      {
+        "label": "4Q",
+        "my": 18,
+        "opp": 22
+      }
+    ]
   }
 }
