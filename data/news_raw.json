@@ -1,15 +1,5 @@
 [
   {
-    "id": "bing:https://digitalpr.jp/r/146531",
-    "team": "BLOWINDS",
-    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
-    "link": "https://digitalpr.jp/r/146531",
-    "published": "2026-10-21T17:00:00+00:00",
-    "source": "デジタルPRプラットフォーム",
-    "image": "https://www.bing.com/th?id=ONUT.NdLwFqyGzwXIywepUaNjwQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-22T06:38:26.730803+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:8999218917957188827",
     "team": "BLOWINDS",
     "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ大将の1日店長に！限定シール ...",
@@ -74,16 +64,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DSdhrvNXRFEg&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1rCRHOVPZzdwlnGcHYB0rK",
     "published": "2026-10-22T10:50:04Z",
     "detected_at": "2026-10-22T14:32:37.593215+00:00"
-  },
-  {
-    "id": "bing:https://kawasaki.keizai.biz/release/669959/",
-    "team": "BLOWINDS",
-    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
-    "link": "https://kawasaki.keizai.biz/release/669959/",
-    "published": "2026-10-21T17:00:00+00:00",
-    "source": "川崎経済新聞",
-    "image": "https://www.bing.com/th?id=ONUT.RFoqyHlEGgKI8F1YBlSr4g&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-22T14:32:38.290585+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:14717277429720609806",
