@@ -48,16 +48,6 @@
     "detected_at": "2026-10-22T12:30:51.873762+00:00"
   },
   {
-    "id": "bing:https://www.asahi.com/and/pressrelease/16986784",
-    "team": "BLOWINDS",
-    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
-    "link": "https://www.asahi.com/and/pressrelease/16986784",
-    "published": "2026-10-21T23:00:00+00:00",
-    "source": "朝日新聞デジタル",
-    "image": "",
-    "detected_at": "2026-10-22T12:30:52.477224+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11623255840061665830",
     "team": "BLOWINDS",
     "title": "【チームの起爆剤】フィジカルドライブ＆止まらないスリー！｜川島聖那｜福井ブローウィンズ",
@@ -1078,16 +1068,6 @@
     "detected_at": "2026-10-30T01:41:09.140789+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_EVENT.JPG"
-  },
-  {
-    "id": "bing:https://www.afpbb.com/articles/-/3658909",
-    "team": "BLOWINDS",
-    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
-    "link": "https://www.afpbb.com/articles/-/3658909",
-    "published": "2026-10-21T23:00:00+00:00",
-    "source": "AFPBB News",
-    "image": "https://www.bing.com/th?id=ONUT.nPnlgJ4oszeD2Jw3NhDKnA&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T02:01:08.837476+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:13650220860686634918",
@@ -8587,5 +8567,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.sl3Kp0-UcQlWLKOh5lrpAQ&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-05T22:41:16.274502+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6925926650277718073",
+    "team": "BLOWINDS",
+    "title": "首位横浜と対戦、かつての同僚に40得点許し敗れる 福井ブローウィンズ バスケBリーグワン",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/8783a9c846f3a34ed151a519c23e838fe1e9ec1f&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0IvQNo3rbtKcorz8QjNQJp",
+    "published": "2026-12-05T22:37:38Z",
+    "detected_at": "2026-12-05T23:01:14.346814+00:00"
   }
 ]
