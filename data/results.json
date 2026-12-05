@@ -644,5 +644,23 @@
     "opponent_score": 75,
     "checked_at": "2026-11-29T07:42:01.242482",
     "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507406"
+  },
+  "th08": {
+    "my_score": 28,
+    "opponent_score": 29,
+    "checked_at": "2026-12-05T06:41:52.152870",
+    "source_url": "https://leagueh.jp/schedule/511M57/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 18,
+        "opp": 18
+      },
+      {
+        "label": "後半",
+        "my": 10,
+        "opp": 11
+      }
+    ]
   }
 }

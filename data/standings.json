@@ -1732,7 +1732,7 @@
         }
       }
     },
-    "updated_at": "2026-12-05T06:22:53.126144+00:00"
+    "updated_at": "2026-12-05T06:42:59.324887+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3474,7 +3474,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-05T06:22:53.126144+00:00"
+    "updated_at": "2026-12-05T06:42:59.324887+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-05",
@@ -9676,7 +9676,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-05T06:22:53.126144+00:00"
+    "updated_at": "2026-12-05T06:42:59.324887+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -9745,15 +9745,15 @@
           "rank": 5,
           "team": "レッドトルネード佐賀",
           "slug": "redtornado",
-          "points": 10,
-          "played": 8,
-          "win": 5,
+          "points": 12,
+          "played": 9,
+          "win": 6,
           "draw": 0,
           "lose": 3,
-          "gf": 260,
-          "ga": 217,
-          "gd": 43,
-          "record": "5勝3敗"
+          "gf": 294,
+          "ga": 239,
+          "gd": 55,
+          "record": "6勝3敗"
         },
         {
           "rank": 6,
@@ -9774,14 +9774,14 @@
           "team": "安芸高田わくながハンドボールクラブ",
           "slug": "wakunaga",
           "points": 9,
-          "played": 7,
+          "played": 8,
           "win": 4,
           "draw": 1,
-          "lose": 2,
-          "gf": 168,
-          "ga": 180,
-          "gd": -12,
-          "record": "4勝2敗1分"
+          "lose": 3,
+          "gf": 190,
+          "ga": 214,
+          "gd": -24,
+          "record": "4勝3敗1分"
         },
         {
           "rank": 8,
@@ -11592,1575 +11592,1542 @@
           "rank": 19
         },
         {
-          "name": "藤川 翔大",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 48,
-          "shots": 80,
+          "name": "杉岡 尚樹",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 52,
+          "shots": 65,
           "games": 8,
-          "number": "15",
-          "position": "LB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31179.jpg",
+          "number": "9",
+          "position": "LW",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30630.jpg",
           "rank": 1
         },
         {
-          "name": "首藤 大輝",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 43,
-          "shots": 69,
+          "name": "吉野 樹",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 30,
+          "shots": 50,
           "games": 8,
-          "number": "30",
-          "position": "CB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31889.jpg",
+          "number": "23",
+          "position": "LB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30631.jpg",
           "rank": 2
         },
         {
-          "name": "後藤 隼",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 32,
-          "shots": 47,
-          "games": 7,
-          "number": "24",
-          "position": "LW",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31460.jpg",
-          "rank": 3
-        },
-        {
-          "name": "谷藤 要",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 28,
-          "shots": 42,
-          "games": 8,
-          "number": "3",
-          "position": "RW",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31170.jpg",
-          "rank": 4
-        },
-        {
-          "name": "中川 翔太",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 24,
-          "shots": 42,
-          "games": 8,
-          "number": "17",
-          "position": "RB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30939.jpg",
-          "rank": 5
-        },
-        {
-          "name": "中島 遼也",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 15,
-          "shots": 21,
-          "games": 8,
-          "number": "13",
-          "position": "CB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31664.jpg",
-          "rank": 6
-        },
-        {
-          "name": "佐藤 歩",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 13,
-          "shots": 19,
-          "games": 8,
-          "number": "22",
-          "position": "LB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31604.jpg",
-          "rank": 7
-        },
-        {
-          "name": "藤村 勇希",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 12,
-          "shots": 23,
-          "games": 8,
-          "number": "20",
-          "position": "PV",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30756.jpg",
-          "rank": 8
-        },
-        {
-          "name": "立花 志友",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 8,
-          "shots": 13,
-          "games": 7,
-          "number": "26",
-          "position": "LB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31107.jpg",
-          "rank": 9
-        },
-        {
-          "name": "吉原 悠馬",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 8,
-          "shots": 11,
+          "name": "岡本 翔馬",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 29,
+          "shots": 38,
           "games": 8,
           "number": "10",
           "position": "RW",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31638.jpg",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31602.jpg",
+          "rank": 3
+        },
+        {
+          "name": "パウエル パチコフスキー",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 27,
+          "shots": 42,
+          "games": 8,
+          "number": "34",
+          "position": "RB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31527.jpg",
+          "rank": 4
+        },
+        {
+          "name": "アンドレ ゴメス",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 25,
+          "shots": 43,
+          "games": 7,
+          "number": "27",
+          "position": "LB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31759.jpg",
+          "rank": 5
+        },
+        {
+          "name": "富永 聖也",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 23,
+          "shots": 30,
+          "games": 8,
+          "number": "8",
+          "position": "LB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31195.jpg",
+          "rank": 6
+        },
+        {
+          "name": "北詰 明未",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 22,
+          "shots": 30,
+          "games": 7,
+          "number": "24",
+          "position": "CB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30835.jpg",
+          "rank": 7
+        },
+        {
+          "name": "渡部 仁",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 15,
+          "shots": 29,
+          "games": 8,
+          "number": "20",
+          "position": "RB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30238.jpg",
+          "rank": 8
+        },
+        {
+          "name": "松下 海",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 12,
+          "shots": 19,
+          "games": 8,
+          "number": "3",
+          "position": "LW",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31080.jpg",
           "rank": 9
         },
         {
-          "name": "村井 駿祐",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 5,
-          "shots": 6,
+          "name": "髙野 颯太",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 10,
+          "shots": 13,
           "games": 5,
-          "number": "23",
-          "position": "CB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31605.jpg",
+          "number": "17",
+          "position": "LW",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31081.jpg",
+          "rank": 10
+        },
+        {
+          "name": "田代 翔真",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 9,
+          "shots": 13,
+          "games": 7,
+          "number": "33",
+          "position": "PV",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31207.jpg",
           "rank": 11
         },
         {
-          "name": "細田 啓輔",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 3,
-          "shots": 5,
+          "name": "櫻井 睦哉",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 9,
+          "shots": 11,
+          "games": 5,
+          "number": "18",
+          "position": "RW",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31196.jpg",
+          "rank": 11
+        },
+        {
+          "name": "山田 信也",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 8,
+          "shots": 10,
           "games": 8,
           "number": "25",
           "position": "PV",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31459.jpg",
-          "rank": 12
-        },
-        {
-          "name": "阿部 奎太",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 2,
-          "shots": 2,
-          "games": 7,
-          "number": "8",
-          "position": "CB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30938.jpg",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30944.jpg",
           "rank": 13
         },
         {
-          "name": "西原 雄聖",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 2,
-          "shots": 2,
-          "games": 6,
-          "number": "21",
-          "position": "GK",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31453.jpg",
-          "rank": 13
-        },
-        {
-          "name": "佐藤 立盛",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 1,
-          "shots": 4,
+          "name": "小畠 来生",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 5,
+          "shots": 8,
           "games": 7,
           "number": "14",
+          "position": "LB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31491.jpg",
+          "rank": 14
+        },
+        {
+          "name": "トリム コルペルド ジョンセン",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 3,
+          "shots": 16,
+          "games": 8,
+          "number": "30",
           "position": "CB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30744.jpg",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31739.jpg",
           "rank": 15
         },
         {
-          "name": "鈴木 雄大",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
+          "name": "赤嶺 尚太朗",
+          "team": "ブレイヴキングス刈谷",
+          "goals": 3,
+          "shots": 5,
+          "games": 2,
+          "number": "26",
+          "position": "RB",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31870.jpg",
+          "rank": 15
+        },
+        {
+          "name": "岡本 大亮",
+          "team": "ブレイヴキングス刈谷",
           "goals": 1,
           "shots": 1,
           "games": 8,
           "number": "16",
           "position": "GK",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31178.jpg",
-          "rank": 15
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30663.jpg",
+          "rank": 17
         },
         {
-          "name": "川島 豪",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
+          "name": "平尾 克己",
+          "team": "ブレイヴキングス刈谷",
           "goals": 0,
-          "shots": 0,
-          "games": 7,
+          "shots": 1,
+          "games": 3,
           "number": "1",
           "position": "GK",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31303.jpg",
-          "rank": 17
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p31047.jpg",
+          "rank": 18
         },
         {
-          "name": "浅川 律樹",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
+          "name": "加藤 芳規",
+          "team": "ブレイヴキングス刈谷",
           "goals": 0,
           "shots": 0,
-          "games": 2,
-          "number": "27",
-          "position": "PV",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31108.jpg",
-          "rank": 17
-        },
-        {
-          "name": "黒島 太貴",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 0,
-          "shots": 0,
-          "games": 0,
-          "number": "6",
-          "position": "PV",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31659.jpg",
-          "rank": 17
-        },
-        {
-          "name": "山田 隼也",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 0,
-          "shots": 0,
-          "games": 0,
-          "number": "7",
-          "position": "RB",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30409.jpg",
-          "rank": 17
-        },
-        {
-          "name": "廣川 功介",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 0,
-          "shots": 0,
-          "games": 0,
-          "number": "9",
-          "position": "LW",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30940.jpg",
-          "rank": 17
-        },
-        {
-          "name": "藤原 芳輝",
-          "team": "トヨタ自動車東日本レガロッソ宮城",
-          "goals": 0,
-          "shots": 0,
-          "games": 0,
-          "number": "18",
-          "position": "RW",
-          "photo": "https://leagueh.jp/files/2026/player/toyotaej/p30859.jpg",
-          "rank": 17
+          "games": 5,
+          "number": "12",
+          "position": "GK",
+          "photo": "https://leagueh.jp/files/2026/player/bravekings/p30510.jpg",
+          "rank": 18
         }
       ]
     },
     "opp_cache": {
-      "slug": "toyotaej",
+      "slug": "bravekings",
       "games": {
-        "511M01": {
-          "date": "2026-10-12",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 4,
-              "save_total": 5,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 2,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 5,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 1,
-              "shots": 1,
-              "saves": 1,
-              "save_total": 3,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 5,
-              "shots": 6,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 1,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 2,
-              "shots": 2,
-              "saves": 12,
-              "save_total": 28,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 6,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "村井 駿祐",
-              "number": "23",
-              "position": "CB",
-              "goals": 3,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31605"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 3,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 9,
-              "shots": 9,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M22": {
-          "date": "2026-10-31",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 2,
-              "save_total": 4,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 3,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 6,
-              "shots": 16,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 3,
-              "save_total": 13,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 4,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 7,
-              "save_total": 22,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 2,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 9,
-              "shots": 10,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
-              "position": "LB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 3,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
         "511M17": {
           "date": "2026-10-25",
           "players": [
             {
-              "name": "谷藤 要",
+              "name": "松下 海",
               "number": "3",
-              "position": "RW",
-              "goals": 4,
-              "shots": 5,
+              "position": "LW",
+              "goals": 0,
+              "shots": 0,
               "saves": 0,
               "save_total": 0,
-              "pid": "31170"
+              "pid": "31080"
             },
             {
-              "name": "阿部 奎太",
+              "name": "富永 聖也",
               "number": "8",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
+              "position": "LB",
               "goals": 1,
               "shots": 3,
               "saves": 0,
               "save_total": 0,
-              "pid": "30744"
+              "pid": "31195"
             },
             {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 9,
-              "shots": 14,
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 3,
+              "shots": 6,
               "saves": 0,
               "save_total": 0,
-              "pid": "31179"
+              "pid": "30630"
             },
             {
-              "name": "鈴木 雄大",
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 3,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "加藤 芳規",
+              "number": "12",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 6,
+              "save_total": 19,
+              "pid": "30510"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
               "number": "16",
               "position": "GK",
               "goals": 0,
               "shots": 0,
               "saves": 3,
-              "save_total": 11,
-              "pid": "31178"
+              "save_total": 16,
+              "pid": "30663"
             },
             {
-              "name": "中川 翔太",
+              "name": "髙野 颯太",
               "number": "17",
-              "position": "RB",
-              "goals": 1,
-              "shots": 6,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 3,
+              "position": "LW",
+              "goals": 4,
               "shots": 4,
               "saves": 0,
               "save_total": 0,
-              "pid": "30756"
+              "pid": "31081"
             },
             {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 11,
-              "save_total": 32,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
               "goals": 1,
-              "shots": 1,
+              "shots": 4,
               "saves": 0,
               "save_total": 0,
-              "pid": "31604"
+              "pid": "30238"
             },
             {
-              "name": "村井 駿祐",
+              "name": "吉野 樹",
               "number": "23",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31605"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 3,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
-              "position": "LB",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 3,
-              "shots": 8,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M43": {
-          "date": "2026-11-23",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 5,
-              "save_total": 30,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 7,
-              "shots": 9,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 3,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 7,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 3,
-              "save_total": 13,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 4,
-              "shots": 6,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 1,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 1,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "村井 駿祐",
-              "number": "23",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31605"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 1,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
               "position": "LB",
               "goals": 2,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "浅川 律樹",
-              "number": "27",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31108"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 7,
-              "shots": 10,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M33": {
-          "date": "2026-11-14",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 0,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 5,
               "shots": 5,
               "saves": 0,
               "save_total": 0,
-              "pid": "31638"
+              "pid": "30631"
             },
             {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 5,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 4,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 1,
-              "save_total": 14,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 4,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 1,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 5,
-              "save_total": 25,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 1,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "後藤 隼",
+              "name": "北詰 明未",
               "number": "24",
-              "position": "LW",
-              "goals": 4,
-              "shots": 6,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
-              "position": "LB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
               "position": "CB",
-              "goals": 3,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M42": {
-          "date": "2026-11-21",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 8,
-              "shots": 10,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 0,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 7,
-              "shots": 10,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 10,
-              "save_total": 44,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 2,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 2,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 5,
-              "shots": 9,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 1,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
-              "position": "LB",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 4,
-              "shots": 6,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M56": {
-          "date": "2026-11-28",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 9,
-              "save_total": 25,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 1,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "阿部 奎太",
-              "number": "8",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30938"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 1,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 3,
-              "shots": 3,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
-              "goals": 4,
-              "shots": 7,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31179"
-            },
-            {
-              "name": "鈴木 雄大",
-              "number": "16",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 5,
-              "pid": "31178"
-            },
-            {
-              "name": "中川 翔太",
-              "number": "17",
-              "position": "RB",
-              "goals": 2,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30939"
-            },
-            {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 4,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 2,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "村井 駿祐",
-              "number": "23",
-              "position": "CB",
-              "goals": 1,
-              "shots": 2,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31605"
-            },
-            {
-              "name": "後藤 隼",
-              "number": "24",
-              "position": "LW",
-              "goals": 7,
-              "shots": 9,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31460"
-            },
-            {
-              "name": "細田 啓輔",
-              "number": "25",
-              "position": "PV",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31459"
-            },
-            {
-              "name": "立花 志友",
-              "number": "26",
-              "position": "LB",
-              "goals": 3,
-              "shots": 4,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31107"
-            },
-            {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 4,
-              "shots": 8,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31889"
-            }
-          ]
-        },
-        "511M57": {
-          "date": "2026-12-05",
-          "players": [
-            {
-              "name": "川島 豪",
-              "number": "1",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 1,
-              "save_total": 13,
-              "pid": "31303"
-            },
-            {
-              "name": "谷藤 要",
-              "number": "3",
-              "position": "RW",
-              "goals": 3,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31170"
-            },
-            {
-              "name": "吉原 悠馬",
-              "number": "10",
-              "position": "RW",
-              "goals": 1,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31638"
-            },
-            {
-              "name": "中島 遼也",
-              "number": "13",
-              "position": "CB",
-              "goals": 3,
-              "shots": 5,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31664"
-            },
-            {
-              "name": "佐藤 立盛",
-              "number": "14",
-              "position": "CB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30744"
-            },
-            {
-              "name": "藤川 翔大",
-              "number": "15",
-              "position": "LB",
               "goals": 6,
-              "shots": 12,
+              "shots": 9,
               "saves": 0,
               "save_total": 0,
-              "pid": "31179"
+              "pid": "30835"
             },
             {
-              "name": "鈴木 雄大",
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 3,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 6,
+              "shots": 9,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M09": {
+          "date": "2026-10-17",
+          "players": [
+            {
+              "name": "平尾 克己",
+              "number": "1",
+              "position": "GK",
+              "goals": 0,
+              "shots": 1,
+              "saves": 5,
+              "save_total": 16,
+              "pid": "31047"
+            },
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 4,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 5,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
               "number": "16",
               "position": "GK",
               "goals": 0,
               "shots": 0,
               "saves": 6,
-              "save_total": 14,
-              "pid": "31178"
+              "save_total": 17,
+              "pid": "30663"
             },
             {
-              "name": "中川 翔太",
+              "name": "髙野 颯太",
               "number": "17",
+              "position": "LW",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31081"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
               "position": "RB",
-              "goals": 2,
+              "goals": 3,
               "shots": 5,
               "saves": 0,
               "save_total": 0,
-              "pid": "30939"
+              "pid": "30238"
             },
             {
-              "name": "藤村 勇希",
-              "number": "20",
-              "position": "PV",
-              "goals": 0,
-              "shots": 1,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "30756"
-            },
-            {
-              "name": "西原 雄聖",
-              "number": "21",
-              "position": "GK",
-              "goals": 0,
-              "shots": 0,
-              "saves": 2,
-              "save_total": 10,
-              "pid": "31453"
-            },
-            {
-              "name": "佐藤 歩",
-              "number": "22",
-              "position": "LB",
-              "goals": 0,
-              "shots": 0,
-              "saves": 0,
-              "save_total": 0,
-              "pid": "31604"
-            },
-            {
-              "name": "村井 駿祐",
+              "name": "吉野 樹",
               "number": "23",
-              "position": "CB",
-              "goals": 1,
-              "shots": 1,
+              "position": "LB",
+              "goals": 7,
+              "shots": 9,
               "saves": 0,
               "save_total": 0,
-              "pid": "31605"
+              "pid": "30631"
             },
             {
-              "name": "細田 啓輔",
+              "name": "山田 信也",
               "number": "25",
               "position": "PV",
               "goals": 1,
               "shots": 1,
               "saves": 0,
               "save_total": 0,
-              "pid": "31459"
+              "pid": "30944"
             },
             {
-              "name": "立花 志友",
+              "name": "赤嶺 尚太朗",
               "number": "26",
-              "position": "LB",
+              "position": "RB",
               "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31870"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 5,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 2,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 4,
               "shots": 5,
               "saves": 0,
               "save_total": 0,
-              "pid": "31107"
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M31": {
+          "date": "2026-11-14",
+          "players": [
+            {
+              "name": "平尾 克己",
+              "number": "1",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 3,
+              "save_total": 15,
+              "pid": "31047"
             },
             {
-              "name": "浅川 律樹",
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 3,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 7,
+              "shots": 9,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 2,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 0,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 11,
+              "save_total": 21,
+              "pid": "30663"
+            },
+            {
+              "name": "髙野 颯太",
+              "number": "17",
+              "position": "LW",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31081"
+            },
+            {
+              "name": "櫻井 睦哉",
+              "number": "18",
+              "position": "RW",
+              "goals": 3,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31196"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 3,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 4,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
               "number": "27",
+              "position": "LB",
+              "goals": 6,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 5,
+              "shots": 8,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M52": {
+          "date": "2026-11-28",
+          "players": [
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 4,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 6,
+              "shots": 8,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "加藤 芳規",
+              "number": "12",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 3,
+              "save_total": 16,
+              "pid": "30510"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 10,
+              "save_total": 29,
+              "pid": "30663"
+            },
+            {
+              "name": "櫻井 睦哉",
+              "number": "18",
+              "position": "RW",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31196"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 5,
+              "shots": 10,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 1,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 3,
+              "shots": 8,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
               "position": "PV",
               "goals": 0,
               "shots": 0,
               "saves": 0,
               "save_total": 0,
-              "pid": "31108"
+              "pid": "31207"
             },
             {
-              "name": "首藤 大輝",
-              "number": "30",
-              "position": "CB",
-              "goals": 10,
-              "shots": 16,
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 2,
+              "shots": 3,
               "saves": 0,
               "save_total": 0,
-              "pid": "31889"
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M39": {
+          "date": "2026-11-21",
+          "players": [
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 2,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 16,
+              "shots": 17,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "加藤 芳規",
+              "number": "12",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 9,
+              "save_total": 19,
+              "pid": "30510"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 8,
+              "save_total": 17,
+              "pid": "30663"
+            },
+            {
+              "name": "髙野 颯太",
+              "number": "17",
+              "position": "LW",
+              "goals": 3,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31081"
+            },
+            {
+              "name": "櫻井 睦哉",
+              "number": "18",
+              "position": "RW",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31196"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 3,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 2,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 1,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 3,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M06": {
+          "date": "2026-10-12",
+          "players": [
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 6,
+              "shots": 7,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 10,
+              "shots": 11,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "加藤 芳規",
+              "number": "12",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 10,
+              "save_total": 20,
+              "pid": "30510"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 10,
+              "save_total": 18,
+              "pid": "30663"
+            },
+            {
+              "name": "髙野 颯太",
+              "number": "17",
+              "position": "LW",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31081"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 3,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 4,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 3,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 3,
+              "shots": 8,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 2,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M48": {
+          "date": "2026-11-23",
+          "players": [
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 5,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 5,
+              "shots": 9,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 4,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "加藤 芳規",
+              "number": "12",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 1,
+              "save_total": 9,
+              "pid": "30510"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 1,
+              "shots": 1,
+              "saves": 11,
+              "save_total": 36,
+              "pid": "30663"
+            },
+            {
+              "name": "櫻井 睦哉",
+              "number": "18",
+              "position": "RW",
+              "goals": 0,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31196"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 3,
+              "shots": 7,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 3,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 3,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 2,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "アンドレ ゴメス",
+              "number": "27",
+              "position": "LB",
+              "goals": 4,
+              "shots": 7,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31759"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 1,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 4,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
+            }
+          ]
+        },
+        "511M61": {
+          "date": "2026-12-02",
+          "players": [
+            {
+              "name": "平尾 克己",
+              "number": "1",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 7,
+              "save_total": 13,
+              "pid": "31047"
+            },
+            {
+              "name": "松下 海",
+              "number": "3",
+              "position": "LW",
+              "goals": 4,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31080"
+            },
+            {
+              "name": "富永 聖也",
+              "number": "8",
+              "position": "LB",
+              "goals": 4,
+              "shots": 5,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31195"
+            },
+            {
+              "name": "杉岡 尚樹",
+              "number": "9",
+              "position": "LW",
+              "goals": 4,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30630"
+            },
+            {
+              "name": "岡本 翔馬",
+              "number": "10",
+              "position": "RW",
+              "goals": 6,
+              "shots": 7,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31602"
+            },
+            {
+              "name": "小畠 来生",
+              "number": "14",
+              "position": "LB",
+              "goals": 2,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31491"
+            },
+            {
+              "name": "岡本 大亮",
+              "number": "16",
+              "position": "GK",
+              "goals": 0,
+              "shots": 0,
+              "saves": 12,
+              "save_total": 27,
+              "pid": "30663"
+            },
+            {
+              "name": "櫻井 睦哉",
+              "number": "18",
+              "position": "RW",
+              "goals": 2,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31196"
+            },
+            {
+              "name": "渡部 仁",
+              "number": "20",
+              "position": "RB",
+              "goals": 0,
+              "shots": 0,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30238"
+            },
+            {
+              "name": "吉野 樹",
+              "number": "23",
+              "position": "LB",
+              "goals": 4,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30631"
+            },
+            {
+              "name": "北詰 明未",
+              "number": "24",
+              "position": "CB",
+              "goals": 3,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30835"
+            },
+            {
+              "name": "山田 信也",
+              "number": "25",
+              "position": "PV",
+              "goals": 1,
+              "shots": 1,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "30944"
+            },
+            {
+              "name": "赤嶺 尚太朗",
+              "number": "26",
+              "position": "RB",
+              "goals": 1,
+              "shots": 3,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31870"
+            },
+            {
+              "name": "トリム コルペルド ジョンセン",
+              "number": "30",
+              "position": "CB",
+              "goals": 1,
+              "shots": 6,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31739"
+            },
+            {
+              "name": "田代 翔真",
+              "number": "33",
+              "position": "PV",
+              "goals": 4,
+              "shots": 4,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31207"
+            },
+            {
+              "name": "パウエル パチコフスキー",
+              "number": "34",
+              "position": "RB",
+              "goals": 1,
+              "shots": 2,
+              "saves": 0,
+              "save_total": 0,
+              "pid": "31527"
             }
           ]
         }
       }
     },
-    "updated_at": "2026-12-05T06:22:53.126144+00:00"
+    "updated_at": "2026-12-05T06:42:59.324887+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-05",
@@ -16668,6 +16635,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-05T06:22:53.126144+00:00"
+    "updated_at": "2026-12-05T06:42:59.324887+00:00"
   }
 }

@@ -55,7 +55,7 @@
     "my_players_note": "今季20試合の成績から",
     "opp_team_id": "714",
     "summary": "福井は直近5試合で3勝2敗。横浜EXは13勝7敗。前回対戦は10/11 ●74-105。横浜EXは#1 トレイ・ボイド(平均31.3点)に注意。",
-    "updated_at": "2026-12-05T06:22:53.025359+00:00"
+    "updated_at": "2026-12-05T06:42:59.223086+00:00"
   },
   "rc13": {
     "game_id": "rc13",
@@ -96,10 +96,10 @@
     "players_note": "女子Fリーグ公式の得点ランキングから",
     "opp_link": "https://w-fleague.jp/club/kobe/",
     "summary": "丸岡は直近2試合で0勝1敗1分。アルコ神戸は1勝1敗。前回対戦は7/19 ●1-3。アルコ神戸は#32 高橋 京花(今季11得点)に注意。",
-    "updated_at": "2026-12-05T06:22:53.025549+00:00"
+    "updated_at": "2026-12-05T06:42:59.223279+00:00"
   },
-  "th08": {
-    "game_id": "th08",
+  "th09": {
+    "game_id": "th09",
     "team": "THUNDER",
     "my": {
       "label": "福井永平寺",
@@ -108,25 +108,25 @@
       "rank": "11位(勝ち点4)"
     },
     "opp": {
-      "label": "トヨタ自動車東日本レガロッソ宮城",
-      "record": "4勝4敗",
-      "rank": "8位(勝ち点8)",
+      "label": "ブレイヴキングス刈谷",
+      "record": "7勝1敗",
+      "rank": "3位(勝ち点14)",
       "form": ""
     },
     "last_meeting": null,
     "key_players": [
       {
-        "number": "15",
-        "name": "藤川 翔大",
-        "position": "LB",
-        "stat": "今季48得点(リーグ10位)",
-        "photo": "https://leagueh.jp/files/2026/player/toyotaej/p31179.jpg"
+        "number": "9",
+        "name": "杉岡 尚樹",
+        "position": "LW",
+        "stat": "今季52得点(リーグ8位)",
+        "photo": "https://leagueh.jp/files/2026/player/bravekings/p30630.jpg"
       }
     ],
     "players_note": "リーグH公式の個人ランキング(得点)から",
-    "opp_link": "https://leagueh.jp/team/toyotaej/profile/",
-    "summary": "11位の福井永平寺と8位のトヨタ自動車東日本レガロッソ宮城の対戦。福井永平寺は直近5試合で2勝3敗。トヨタ自動車東日本レガロッソ宮城は4勝4敗。トヨタ自動車東日本レガロッソ宮城は#15 藤川 翔大(今季48得点)に注意。",
-    "updated_at": "2026-12-05T06:22:53.025685+00:00"
+    "opp_link": "https://leagueh.jp/team/bravekings/profile/",
+    "summary": "11位の福井永平寺と3位のブレイヴキングス刈谷の対戦。福井永平寺は直近5試合で2勝3敗。ブレイヴキングス刈谷は7勝1敗。ブレイヴキングス刈谷は#9 杉岡 尚樹(今季52得点)に注意。",
+    "updated_at": "2026-12-05T06:42:59.223414+00:00"
   },
   "vc08": {
     "game_id": "vc08",
@@ -170,6 +170,6 @@
     "players_note": "ホッケージャパンリーグ公式の得点ランキングから",
     "opp_link": "https://hjl-hockey.tv/teams?teamID=13&teamYear=2026",
     "summary": "7位のヴェルコスタと8位のBlueSticks SHIGAの対戦。ヴェルコスタは直近5試合で2勝3敗。BlueSticks SHIGAは0勝7敗。前回対戦は5/30 ○2-1。BlueSticks SHIGAは山堀 裕陽(今季2得点)に注意。",
-    "updated_at": "2026-12-05T06:22:53.025757+00:00"
+    "updated_at": "2026-12-05T06:42:59.223491+00:00"
   }
 }
