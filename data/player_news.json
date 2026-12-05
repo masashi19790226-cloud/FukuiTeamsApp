@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T07:21:20.265363+00:00",
- "cursor": 138,
+ "updated_at": "2026-12-05T07:41:19.690574+00:00",
+ "cursor": 9,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1412,6 +1412,13 @@
    }
   ],
   "BLOWINDS|トビンマーカス海舟": [
+   {
+    "title": "トビンが退団",
+    "link": "https://www.chunichi.co.jp/article/1265048",
+    "published": "2026-06-10T13:05:00+00:00",
+    "source": "中日新聞",
+    "detected_at": "2026-12-05T07:41:19.690574+00:00"
+   },
    {
     "title": "信州ブレイブウォリアーズ トビンマーカス海舟が加入",
     "link": "https://www.shinmai.co.jp/news/article/gf01d8k07gcsmgmh3n1tj93g",
