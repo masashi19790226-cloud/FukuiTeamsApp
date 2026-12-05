@@ -21,79 +21,198 @@
     "my_score": 1,
     "opponent_score": 3,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104714"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104714",
+    "periods_tried": "2026-12-06"
   },
   "rc05": {
     "my_score": 0,
     "opponent_score": 4,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104715"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104715",
+    "periods_tried": "2026-12-06"
   },
   "rc06": {
     "my_score": 1,
     "opponent_score": 4,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104723"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104723",
+    "periods_tried": "2026-12-06"
   },
   "rc07": {
     "my_score": 3,
     "opponent_score": 2,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104729"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104729",
+    "periods_tried": "2026-12-06"
   },
   "rc08": {
     "my_score": 4,
     "opponent_score": 5,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104731"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104731",
+    "periods_tried": "2026-12-06"
   },
   "rc09": {
     "my_score": 7,
     "opponent_score": 0,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104737"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104737",
+    "periods_tried": "2026-12-06"
   },
   "rc10": {
     "my_score": 0,
     "opponent_score": 0,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104741"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104741",
+    "periods_tried": "2026-12-06"
   },
   "un01": {
     "my_score": 1,
     "opponent_score": 2,
     "checked_at": "manual: fukuiunited.co.jp LATEST MATCH",
-    "source_url": "https://fukuiunited.co.jp/"
+    "source_url": "https://fukuiunited.co.jp/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 1
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 1
+      }
+    ]
   },
   "bw01": {
     "my_score": 90,
     "opponent_score": 88,
     "checked_at": "manual: 報道(9/26 岐阜戦)",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507167"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507167",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 18,
+        "opp": 21
+      },
+      {
+        "label": "2Q",
+        "my": 28,
+        "opp": 17
+      },
+      {
+        "label": "3Q",
+        "my": 22,
+        "opp": 30
+      },
+      {
+        "label": "4Q",
+        "my": 22,
+        "opp": 20
+      }
+    ]
   },
   "bw02": {
     "my_score": 80,
     "opponent_score": 82,
     "checked_at": "manual: bleague.jp 対戦成績",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507168"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507168",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 23,
+        "opp": 22
+      },
+      {
+        "label": "2Q",
+        "my": 22,
+        "opp": 22
+      },
+      {
+        "label": "3Q",
+        "my": 14,
+        "opp": 16
+      },
+      {
+        "label": "4Q",
+        "my": 21,
+        "opp": 22
+      }
+    ]
   },
   "bw03": {
     "my_score": 77,
     "opponent_score": 70,
     "checked_at": "2026-10-06T12:30:17.870313",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507197"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507197",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 13,
+        "opp": 21
+      },
+      {
+        "label": "2Q",
+        "my": 29,
+        "opp": 11
+      },
+      {
+        "label": "3Q",
+        "my": 16,
+        "opp": 19
+      },
+      {
+        "label": "4Q",
+        "my": 19,
+        "opp": 19
+      }
+    ]
   },
   "bw04": {
     "my_score": 79,
     "opponent_score": 72,
     "checked_at": "2026-10-06T12:30:17.870333",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507198"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507198",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 28,
+        "opp": 24
+      },
+      {
+        "label": "2Q",
+        "my": 21,
+        "opp": 13
+      },
+      {
+        "label": "3Q",
+        "my": 18,
+        "opp": 19
+      },
+      {
+        "label": "4Q",
+        "my": 12,
+        "opp": 16
+      }
+    ]
   },
   "un02": {
     "my_score": 0,
     "opponent_score": 1,
     "checked_at": "2026-10-06T12:30:17.870342",
-    "source_url": "https://fukuiunited.co.jp/"
+    "source_url": "https://fukuiunited.co.jp/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 1
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 0
+      }
+    ]
   },
   "un03": {
     "my_score": 15,
@@ -171,43 +290,147 @@
     "my_score": 3,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:16:08.711319",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6379"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6379",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un16": {
     "my_score": 1,
     "opponent_score": 2,
     "checked_at": "2026-10-06T14:16:12.856952",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6729"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6729",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 2
+      }
+    ]
   },
   "un17": {
     "my_score": 2,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:16:16.674411",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6380"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6380",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un18": {
     "my_score": 4,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:16:20.522886",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6381"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6381",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 3,
+        "opp": 0
+      }
+    ]
   },
   "un19": {
     "my_score": 2,
     "opponent_score": 1,
     "checked_at": "2026-10-06T14:16:24.494002",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6382"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6382",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 2,
+        "opp": 1
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 0
+      }
+    ]
   },
   "bw05": {
     "my_score": 87,
     "opponent_score": 106,
     "checked_at": "2026-10-10T11:58:34.668710",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507217"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507217",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 21,
+        "opp": 31
+      },
+      {
+        "label": "2Q",
+        "my": 15,
+        "opp": 20
+      },
+      {
+        "label": "3Q",
+        "my": 32,
+        "opp": 22
+      },
+      {
+        "label": "4Q",
+        "my": 19,
+        "opp": 33
+      }
+    ]
   },
   "bw06": {
     "my_score": 74,
     "opponent_score": 105,
     "checked_at": "2026-10-11T10:01:23.482982",
-    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507218"
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507218",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 26,
+        "opp": 16
+      },
+      {
+        "label": "2Q",
+        "my": 20,
+        "opp": 24
+      },
+      {
+        "label": "3Q",
+        "my": 13,
+        "opp": 26
+      },
+      {
+        "label": "4Q",
+        "my": 15,
+        "opp": 39
+      }
+    ]
   },
   "bw07": {
     "my_score": 84,
