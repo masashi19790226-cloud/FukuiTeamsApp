@@ -338,6 +338,155 @@ def vercosta_results(dates):
     return found
 
 
+# ---------- クォーター(前後半)ごとの点数 ----------
+# 観戦記録カードの「点の流れ」用に、ブローウィンズ・ユナイテッド・丸岡RUCKの結果にも periods を付ける。
+#   [{"label": "1Q", "my": 12, "opp": 25}, …](バスケは 1Q〜4Q・延長は OT、サッカー・フットサルは 前半・後半)
+# 各期の合計が試合の点数と合わないとき(延長戦・PK戦・読み違いなど)は付けない。
+# 結果を記録した後の試合も、まだ periods が無ければ1回の実行で PERIODS_PER_RUN 試合まで読みに行く。
+# 読んでも見つからなかった試合は periods_tried(日付)を残し、試合から PERIODS_RETRY_DAYS 日を過ぎたら読み直さない。
+
+PERIODS_PER_RUN = 20
+PERIODS_RETRY_DAYS = 3
+BLEAGUE_TEAM_ID = "2891"  # B.LEAGUE での福井ブローウィンズの番号
+# B.LEAGUE の試合ページのボックススコアの PeriodCategory:1〜4 が各クォーター、5 以降が延長(18 が試合全体の合計)
+BLEAGUE_OT_CATEGORIES = range(5, 15)
+
+
+def _json_array_after(page: str, key: str):
+    """ページの中の "key":[ … ] の配列を読む(無ければ [])。history.py と同じ読み方"""
+    i = page.find(f'"{key}":[')
+    if i < 0:
+        return []
+    try:
+        arr, _ = json.JSONDecoder().raw_decode(page, page.index("[", i))
+    except ValueError:
+        return []
+    return arr if isinstance(arr, list) else []
+
+
+def bleague_periods(page: str, my: int, opp: int):
+    """B.LEAGUE の試合ページ(ボックススコア)の選手ごと・クォーターごとの得点を足して、各クォーターの点数を作る"""
+    sums = {}  # (福井か, PeriodCategory) → 得点
+    for r in _json_array_after(page, "HomeBoxscores") + _json_array_after(page, "AwayBoxscores"):
+        if not isinstance(r, dict) or not r.get("PlayerID"):
+            continue  # チーム全体の行などは数えない(選手の行だけ足す)
+        cat = r.get("PeriodCategory")
+        if not isinstance(cat, int) or not (1 <= cat <= 4 or cat in BLEAGUE_OT_CATEGORIES):
+            continue
+        key = (str(r.get("TeamID")) == BLEAGUE_TEAM_ID, cat)
+        sums[key] = sums.get(key, 0) + int(r.get("Point") or 0)
+    cats = sorted({c for _, c in sums})
+    if not all(c in cats for c in (1, 2, 3, 4)):
+        return []
+    periods = []
+    ot = 0
+    for c in cats:
+        if c <= 4:
+            label = f"{c}Q"
+        else:
+            ot += 1
+            label = "OT" if ot == 1 else f"OT{ot}"
+        periods.append({"label": label, "my": sums.get((True, c), 0), "opp": sums.get((False, c), 0)})
+    if sum(p["my"] for p in periods) != my or sum(p["opp"] for p in periods) != opp:
+        print(f"[DEBUG] PERIODS: B.LEAGUE のクォーターの合計が試合の点数({my}-{opp})と合わない {periods}")
+        return []
+    return periods
+
+
+def half_periods(page: str, first: str, second: str, my: int, opp: int, my_left: bool):
+    """「2 / 前半 / 1」「0 / 後半 / 0」のように、ラベルの左右に点数が並ぶページから前半・後半の点数を作る。
+    my_left:自チームが左側に並ぶか。ラベルはページの表記(前半・1st など)、保存するラベルは 前半・後半"""
+    lines = html_to_lines(page)
+    halves = []
+    for word, label in ((first, "前半"), (second, "後半")):
+        for i in range(1, len(lines) - 1):
+            if lines[i] == word and lines[i - 1].isdigit() and lines[i + 1].isdigit():
+                a, b = int(lines[i - 1]), int(lines[i + 1])
+                halves.append({"label": label, "my": a if my_left else b, "opp": b if my_left else a})
+                break
+    if len(halves) != 2:
+        return []
+    if sum(p["my"] for p in halves) != my or sum(p["opp"] for p in halves) != opp:
+        print(f"[DEBUG] PERIODS: 前半・後半の合計が試合の点数({my}-{opp})と合わない {halves}")
+        return []
+    return halves
+
+
+def fill_periods(games, results, now):
+    """記録済みの結果のうち periods が無いブローウィンズ・ユナイテッド・丸岡RUCKの試合に、各期の点数を付ける。
+    付けた(または periods_tried を残した)件数を返す"""
+    by_id = {g["id"]: g for g in games if isinstance(g, dict) and g.get("id")}
+    today = now.strftime("%Y-%m-%d")
+    retry_from = (now - timedelta(days=PERIODS_RETRY_DAYS)).strftime("%Y-%m-%d")
+    changed = 0
+    fetched = 0
+    found = 0
+    for gid in sorted(results, key=lambda k: by_id.get(k, {}).get("date", ""), reverse=True):
+        r = results[gid]
+        game = by_id.get(gid)
+        if not isinstance(r, dict) or not game or r.get("periods"):
+            continue
+        team = game.get("team", "blowinds")
+        if team not in ("blowinds", "united", "rac"):
+            continue
+        # 前に読んで見つからなかった試合は、試合から数日たったら読み直さない
+        if r.get("periods_tried") and game.get("date", "") < retry_from:
+            continue
+        if fetched >= PERIODS_PER_RUN:
+            print(f"[INFO] PERIODS: 今回はここまで(1回に {PERIODS_PER_RUN} 試合まで)")
+            break
+        my, opp = r.get("my_score"), r.get("opponent_score")
+        if not isinstance(my, int) or not isinstance(opp, int):
+            continue
+        url = None
+        src = r.get("source_url") or ""
+        if team == "blowinds" and "game_detail/?ScheduleKey=" in src:
+            url = src if "&tab=" in src else src + "&tab=4"
+        elif team == "rac":
+            if "result.html?gid=" in src:
+                url = src
+            elif game.get("gid"):
+                url = f"https://w-fleague.jp/score/result.html?gid={game['gid']}"
+        elif team == "united":
+            if "result.php?id=" in src:
+                url = src
+            else:
+                # 公式トップの LATEST MATCH から記録した試合は、試合一覧から結果ページを探す
+                try:
+                    game_dt = datetime.strptime(f"{game['date']} {game['time']}", "%Y-%m-%d %H:%M")
+                    _, url = united_score_from_result_pages(game_dt, game)
+                except (KeyError, ValueError):
+                    url = None
+        if not url:
+            continue
+        fetched += 1
+        try:
+            page = fetch_html(url)
+        except Exception as e:
+            print(f"[WARN] PERIODS: {gid} のページを読めませんでした {url} {e!r}")
+            continue
+        if team == "blowinds":
+            periods = bleague_periods(page, my, opp)
+        elif team == "rac":
+            # 女子Fリーグ公式の試合ページは「ホーム 0 1st 0 アウェー」の並び
+            periods = half_periods(page, "1st", "2nd", my, opp, game.get("is_home", True))
+        else:
+            # ユナイテッド公式の結果ページは、ユナイテッドが左側に並ぶ作り
+            periods = half_periods(page, "前半", "後半", my, opp, True)
+        if periods:
+            r["periods"] = periods
+            r.pop("periods_tried", None)
+            found += 1
+            print(f"[INFO] PERIODS: {gid} に各期の点数を記録 {periods}")
+        else:
+            r["periods_tried"] = today
+            print(f"[INFO] PERIODS: {gid} は各期の点数が見つからない {url}")
+        changed += 1
+    if fetched:
+        print(f"[INFO] PERIODS: {fetched} 試合を確認し、{found} 試合に各期の点数を記録")
+    return changed
+
+
 # ---------- メイン ----------
 
 def safe_fetch(name, url):
@@ -377,6 +526,12 @@ def main():
 
     if not pending:
         print("[INFO] 確認が必要な試合はありません")
+        # 記録済みの試合に各期の点数(periods)がまだ無ければ付ける
+        try:
+            if fill_periods(games, results, now):
+                save_json(RESULTS_PATH, results)
+        except Exception as e:
+            print(f"[WARN] PERIODS: 各期の点数の読み取り中にエラー {e!r}")
         return
 
     teams = {g.get("team", "blowinds") for g, _ in pending}
@@ -472,7 +627,14 @@ def main():
         else:
             print(f"[INFO] {label}: まだ結果が見つからない")
 
-    if updated:
+    # 今回記録した試合も含めて、各期の点数(periods)がまだ無い試合に付ける
+    try:
+        filled = fill_periods(games, results, now)
+    except Exception as e:
+        # 各期の点数の読み取りで失敗しても、試合の点数の記録は保存する
+        print(f"[WARN] PERIODS: 各期の点数の読み取り中にエラー {e!r}")
+        filled = 0
+    if updated or filled:
         save_json(RESULTS_PATH, results)
     print(f"[INFO] 更新件数: {updated}")
 
