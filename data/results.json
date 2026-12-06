@@ -1412,6 +1412,27 @@
     "opponent_score": 75,
     "checked_at": "2026-12-06T07:41:42.530647",
     "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507430",
-    "periods_tried": "2026-12-06"
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 17,
+        "opp": 22
+      },
+      {
+        "label": "2Q",
+        "my": 15,
+        "opp": 15
+      },
+      {
+        "label": "3Q",
+        "my": 17,
+        "opp": 23
+      },
+      {
+        "label": "4Q",
+        "my": 18,
+        "opp": 15
+      }
+    ]
   }
 }
