@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-06T11:23:05.720274+00:00",
+    "updated_at": "2026-12-06T11:42:41.438677+00:00",
     "players": [
       {
         "number": "1",
@@ -2279,41 +2279,41 @@
         "key": "PPG",
         "label": "平均得点数",
         "rank": 22,
-        "value": "75.6",
+        "value": "75.2",
         "unit": "点"
       },
       {
         "key": "FG%",
         "label": "フィールドゴール成功率",
-        "rank": 16,
-        "value": "43.8",
+        "rank": 17,
+        "value": "43.5",
         "unit": "%"
       },
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 16,
-        "value": "30.9",
+        "rank": 17,
+        "value": "30.4",
         "unit": "%"
       },
       {
         "key": "FT%",
         "label": "フリースロー成功率",
-        "rank": 23,
-        "value": "64.1",
+        "rank": 22,
+        "value": "65.2",
         "unit": "%"
       },
       {
         "key": "RPG",
         "label": "平均リバウンド数",
-        "rank": 11,
-        "value": "39.8",
+        "rank": 13,
+        "value": "39.5",
         "unit": "本"
       },
       {
         "key": "APG",
         "label": "平均アシスト数",
-        "rank": 18,
+        "rank": 19,
         "value": "18.9",
         "unit": "本"
       },
@@ -2321,18 +2321,18 @@
         "key": "BPG",
         "label": "平均ブロック数",
         "rank": 18,
-        "value": "2.43",
+        "value": "2.45",
         "unit": "本"
       },
       {
         "key": "SPG",
         "label": "平均スティール数",
         "rank": 24,
-        "value": "5.71",
+        "value": "5.86",
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月05日19:11",
+    "team_stats_updated": "2026年12月06日20:28",
     "league": "B.ONE",
     "league_teams": 25,
     "club_photos": {
@@ -4562,7 +4562,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=710&tab=1",
-    "updated_at": "2026-12-06T11:23:06.991421+00:00",
+    "updated_at": "2026-12-06T11:42:44.057181+00:00",
     "players": [
       {
         "number": "0",
@@ -6278,42 +6278,42 @@
         "key": "PPG",
         "label": "平均得点数",
         "rank": 23,
-        "value": "74.8",
+        "value": "73.9",
         "unit": "点"
       },
       {
         "key": "FG%",
         "label": "フィールドゴール成功率",
-        "rank": 22,
-        "value": "41.9",
+        "rank": 23,
+        "value": "41.2",
         "unit": "%"
       },
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 15,
-        "value": "30.9",
+        "rank": 18,
+        "value": "30.2",
         "unit": "%"
       },
       {
         "key": "FT%",
         "label": "フリースロー成功率",
-        "rank": 10,
-        "value": "69.2",
+        "rank": 12,
+        "value": "69.0",
         "unit": "%"
       },
       {
         "key": "RPG",
         "label": "平均リバウンド数",
         "rank": 25,
-        "value": "35.4",
+        "value": "35.0",
         "unit": "本"
       },
       {
         "key": "APG",
         "label": "平均アシスト数",
         "rank": 25,
-        "value": "16.9",
+        "value": "16.8",
         "unit": "本"
       },
       {
@@ -6327,11 +6327,11 @@
         "key": "SPG",
         "label": "平均スティール数",
         "rank": 14,
-        "value": "6.91",
+        "value": "6.96",
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月05日19:11",
+    "team_stats_updated": "2026年12月06日20:28",
     "league": "B.ONE",
     "league_teams": 25,
     "shot_cache": {
