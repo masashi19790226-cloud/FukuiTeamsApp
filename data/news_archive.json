@@ -1,5 +1,25 @@
 [
   {
+    "id": "bing:https://mantan-web.jp/prtimes/article/20261022prt00m200000884a.html",
+    "team": "BLOWINDS",
+    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
+    "link": "https://mantan-web.jp/prtimes/article/20261022prt00m200000884a.html",
+    "published": "2026-10-22T08:00:00+00:00",
+    "source": "MANTANWEB（まんたんウェブ）",
+    "image": "https://www.bing.com/th?id=ONUT.1cMYZ9SwSPfQAB4z-Fr9hw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-22T17:39:53.693732+00:00"
+  },
+  {
+    "id": "bing:https://www.sankei.com/pressrelease/prtimes/4E5UWGLBQ5LW7CBDHJ57OAYJEM/",
+    "team": "BLOWINDS",
+    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
+    "link": "https://www.sankei.com/pressrelease/prtimes/4E5UWGLBQ5LW7CBDHJ57OAYJEM/",
+    "published": "2026-10-22T08:00:00+00:00",
+    "source": "産経ニュース",
+    "image": "https://www.bing.com/th?id=ONUT.TocvtoKhTxCQq-4Cm1ysQg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-23T04:40:07.768223+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:3619806480436876190",
     "team": "BLOWINDS",
     "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ大将の1日店長に！限定シール ...",
