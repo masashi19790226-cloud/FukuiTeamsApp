@@ -264,7 +264,6 @@
           "pk": 0,
           "shots": 76,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
           "number": "7"
         },
         {
@@ -275,7 +274,6 @@
           "pk": 0,
           "shots": 52,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
           "number": "8"
         },
         {
@@ -286,7 +284,6 @@
           "pk": 0,
           "shots": 94,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
           "number": "3"
         },
         {
@@ -362,7 +359,6 @@
           "pk": 0,
           "shots": 54,
           "games": 10,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/SHIBUKAWA_Suzuna.jpg",
           "number": "20"
         },
         {
@@ -470,7 +466,6 @@
           "pk": 0,
           "shots": 34,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
           "number": "23"
         },
         {
@@ -524,7 +519,6 @@
           "pk": 0,
           "shots": 14,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
           "number": "19"
         },
         {
@@ -766,7 +760,6 @@
           "pk": 0,
           "shots": 11,
           "games": 11,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
           "number": "25"
         },
         {
@@ -904,7 +897,6 @@
           "pk": 0,
           "shots": 7,
           "games": 11,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/OKABE_Maho.jpg",
           "number": "5"
         },
         {
@@ -1097,7 +1089,6 @@
           "pk": 0,
           "shots": 30,
           "games": 10,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Kokoro.jpg",
           "number": "9"
         },
         {
@@ -1375,7 +1366,6 @@
           "pk": 0,
           "shots": 19,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
           "number": "10"
         },
         {
@@ -1425,17 +1415,17 @@
       ],
       "photo_report": {
         "福井丸岡ラック": "ok",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
-        "SWHレディース西宮": "14人(前回の分)・得点表に14人",
-        "アルコ神戸": "12人(前回の分)・得点表に12人",
-        "ミネルバ宇部": "6人(前回の分)・得点表に6人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
+        "エスポラーダ北海道イルネーヴェ": "8人・得点表に8人",
+        "バルドラール浦安ラス・ボニータス": "0人・得点表に0人",
+        "立川アスレティックFCレディース": "10人・得点表に10人",
+        "SWHレディース西宮": "14人・得点表に14人",
+        "アルコ神戸": "12人・得点表に12人",
+        "ミネルバ宇部": "6人・得点表に6人",
+        "フウガドールすみだレディース": "18人・得点表に11人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "矢津田明莉": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/43100d2d48fab57d3435a4fad3f0bd43.jpg",
             "大西恋花": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/84dac01f4466b8da3fd82359eefb2263-1.jpg",
@@ -1448,22 +1438,11 @@
           }
         },
         "バルドラール浦安ラス・ボニータス": {
-          "date": "2026-12-06",
-          "photos": {
-            "塚本夏希": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
-            "中村美月": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
-            "江口未珂": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
-            "澁川鈴菜": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/SHIBUKAWA_Suzuna.jpg",
-            "倉持杏子": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
-            "江川凜": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
-            "山本奈波": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
-            "岡部茉帆": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/OKABE_Maho.jpg",
-            "山本想": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Kokoro.jpg",
-            "池内天紀": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg"
-          }
+          "date": "2026-12-07",
+          "photos": {}
         },
         "立川アスレティックFCレディース": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "平井成美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
             "尾田緩奈": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
@@ -1478,7 +1457,7 @@
           }
         },
         "SWHレディース西宮": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "高尾茜利": "https://www.swh2003.com/img/202627-13.jpg",
             "江川涼": "https://www.swh2003.com/img/202627-9.jpg",
@@ -1497,7 +1476,7 @@
           }
         },
         "アルコ神戸": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "高橋京花": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
             "鈴木心菜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
@@ -1514,7 +1493,7 @@
           }
         },
         "ミネルバ宇部": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "浜田莉那": "https://www.minerva-ube.jp/image/2026_minervaube_20.png",
             "田中夢": "https://www.minerva-ube.jp/image/2026_minervaube_19.png",
@@ -1525,7 +1504,7 @@
           }
         },
         "フウガドールすみだレディース": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "photos": {
             "蔀萌香": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1340x2010_v-frms_webp_f83c1416-bd26-4caa-87cb-cc5c6d1fd86f.jpg",
             "庄子彩": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_9482903a-6bac-46fc-a156-a4421cceb0ef.jpg",
@@ -1549,7 +1528,7 @@
         }
       },
       "number_cache": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "numbers": {
           "伊藤唯": "2",
           "齊藤日向子": "3",
@@ -1732,7 +1711,7 @@
         }
       }
     },
-    "updated_at": "2026-12-06T14:42:45.869268+00:00"
+    "updated_at": "2026-12-06T15:10:00.184325+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3474,13 +3453,13 @@
         }
       ]
     },
-    "updated_at": "2026-12-06T14:42:45.869268+00:00"
+    "updated_at": "2026-12-06T15:10:00.184325+00:00"
   },
   "BIRTHDAYS": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "v": 10,
     "manual": "af6e5989a0d7",
-    "updated_at": "2026-12-05T15:11:14.209096+00:00",
+    "updated_at": "2026-12-06T15:10:00.184325+00:00",
     "players": [
       {
         "team": "UNITED",
@@ -9676,7 +9655,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-06T14:42:45.869268+00:00"
+    "updated_at": "2026-12-06T15:10:00.184325+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13127,12 +13106,12 @@
         }
       }
     },
-    "updated_at": "2026-12-06T14:42:45.869268+00:00"
+    "updated_at": "2026-12-06T15:10:00.184325+00:00"
   },
   "ALUMNI": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "v": 5,
-    "updated_at": "2026-12-05T15:11:14.209096+00:00",
+    "updated_at": "2026-12-06T15:10:00.184325+00:00",
     "players": [
       {
         "team": "RAC",
@@ -13142,7 +13121,7 @@
         "kind": "移籍",
         "dest": "バルドラール浦安ラス・ボニータス",
         "link": "https://ruck-fukui.com/archives/5721",
-        "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
+        "photo": "",
         "now": "バルドラール浦安ラス・ボニータス",
         "now_number": "10",
         "now_url": "https://w-fleague.jp/club/urayasu/",
@@ -13294,9 +13273,9 @@
     ]
   },
   "PHOTOS": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "v": 2,
-    "updated_at": "2026-12-05T15:11:14.209096+00:00",
+    "updated_at": "2026-12-06T15:10:00.184325+00:00",
     "teams": {
       "RAC": [
         {
@@ -15824,7 +15803,7 @@
       }
     },
     "roster": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "source_url": "https://hjl-hockey.tv/teams?teamID=4&teamYear=2026",
       "players": [
         {
@@ -15914,6 +15893,14 @@
           "number": "12",
           "position": "FW",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p12.jpg"
+        },
+        {
+          "pid": "8015",
+          "name": "山田 星碧",
+          "reading": "YAMADA SEIA",
+          "number": "13",
+          "position": "FW",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p13.jpg"
         },
         {
           "pid": "926",
@@ -16076,6 +16063,14 @@
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p34.jpg"
         },
         {
+          "pid": "11695",
+          "name": "山田 皇駕",
+          "reading": "Yamada Koga",
+          "number": "35",
+          "position": "MF",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p35.jpg"
+        },
+        {
           "pid": "2291",
           "name": "坂間 星斗",
           "reading": "Sakama Hoshito",
@@ -16100,12 +16095,28 @@
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p39.jpg"
         },
         {
+          "pid": "11696",
+          "name": "宮山 暖生",
+          "reading": "Miyayama Haruki",
+          "number": "40",
+          "position": "MF",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p40.jpg"
+        },
+        {
           "pid": "5122",
           "name": "澁谷 清慈",
           "reading": "Shibuya Seiji",
           "number": "41",
           "position": "FW",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p41.jpg"
+        },
+        {
+          "pid": "11697",
+          "name": "宮崎 晶成",
+          "reading": "Miyazaki Akinari",
+          "number": "42",
+          "position": "FB",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p42.jpg"
         },
         {
           "pid": "1363",
@@ -16116,12 +16127,28 @@
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p43.jpg"
         },
         {
+          "pid": "11698",
+          "name": "太野 雅登",
+          "reading": "Tano Masato",
+          "number": "44",
+          "position": "GK",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p44.jpg"
+        },
+        {
           "pid": "879",
           "name": "谷口 裕人",
           "reading": "Taniguchi Hiroto",
           "number": "45",
           "position": "GK",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p45.jpg"
+        },
+        {
+          "pid": "8016",
+          "name": "南 翔太郎",
+          "reading": "MINAMI SHOTARO",
+          "number": "46",
+          "position": "FB",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p46.jpg"
         }
       ]
     },
@@ -16282,6 +16309,8 @@
           "number": "13",
           "position": "FW",
           "pid": "8015",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p13.jpg",
+          "reading": "YAMADA SEIA",
           "rank": 7
         },
         {
@@ -16345,6 +16374,8 @@
           "number": "35",
           "position": "MF",
           "pid": "11695",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p35.jpg",
+          "reading": "Yamada Koga",
           "rank": 7
         },
         {
@@ -16595,6 +16626,19 @@
           "rank": 7
         },
         {
+          "name": "宮山 暖生",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 0,
+          "starts": 0,
+          "number": "40",
+          "position": "MF",
+          "pid": "11696",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p40.jpg",
+          "reading": "Miyayama Haruki",
+          "rank": 7
+        },
+        {
           "name": "澁谷 清慈",
           "team": "ヴェルコスタ福井",
           "goals": 0,
@@ -16605,6 +16649,19 @@
           "pid": "5122",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p41.jpg",
           "reading": "Shibuya Seiji",
+          "rank": 7
+        },
+        {
+          "name": "宮崎 晶成",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 0,
+          "starts": 0,
+          "number": "42",
+          "position": "FB",
+          "pid": "11697",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p42.jpg",
+          "reading": "Miyazaki Akinari",
           "rank": 7
         },
         {
@@ -16621,6 +16678,19 @@
           "rank": 7
         },
         {
+          "name": "太野 雅登",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 0,
+          "starts": 0,
+          "number": "44",
+          "position": "GK",
+          "pid": "11698",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p44.jpg",
+          "reading": "Tano Masato",
+          "rank": 7
+        },
+        {
           "name": "谷口 裕人",
           "team": "ヴェルコスタ福井",
           "goals": 0,
@@ -16632,9 +16702,22 @@
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p45.jpg",
           "reading": "Taniguchi Hiroto",
           "rank": 7
+        },
+        {
+          "name": "南 翔太郎",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 0,
+          "starts": 0,
+          "number": "46",
+          "position": "FB",
+          "pid": "8016",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p46.jpg",
+          "reading": "MINAMI SHOTARO",
+          "rank": 7
         }
       ]
     },
-    "updated_at": "2026-12-06T14:42:45.869268+00:00"
+    "updated_at": "2026-12-06T15:10:00.184325+00:00"
   }
 }
