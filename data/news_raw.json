@@ -236,16 +236,6 @@
     "detected_at": "2026-10-24T00:04:56.717786+00:00"
   },
   {
-    "id": "bing:https://www.oricon.co.jp/pressrelease/3049906/",
-    "team": "BLOWINDS",
-    "title": "（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ ...",
-    "link": "https://www.oricon.co.jp/pressrelease/3049906/",
-    "published": "2026-10-22T08:46:00+00:00",
-    "source": "ORICON NEWS",
-    "image": "https://www.bing.com/th?id=ONUT.RFoqyHlEGgKI8F1YBlSr4g&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-24T00:04:57.813319+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:1403652092544231220",
     "team": "THUNDER",
     "title": "11月23日 リーグＨ 福井永平寺ブルーサンダー ＶＳ ゴールデンウルヴス福岡 - Teket",
@@ -8525,5 +8515,15 @@
     "detected_at": "2026-12-06T08:41:20.079248+00:00",
     "source": "丸岡RUCK公式",
     "image": ""
+  },
+  {
+    "id": "bing:https://sports.pen-and.co.jp/handball-sho-yamashiro/",
+    "team": "THUNDER",
+    "title": "【ハンドボール】山城翔（元福井永平寺ブルーサンダー）引退 ...",
+    "link": "https://sports.pen-and.co.jp/handball-sho-yamashiro/",
+    "published": "2026-11-27T16:00:00+00:00",
+    "source": "sports.pen-and",
+    "image": "https://www.bing.com/th?id=ONUT.oOO4N7n2pqAOJs4HdDTJug&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-06T09:01:10.837369+00:00"
   }
 ]
