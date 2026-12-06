@@ -32,14 +32,6 @@
     "detected_at": "2026-10-22T17:39:52.731139+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:18403028322140973088",
-    "team": "BLOWINDS",
-    "title": "【写真】（株）アトム×福井ブローウィンズ コラボ企画「ぶーず」がカルビ大将の1日店長に！限定 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://mantan-web.jp/prtimes/article/20261022prt00m200000884a/photopage/001.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw367JOSwDItS3G8zHv2EUwk",
-    "published": "2026-10-22T09:53:49Z",
-    "detected_at": "2026-10-22T17:39:52.731170+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:1172523481843241500",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【お知らせ】 サーバーのシステムメンテナンスに伴い、一時停止 ...",
@@ -8535,5 +8527,25 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.9zyOHfUGPZ7sfwC4NxqFQg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-06T09:41:15.349080+00:00"
+  },
+  {
+    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261206de87260",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ 横浜に連敗",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261206de87260",
+    "published": "2026-12-05T20:29:00+00:00",
+    "source": "news.web",
+    "image": "",
+    "detected_at": "2026-12-06T10:01:15.971377+00:00"
+  },
+  {
+    "id": "bing:https://news.dellows.jp/1538569/",
+    "team": "BLOWINDS",
+    "title": "横浜エクセレンス、福井ブローウィンズに2連勝",
+    "link": "https://news.dellows.jp/1538569/",
+    "published": "2026-12-06T01:45:00+00:00",
+    "source": "news.dellows.jp",
+    "image": "https://www.bing.com/th?id=ONUT.suQnhQrqBsj8vjzZhWrpkQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-06T10:01:15.971391+00:00"
   }
 ]
