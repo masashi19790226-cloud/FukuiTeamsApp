@@ -3,19 +3,22 @@
     "my_score": 3,
     "opponent_score": 0,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104694"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104694",
+    "periods_tried": "2026-12-06"
   },
   "rc02": {
     "my_score": 5,
     "opponent_score": 2,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104704"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104704",
+    "periods_tried": "2026-12-06"
   },
   "rc03": {
     "my_score": 3,
     "opponent_score": 4,
     "checked_at": "manual: ruck-fukui.com/schedules-results",
-    "source_url": "https://w-fleague.jp/score/result.html?gid=104709"
+    "source_url": "https://w-fleague.jp/score/result.html?gid=104709",
+    "periods_tried": "2026-12-06"
   },
   "rc04": {
     "my_score": 1,
@@ -218,73 +221,217 @@
     "my_score": 15,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:20.135569",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6329"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6329",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 3,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 12,
+        "opp": 0
+      }
+    ]
   },
   "un04": {
     "my_score": 1,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:23.848602",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6371"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6371",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 0
+      }
+    ]
   },
   "un05": {
     "my_score": 1,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:27.946002",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6372"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6372",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 0
+      }
+    ]
   },
   "un06": {
     "my_score": 3,
     "opponent_score": 2,
     "checked_at": "2026-10-06T14:15:31.851434",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6373"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6373",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 2
+      },
+      {
+        "label": "後半",
+        "my": 3,
+        "opp": 0
+      }
+    ]
   },
   "un07": {
     "my_score": 6,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:36.005268",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6330"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6330",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 2,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 4,
+        "opp": 0
+      }
+    ]
   },
   "un08": {
     "my_score": 2,
     "opponent_score": 1,
     "checked_at": "2026-10-06T14:15:40.032126",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6331"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6331",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 1
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un09": {
     "my_score": 4,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:44.245934",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6374"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6374",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 2,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un10": {
     "my_score": 0,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:48.433622",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6375"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6375",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 0,
+        "opp": 0
+      }
+    ]
   },
   "un11": {
     "my_score": 2,
     "opponent_score": 2,
     "checked_at": "2026-10-06T14:15:52.586764",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6376"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6376",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 1,
+        "opp": 1
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 1
+      }
+    ]
   },
   "un12": {
     "my_score": 2,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:15:56.962608",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6377"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6377",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un13": {
     "my_score": 1,
     "opponent_score": 2,
     "checked_at": "2026-10-06T14:16:00.756204",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6769"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6769",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 2
+      },
+      {
+        "label": "後半",
+        "my": 1,
+        "opp": 0
+      }
+    ]
   },
   "un14": {
     "my_score": 2,
     "opponent_score": 0,
     "checked_at": "2026-10-06T14:16:04.620808",
-    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6378"
+    "source_url": "https://fukuiunited.co.jp/match/result.php?id=6378",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "後半",
+        "my": 2,
+        "opp": 0
+      }
+    ]
   },
   "un15": {
     "my_score": 3,
