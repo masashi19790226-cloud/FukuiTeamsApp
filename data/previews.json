@@ -1,36 +1,36 @@
 {
-  "bw20c": {
-    "game_id": "bw20c",
+  "bw20d": {
+    "game_id": "bw20d",
     "team": "BLOWINDS",
     "my": {
       "label": "福井",
       "record": "10勝11敗",
-      "form": "○○●○●",
+      "form": "○●○●●",
       "rank": "中地区 2位"
     },
     "opp": {
-      "label": "横浜EX",
-      "record": "14勝7敗",
-      "rank": "中地区 1位",
-      "form": "●●○●○"
+      "label": "山形",
+      "record": "2勝21敗",
+      "rank": "北地区 5位",
+      "form": "●●●●●"
     },
-    "last_meeting": "12/5 ●76-90",
+    "last_meeting": "10/14 ○84-64",
     "key_players": [
       {
-        "number": "1",
-        "name": "トレイ・ボイド",
-        "position": "SG",
-        "stat": "平均31.7点・4.8アシスト"
+        "number": "93",
+        "name": "ノア・ウォーターマン",
+        "position": "C/PF",
+        "stat": "平均17.6点・8.0リバウンド"
       },
       {
-        "number": "34",
-        "name": "ベンジャミン・ローソン",
-        "position": "C/PF",
-        "stat": "平均7.9リバウンド"
+        "number": "8",
+        "name": "村上 慎也",
+        "position": "PG",
+        "stat": "平均3.4アシスト"
       }
     ],
-    "players_note": "今季21試合の成績から",
-    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=714",
+    "players_note": "今季23試合の成績から",
+    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=710",
     "h2h_checked": true,
     "my_key_players": [
       {
@@ -53,9 +53,9 @@
       }
     ],
     "my_players_note": "今季21試合の成績から",
-    "opp_team_id": "714",
-    "summary": "福井は直近5試合で3勝2敗。横浜EXは14勝7敗。前回対戦は12/5 ●76-90。横浜EXは#1 トレイ・ボイド(平均31.7点)に注意。",
-    "updated_at": "2026-12-06T07:22:44.597270+00:00"
+    "opp_team_id": "710",
+    "summary": "福井は直近5試合で2勝3敗。山形は2勝21敗。前回対戦は10/14 ○84-64。山形は#93 ノア・ウォーターマン(平均17.6点)に注意。",
+    "updated_at": "2026-12-06T07:42:33.684696+00:00"
   },
   "rc13": {
     "game_id": "rc13",
@@ -96,7 +96,7 @@
     "players_note": "女子Fリーグ公式の得点ランキングから",
     "opp_link": "https://w-fleague.jp/club/kobe/",
     "summary": "丸岡は直近2試合で0勝1敗1分。アルコ神戸は1勝1敗。前回対戦は7/19 ●1-3。アルコ神戸は#32 高橋 京花(今季11得点)に注意。",
-    "updated_at": "2026-12-06T07:22:44.597452+00:00"
+    "updated_at": "2026-12-06T07:42:33.684840+00:00"
   },
   "th09": {
     "game_id": "th09",
@@ -126,7 +126,7 @@
     "players_note": "リーグH公式の個人ランキング(得点)から",
     "opp_link": "https://leagueh.jp/team/bravekings/profile/",
     "summary": "11位の福井永平寺と3位のブレイヴキングス刈谷の対戦。福井永平寺は直近5試合で2勝3敗。ブレイヴキングス刈谷は7勝1敗。ブレイヴキングス刈谷は#9 杉岡 尚樹(今季52得点)に注意。",
-    "updated_at": "2026-12-06T07:22:44.597590+00:00"
+    "updated_at": "2026-12-06T07:42:33.684970+00:00"
   },
   "vc08": {
     "game_id": "vc08",
@@ -170,6 +170,6 @@
     "players_note": "ホッケージャパンリーグ公式の得点ランキングから",
     "opp_link": "https://hjl-hockey.tv/teams?teamID=13&teamYear=2026",
     "summary": "7位のヴェルコスタと8位のBlueSticks SHIGAの対戦。ヴェルコスタは直近5試合で2勝3敗。BlueSticks SHIGAは0勝7敗。前回対戦は5/30 ○2-1。BlueSticks SHIGAは山堀 裕陽(今季2得点)に注意。",
-    "updated_at": "2026-12-06T07:22:44.597675+00:00"
+    "updated_at": "2026-12-06T07:42:33.685040+00:00"
   }
 }

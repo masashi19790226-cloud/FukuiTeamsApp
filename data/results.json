@@ -1406,5 +1406,12 @@
         "opp": 22
       }
     ]
+  },
+  "bw20c": {
+    "my_score": 67,
+    "opponent_score": 75,
+    "checked_at": "2026-12-06T07:41:42.530647",
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507430",
+    "periods_tried": "2026-12-06"
   }
 }
