@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T20:41:18.153181+00:00",
- "cursor": 15,
+ "updated_at": "2026-12-06T21:01:22.116353+00:00",
+ "cursor": 25,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -524,6 +524,13 @@
    }
   ],
   "BLOWINDS|西野曜": [
+   {
+    "title": "中盤まで互角、終盤シュート精度落ち…福井ブローウィンズ3連勝 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2758582",
+    "published": "2026-11-28T00:30:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-06T21:01:22.116353+00:00"
+   },
    {
     "title": "前半のリード生かせず福井ブローウィンズ逆転負け 新潟 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2725205",
