@@ -8525,5 +8525,15 @@
     "source": "sports.pen-and",
     "image": "https://www.bing.com/th?id=ONUT.oOO4N7n2pqAOJs4HdDTJug&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-06T09:01:10.837369+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2765152",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、首位横浜に連敗 3位に後退 Bリーグワン第13節",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2765152",
+    "published": "2026-12-06T01:15:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.9zyOHfUGPZ7sfwC4NxqFQg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-06T09:41:15.349080+00:00"
   }
 ]
