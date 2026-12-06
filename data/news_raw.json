@@ -8513,5 +8513,53 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-06T10:41:13.012591+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10086089769201216352",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、首位横浜に連敗 ３位に後退 Bリーグワン第13節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2765152&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2yEQoAmwMTpqfXY6Fz7L9A",
+    "published": "2026-12-06T15:22:37Z",
+    "detected_at": "2026-12-06T16:01:15.973826+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16044846680334111200",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、一時同点も…首位横浜に連敗 ３位に後退 Bリーグワン第13節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2765157&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2-zhrbQIrcTWnJSXv1TGVK",
+    "published": "2026-12-06T12:14:25Z",
+    "detected_at": "2026-12-06T16:01:15.973859+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14763371782711459017",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、一時同点も…首位横浜に連敗 3位に後退 Bリーグワン第13節 - UQライフ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261206_1796551532403801&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3r_RkyEjiOUoRAhdANH1D7",
+    "published": "2026-12-06T10:43:08Z",
+    "detected_at": "2026-12-06T16:01:15.973920+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:430808561412040657",
+    "team": "BLOWINDS",
+    "title": "横浜エクセレンス、福井ブローウィンズに2連勝 | Dellows News（デロウズニュース）",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.dellows.jp/1538569/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1J7mHn8KZo4PebPl9funEv",
+    "published": "2026-12-06T10:22:51Z",
+    "detected_at": "2026-12-06T16:01:15.973935+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16270283738196951506",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ 横浜に連敗 - NHKニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.web.nhk/newsweb/na/nd-20261206de87260&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0tmyi_1cHaZekSev9cvJSz",
+    "published": "2026-12-06T10:07:33Z",
+    "detected_at": "2026-12-06T16:01:15.973944+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4919494571905098098",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、一時同点も…首位横浜に連敗 3位に後退 Bリーグワン第13節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/46017fe2-6453-4ee2-b28d-8a6a6ffa9f9b&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw03sUTnz33eadcZxmIGP7ap",
+    "published": "2026-12-06T10:06:30Z",
+    "detected_at": "2026-12-06T16:01:15.973955+00:00"
   }
 ]
