@@ -8,30 +8,6 @@
     "detected_at": "2026-10-23T14:28:48.356245+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:4937923720869341999",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 | ・ ⁡ 【 #Uniteファンディング 】 11/13(金)からはじまる全国地域SCL ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/De1gj5QKKHJ/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3C1bvCmmG1cQiffg-r7pMI",
-    "published": "2026-10-23T12:06:28Z",
-    "detected_at": "2026-10-23T14:28:48.356286+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:12085382000715857707",
-    "team": "BLOWINDS",
-    "title": "明日の福井ブローウィンズ戦に向けて チームは無事に福井県に到着しました！ 選手たちの移動の ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/saitamabroncos/status/2113591625679327612/video/1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1-X9rB7e1Q2LIUnoi6TtNO",
-    "published": "2026-10-23T12:10:55Z",
-    "detected_at": "2026-10-23T15:20:33.077694+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:17257886385635769087",
-    "team": "RAC",
-    "title": "福井丸岡RUCK【公式】 على X: \"                           #ガラクタチャンネル 今シーズン ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2113567405192441919%3Flang%3Dar-x-fm&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0VfVg40oqlZopkFi74bIUI",
-    "published": "2026-10-23T12:03:11Z",
-    "detected_at": "2026-10-23T18:45:10.571024+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:14149985686648236238",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 - X",
@@ -8569,5 +8545,13 @@
     "source": "TVer",
     "image": "",
     "detected_at": "2026-12-07T12:01:10.361218+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16289622319774990366",
+    "team": "BLOWINDS",
+    "title": "｢福井ブローウィンズ｣会場の雰囲気[Bリーグ B-ONE.] - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/NeCoLnvwam8&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2XnQ_ZcOvxJut6BJftaEuE",
+    "published": "2026-12-07T10:07:16Z",
+    "detected_at": "2026-12-07T12:21:15.029232+00:00"
   }
 ]
