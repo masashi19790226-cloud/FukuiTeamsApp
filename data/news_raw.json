@@ -72,14 +72,6 @@
     "detected_at": "2026-10-23T18:45:10.835115+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:4892596055363555965",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの「ぶーず」が11月1日、カルビ大将春江店の店長に 写真撮影や限定シールも",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://newspicks.com/news/17752938/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3y_VJB23CkTC87T4uYp6P0",
-    "published": "2026-10-23T07:20:37Z",
-    "detected_at": "2026-10-23T21:43:35.909797+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2173901972552967931",
     "team": "BLOWINDS",
     "title": "ブローウィンズ福井 - Instagram",
@@ -8537,5 +8529,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2129531299576599036&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1rPk0B1E2wXV1hBSKhGS07",
     "published": "2026-12-06T18:05:33Z",
     "detected_at": "2026-12-07T01:21:12.784523+00:00"
+  },
+  {
+    "id": "bing:https://note.com/cage_nob/n/nab4ff8c9f730",
+    "team": "BLOWINDS",
+    "title": "「選手を心の底から誇りに思う」福井ブローウィンズ、横浜EX戦の ...",
+    "link": "https://note.com/cage_nob/n/nab4ff8c9f730",
+    "published": "2026-12-06T23:20:00+00:00",
+    "source": "note",
+    "image": "https://www.bing.com/th?id=ONUT.StHEjj0a69vKjLdD3boTuQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-07T07:21:14.122739+00:00"
   }
 ]
