@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T15:21:37.665574+00:00",
- "cursor": 5,
+ "updated_at": "2026-12-07T15:41:13.122905+00:00",
+ "cursor": 15,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1054,6 +1054,13 @@
    }
   ],
   "BLOWINDS|ベンジャミンローソン": [
+   {
+    "title": "【横浜エクセレンス】ベンジャミン・ローソン選手、2025-26シーズン ...",
+    "link": "https://prtimes.jp/main/html/rd/p/000000066.000036241.html",
+    "published": "2026-06-12T08:00:00+00:00",
+    "source": "PR TIMES",
+    "detected_at": "2026-12-07T15:41:13.122905+00:00"
+   },
    {
     "title": "【横浜エクセレンス】#34 ベンジャミン・ローソン選手 インジュ ...",
     "link": "https://sports.yahoo.co.jp/column/detail/2026040900079-spnaviow",
