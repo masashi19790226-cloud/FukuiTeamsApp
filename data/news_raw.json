@@ -24,28 +24,12 @@
     "detected_at": "2026-10-23T15:20:33.077694+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:2934457972453064395",
-    "team": "BLOWINDS",
-    "title": "\"BLUE RUCK PROJECT   12月20日のホームゲームはバスケットチームの福井ブローウィンズ ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/ko___kona/status/2113421614830473295&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3ojl8BG8LinjkE6Y7fTTUB",
-    "published": "2026-10-23T11:43:18Z",
-    "detected_at": "2026-10-23T15:20:33.077725+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:17257886385635769087",
     "team": "RAC",
     "title": "福井丸岡RUCK【公式】 على X: \"                           #ガラクタチャンネル 今シーズン ...",
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2113567405192441919%3Flang%3Dar-x-fm&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0VfVg40oqlZopkFi74bIUI",
     "published": "2026-10-23T12:03:11Z",
     "detected_at": "2026-10-23T18:45:10.571024+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:9497157639581358019",
-    "team": "BLOWINDS",
-    "title": "\"BLUE RUCK PROJECT   12月20日のホームゲームはバスケットチームの福井ブローウィンズ ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/ko___kona/status/2113421614830473295&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw3ojl8BG8LinjkE6Y7fTTUB",
-    "published": "2026-10-23T11:43:18Z",
-    "detected_at": "2026-10-23T18:45:10.571052+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:14149985686648236238",
@@ -8575,5 +8559,15 @@
     "source": "Yahoo!ニュース",
     "image": "https://www.bing.com/th?id=ONUT.5UfjPasnCQXhVu7KdfhBrw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-07T10:41:14.291505+00:00"
+  },
+  {
+    "id": "bing:https://tver.jp/episodes/ep2a6ds2bv",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズは横浜EXに連敗 トレイ・ボイド ...",
+    "link": "https://tver.jp/episodes/ep2a6ds2bv",
+    "published": "2026-12-07T02:44:00+00:00",
+    "source": "TVer",
+    "image": "",
+    "detected_at": "2026-12-07T12:01:10.361218+00:00"
   }
 ]
