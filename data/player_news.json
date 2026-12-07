@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T05:21:24.286892+00:00",
- "cursor": 140,
+ "updated_at": "2026-12-07T05:41:21.886653+00:00",
+ "cursor": 5,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -967,6 +967,13 @@
     "published": "2026-12-03T20:21:00+00:00",
     "source": "note",
     "detected_at": "2026-12-04T04:21:21.500237+00:00"
+   },
+   {
+    "title": "【横浜エクセレンス】試合結果「りそなグループ B.LEAGUE 2026-27 B ...",
+    "link": "https://www.sankei.com/pressrelease/prtimes/ZFVIJ3JZHJKUTGLE3QHWEOJ3PE/",
+    "published": "2026-11-22T12:30:00+00:00",
+    "source": "産経ニュース",
+    "detected_at": "2026-12-07T05:41:21.886653+00:00"
    },
    {
     "title": "自分が一番輝ける場所へ（横浜エクセレンス 長谷川比源）",
