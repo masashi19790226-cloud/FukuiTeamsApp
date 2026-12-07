@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T10:21:21.276379+00:00",
- "cursor": 0,
+ "updated_at": "2026-12-07T10:41:18.044725+00:00",
+ "cursor": 10,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -40,6 +40,13 @@
    }
   ],
   "BLOWINDS|デヴィンウィリアムズ": [
+   {
+    "title": "「選手を心の底から誇りに思う」福井ブローウィンズ、横浜EX戦の ...",
+    "link": "https://note.com/cage_nob/n/nab4ff8c9f730",
+    "published": "2026-12-07T02:41:00+00:00",
+    "source": "note",
+    "detected_at": "2026-12-07T10:41:18.044725+00:00"
+   },
    {
     "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手 ...",
     "link": "https://news.ntv.co.jp/n/fbc/category/society/fb8ba8e73e672e49b5bbac542beafa9d19",
@@ -962,6 +969,13 @@
   ],
   "BLOWINDS|トレイボイド": [
    {
+    "title": "【おじゃスポ】ブローウィンズは横浜EXに連敗 トレイ・ボイド ...",
+    "link": "https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026120705962828",
+    "published": "2026-12-07T01:54:00+00:00",
+    "source": "dメニューニュース",
+    "detected_at": "2026-12-07T10:41:18.044725+00:00"
+   },
+   {
     "title": "42点で負けた夜から2か月、ボイドは負けた日ほど多く打っていた ...",
     "link": "https://note.com/ballbeats_jp/n/n440748071afa",
     "published": "2026-12-03T20:21:00+00:00",
@@ -1460,6 +1474,20 @@
     "published": "2026-06-09T14:18:00+00:00",
     "source": "信濃毎日新聞デジタル",
     "detected_at": "2026-11-17T17:21:25.568413+00:00"
+   },
+   {
+    "title": "福井ブローウィンズのトビンマーカス海舟が退団 バスケBリーグ ...",
+    "link": "https://www.47news.jp/14443035.html",
+    "published": "2026-06-09T13:31:00+00:00",
+    "source": "47NEWS",
+    "detected_at": "2026-12-07T10:41:18.044725+00:00"
+   },
+   {
+    "title": "トビン マーカス海舟選手 契約(新規)のお知らせ",
+    "link": "https://www.oricon.co.jp/pressrelease/2850218/",
+    "published": "2026-06-09T09:15:00+00:00",
+    "source": "ORICON NEWS",
+    "detected_at": "2026-12-07T10:41:18.044725+00:00"
    },
    {
     "title": "トビン マーカス海舟選手 契約(新規)のお知らせ",

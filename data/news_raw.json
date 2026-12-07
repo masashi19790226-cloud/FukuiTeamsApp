@@ -8565,5 +8565,23 @@
     "source": "dメニューニュース",
     "image": "https://www.bing.com/th?id=ONUT.42NVXPA8ffJ9UiB0Glbp9w&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-07T10:21:08.272842+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8048035925711385876",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズは横浜EXに連敗 トレイ・ボイド（横浜）に2試合で78失点 ブルー ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/372de3ad4e61ac5a93dc01dbd7e7a1f5e4e53691&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3XKYVH-UQkVIn66LsSbXok",
+    "published": "2026-12-07T10:00:15Z",
+    "detected_at": "2026-12-07T10:41:13.828414+00:00"
+  },
+  {
+    "id": "bing:https://news.yahoo.co.jp/articles/372de3ad4e61ac5a93dc01dbd7e7a1f5e4e53691/images/000",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズは横浜EXに連敗 トレイ・ボイド ...",
+    "link": "https://news.yahoo.co.jp/articles/372de3ad4e61ac5a93dc01dbd7e7a1f5e4e53691/images/000",
+    "published": "2026-12-07T01:54:00+00:00",
+    "source": "Yahoo!ニュース",
+    "image": "https://www.bing.com/th?id=ONUT.5UfjPasnCQXhVu7KdfhBrw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-07T10:41:14.291505+00:00"
   }
 ]
