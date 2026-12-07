@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-07T10:02:56.925642+00:00",
+    "updated_at": "2026-12-07T10:23:11.388737+00:00",
     "players": [
       {
         "number": "1",
@@ -2332,7 +2332,7 @@
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月06日20:59",
+    "team_stats_updated": "2026年12月07日19:08",
     "league": "B.ONE",
     "league_teams": 25,
     "club_photos": {
@@ -4562,7 +4562,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=710&tab=1",
-    "updated_at": "2026-12-07T10:03:01.940358+00:00",
+    "updated_at": "2026-12-07T10:23:18.193346+00:00",
     "players": [
       {
         "number": "0",
@@ -6331,7 +6331,7 @@
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月06日20:59",
+    "team_stats_updated": "2026年12月07日19:08",
     "league": "B.ONE",
     "league_teams": 25,
     "shot_cache": {
