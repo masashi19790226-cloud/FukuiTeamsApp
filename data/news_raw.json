@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:14149985686648236238",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 - X",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2113586230042787939&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2Sb_sh267CFDl87Us2NGsg",
-    "published": "2026-10-23T16:06:16Z",
-    "detected_at": "2026-10-23T18:45:10.835115+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2173901972552967931",
     "team": "BLOWINDS",
     "title": "ブローウィンズ福井 - Instagram",
@@ -8577,5 +8569,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DCXj_Cqey3hQ&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2iWtiZnGmgyuSrFySzmpID",
     "published": "2026-12-07T10:46:45Z",
     "detected_at": "2026-12-07T14:21:09.298730+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15749589362083233089",
+    "team": "BLOWINDS",
+    "title": "プロバスケ福井ブローウィンズの試合、初観戦。in 越前市アイシンスポーツアリーナ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ameblo.jp/kirakira5516/entry-12986820760.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0B3GFXPEHrMu31G237tm5S",
+    "published": "2026-12-07T13:52:06Z",
+    "detected_at": "2026-12-07T16:21:08.281724+00:00"
   }
 ]
