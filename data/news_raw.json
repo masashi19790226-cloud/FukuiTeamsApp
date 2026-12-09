@@ -8,14 +8,6 @@
     "detected_at": "2026-10-25T17:37:18.309312+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:107600892709087432",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズVS埼玉ブロンコス | の実験室(旧、魁・電波道)",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ameblo.jp/radikan/entry-12982668125.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3YLL0dLjp9DlTS6xmluA7G",
-    "published": "2026-10-25T12:51:39Z",
-    "detected_at": "2026-10-25T22:30:36.513742+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2610616059571022902",
     "team": "BLOWINDS",
     "title": "【非売品】福井ブローウィンズ 公式ファンクラブ BWZRS 公認Tシャツ Lサイズ - Yahoo!フリマ",
@@ -8515,5 +8507,15 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.xkQs_XzA5V6hsYM5J3n6yw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-09T12:41:14.827132+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2768012",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ攻守で優位、2位に浮上 山形ワイヴァンズと ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2768012",
+    "published": "2026-12-09T04:50:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "",
+    "detected_at": "2026-12-09T13:01:15.429564+00:00"
   }
 ]
