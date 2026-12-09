@@ -8515,5 +8515,21 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.IPM95Kz0kOJgbsjfx7QUwA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-09T04:41:07.264569+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:11313291022950508036",
+    "team": "BLOWINDS",
+    "title": "今度は福井で！「福井ブローウィンズ ホームゲーム観戦ツアー」を12月19日に開催！ - 時事通信",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jiji.com/jc/article%3Fk%3D000000206.000086211%26g%3Dprt&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2N7mrfl897SmQkyafeBtSN",
+    "published": "2026-12-09T06:10:49Z",
+    "detected_at": "2026-12-09T07:01:08.932573+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2036443429003061981",
+    "team": "BLOWINDS",
+    "title": "【福井県福井市】東京・大阪での熱狂を、今度は福井で！「福井ブローウィンズ | ニコニコニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.nicovideo.jp/watch/nw20105266%3Fnews_ref%3D20_20&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3GlOjC2ag40R4qEo1lMyMR",
+    "published": "2026-12-09T05:34:06Z",
+    "detected_at": "2026-12-09T07:01:08.932610+00:00"
   }
 ]
