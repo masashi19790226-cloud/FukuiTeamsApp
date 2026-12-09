@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:7543032963050171378",
-    "team": "BLOWINDS",
-    "title": "【ハイライト】福井ブローウィンズvsさいたまブロンコス｜りそなグループ B.LEAGUE 2026-27",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DmzabP6ZMKmk&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw16YD1NohWxAw4h4aXdPdqK",
-    "published": "2026-10-25T14:13:08Z",
-    "detected_at": "2026-10-25T17:37:18.309312+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2610616059571022902",
     "team": "BLOWINDS",
     "title": "【非売品】福井ブローウィンズ 公式ファンクラブ BWZRS 公認Tシャツ Lサイズ - Yahoo!フリマ",
@@ -8527,5 +8519,29 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.6BX53ctBiLqint0UxUAW9w&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-09T13:21:08.468475+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15734277827025084136",
+    "team": "BLOWINDS",
+    "title": "WIN   #福井ブローウィンズ 85-66 #山形ワイヴァンズ 多くの皆様のご声援ありがとうございました",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dguii64ARGS/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2gtt-9Ltm6rPfG3MVi3CZZ",
+    "published": "2026-12-09T12:17:09Z",
+    "detected_at": "2026-12-09T14:21:07.178765+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1027351670434140508",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの試合のハーフタイムショーで演奏しました  会場の皆さんと踊って盛り上がる ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/takeshoband/status/2130606693113545193/video/2&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1yK5kWDm4Fe4X1FtWHhBvY",
+    "published": "2026-12-09T10:36:12Z",
+    "detected_at": "2026-12-09T14:21:07.178790+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2539166175939676325",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ パブリックビューイング 本日アウェイ戦（1Days）【SPORTS BAL Moles】に ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dgt5R9HkwbB/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3YVmHyrX3GWDWhCYngBtSI",
+    "published": "2026-12-09T06:19:45Z",
+    "detected_at": "2026-12-09T14:21:07.178803+00:00"
   }
 ]
