@@ -8511,5 +8511,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://prtimes.jp/main/html/rd/p/000000206.000086211.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw20H6_GKATRo5cBpfgo8Snx",
     "published": "2026-12-09T01:17:39Z",
     "detected_at": "2026-12-09T01:21:06.945302+00:00"
+  },
+  {
+    "id": "bing:https://news.dellows.jp/1584595/",
+    "team": "BLOWINDS",
+    "title": "福井市、県外在住者向けに福井ブローウィンズ観戦ツアー開催へ",
+    "link": "https://news.dellows.jp/1584595/",
+    "published": "2026-12-08T16:01:00+00:00",
+    "source": "news.dellows.jp",
+    "image": "",
+    "detected_at": "2026-12-09T04:01:07.842871+00:00"
   }
 ]
