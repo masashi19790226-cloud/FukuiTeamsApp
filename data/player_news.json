@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T15:35:08.398606+00:00",
- "cursor": 14,
+ "updated_at": "2026-12-09T15:41:16.391748+00:00",
+ "cursor": 24,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1262,6 +1262,13 @@
    }
   ],
   "BLOWINDS|藤澤尚之": [
+   {
+    "title": "ヴォル快勝 八王子に93－67 バスケBワン",
+    "link": "https://news.yahoo.co.jp/articles/1a7077a4cb2a3de57df933c05306a56cff43f215",
+    "published": "2026-12-09T05:56:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-09T15:41:16.391748+00:00"
+   },
    {
     "title": "＜ヴォルターズ 26日ホームで香川と初戦＞5季ぶり復帰のPG藤澤尚之 ...",
     "link": "https://kumanichi.com/articles/2038434",
