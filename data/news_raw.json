@@ -1,27 +1,11 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:17704913460217920973",
-    "team": "BLOWINDS",
-    "title": "ШУУД ҮЗЭХ     Fukui Blowinds vs Saitama Broncos Манай хуудсыг яг одоо FOLLOW ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/De515CEmghD/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2Q789Mzxy_75dz9ADvkdG9",
-    "published": "2026-10-25T04:25:40Z",
-    "detected_at": "2026-10-25T05:04:21.424403+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11075521247613434022",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ悔しい4連敗 さいたまブロンコスの守備陣崩せず",
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2730938&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0TcOZ9Bb7w_g3kEbeNNE1A",
     "published": "2026-10-25T08:42:01Z",
     "detected_at": "2026-10-25T09:46:31.888964+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:11666574222050021784",
-    "team": "BLOWINDS",
-    "title": "第9節 福井ブローウィンズvsトライフープ岡山 11/8 [B.ONE] - 動画配信 - U-NEXT",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://video.unext.jp/livedetail/LIV0000016621&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2w3XDphxQ7ziA9_uFgX9mI",
-    "published": "2026-10-25T04:21:23Z",
-    "detected_at": "2026-10-25T09:46:31.889116+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:15327719540985810427",
@@ -8521,5 +8505,15 @@
     "source": "news.dellows.jp",
     "image": "",
     "detected_at": "2026-12-09T04:01:07.842871+00:00"
+  },
+  {
+    "id": "bing:https://www.msn.com/ja-jp/news/other/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%90%8C%E5%83%9A%E3%81%8B%E3%82%89-%E7%97%9B%E3%81%84%E6%81%A9%E8%BF%94%E3%81%97-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC13%E7%AF%80-%E9%A6%96%E4%BD%8D-%E6%A8%AA%E6%B5%9C%E6%88%A6/ar-AA2iUAnE",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、かつての同僚から「痛い恩返し」 Bリーグ ...",
+    "link": "https://www.msn.com/ja-jp/news/other/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E3%81%8B%E3%81%A4%E3%81%A6%E3%81%AE%E5%90%8C%E5%83%9A%E3%81%8B%E3%82%89-%E7%97%9B%E3%81%84%E6%81%A9%E8%BF%94%E3%81%97-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC13%E7%AF%80-%E9%A6%96%E4%BD%8D-%E6%A8%AA%E6%B5%9C%E6%88%A6/ar-AA2iUAnE",
+    "published": "2026-12-05T02:02:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.IPM95Kz0kOJgbsjfx7QUwA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-09T04:41:07.264569+00:00"
   }
 ]
