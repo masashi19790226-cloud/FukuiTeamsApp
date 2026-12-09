@@ -1,8 +1,15 @@
 {
- "updated_at": "2026-12-09T10:21:21.794710+00:00",
- "cursor": 0,
+ "updated_at": "2026-12-09T10:41:26.969730+00:00",
+ "cursor": 10,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
+   {
+    "title": "ブラウンジュニアが全治6週間のけが 負傷者リスト入り 福井ブロー ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2767643",
+    "published": "2026-12-08T16:01:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-09T10:41:26.969730+00:00"
+   },
    {
     "title": "【おじゃスポ】ブローウィンズは敦賀で2連勝 前回連敗の新潟に ...",
     "link": "https://news.ntv.co.jp/n/fbc/category/society/fbb46c5154da42460f9a059b50061c2506",
