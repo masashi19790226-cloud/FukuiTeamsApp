@@ -8657,5 +8657,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DgvnGycSRh3/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1j5TePlblLP2i_5r3h3-2S",
     "published": "2026-12-10T01:13:17Z",
     "detected_at": "2026-12-10T18:41:08.834020+00:00"
+  },
+  {
+    "id": "bing:https://news.3rd-in.co.jp/article/b80466b4-f36e-11f1-8ff2-9ca3ba09c411",
+    "team": "BLOWINDS",
+    "title": "福井でのブローウィンズ観戦",
+    "link": "https://news.3rd-in.co.jp/article/b80466b4-f36e-11f1-8ff2-9ca3ba09c411",
+    "published": "2026-12-09T02:20:00+00:00",
+    "source": "news.3rd-in",
+    "image": "https://www.bing.com/th?id=ONUT.2sBZJZFMpgTgE2eMQ3DKNA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-10T22:28:07.417981+00:00"
   }
 ]
