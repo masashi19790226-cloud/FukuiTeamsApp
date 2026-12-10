@@ -268,5 +268,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.dellows.jp/1559396/&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw0FjNxLCvxixpNg4HZQdh34",
     "published": "2026-12-07T13:20:23Z",
     "detected_at": "2026-12-07T16:21:07.753548+00:00"
+  },
+  {
+    "id": "official:https://www.fukuiblowinds.com/news/detail/id=51939",
+    "team": "BLOWINDS",
+    "title": "【12/20（日）開催】B.LEAGUE × F.LEAGUE 初の同日・同会場開催に関する詳細について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51939",
+    "published": "2026-12-10T09:00:00+09:00",
+    "detected_at": "2026-12-10T08:21:29.321723+00:00",
+    "snippet": "福井ブローウィンズ 試合観戦者限定！福井丸岡RUCKの試合に無料ご招待！",
+    "source": "ブローウィンズ公式"
   }
 ]

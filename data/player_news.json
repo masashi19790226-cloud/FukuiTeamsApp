@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T08:01:21.433953+00:00",
- "cursor": 86,
+ "updated_at": "2026-12-10T08:21:27.211166+00:00",
+ "cursor": 96,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -805,6 +805,13 @@
    }
   ],
   "UNITED|廣岡睦樹": [
+   {
+    "title": "福井ユナイテッド「来年さらにパワーアップ」 福井で今季の報告会",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2768587",
+    "published": "2026-12-09T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-10T08:21:27.211166+00:00"
+   },
    {
     "title": "JFL昇格懸けて福井ユナイテッド、全国地域CL挑む 強敵ぞろいの1次 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2744181",

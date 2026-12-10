@@ -8559,5 +8559,15 @@
     "detected_at": "2026-12-10T04:01:24.023498+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_EVENT.JPG"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51939",
+    "team": "BLOWINDS",
+    "title": "【12/20（日）開催】B.LEAGUE × F.LEAGUE 初の同日・同会場開催に関する詳細について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51939",
+    "published": "2026-12-10T09:00:00+09:00",
+    "detected_at": "2026-12-10T08:21:29.321723+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E4%B8%B8%E5%B2%A1RUCK.jpg"
   }
 ]
