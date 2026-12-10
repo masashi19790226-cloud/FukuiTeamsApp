@@ -8583,5 +8583,21 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.Bmno5KtzciGhvO-ydfKrEA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-10T15:41:12.591801+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1921713227539599499",
+    "team": "BLOWINDS",
+    "title": "「信州ブレイブウォリアーズ 福井ブローウィンズ」の検索結果 - Yahoo!ニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/search%3Fp%3D%25E4%25BF%25A1%25E5%25B7%259E%25E3%2583%2596%25E3%2583%25AC%25E3%2582%25A4%25E3%2583%2596%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25BA%2520%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw11SHUc70EF6oH9pV6NTKcm",
+    "published": "2026-12-10T12:26:45Z",
+    "detected_at": "2026-12-10T16:21:07.347380+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12352956374770675422",
+    "team": "BLOWINDS",
+    "title": "DEVOTN｜PLAYER INTEL #Bリーグドラフト2027 #福井ブローウィンズ 坂口大和｜Yamato ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/DEVOTNPLAYER/status/2130820336921063623/video/2&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3thnrvdHkMc_ho3nDnMTvR",
+    "published": "2026-12-10T11:11:47Z",
+    "detected_at": "2026-12-10T16:21:07.347399+00:00"
   }
 ]
