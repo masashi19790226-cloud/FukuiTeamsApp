@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:8116180815241406952",
-    "team": "BLOWINDS",
-    "title": "【おじゃスポ】ブローウィンズ歯車かみ合わず 4連敗 昨季 B3のさいたまに後半引き離される 中 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/29eaa9d1469499c841c91abf27cc89ae3e4f68ea/images/000&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2QHcXrtFPMsaDmrBkJYPVR",
-    "published": "2026-10-26T11:00:29Z",
-    "detected_at": "2026-10-26T17:39:56.058240+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:15421433830192614380",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 | ・ ⁡ 【 #Uniteファンディング 】 11/13(金)からはじまる全国地域SCL ...",
@@ -8565,5 +8557,13 @@
     "detected_at": "2026-12-10T10:41:21.524599+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_FANCLUB.jpg"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9823120309842586438",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ ブラウン ジュニア選手けがで離脱 - NHKニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.web.nhk/newsweb/na/nd-20261210de89777&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw33ELpoa-dXM9mBcSNmvC5g",
+    "published": "2026-12-10T10:44:46Z",
+    "detected_at": "2026-12-10T11:01:07.582802+00:00"
   }
 ]
