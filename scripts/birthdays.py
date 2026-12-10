@@ -61,7 +61,8 @@ def _load_manual():
 # 7: ブルーサンダーの選手を追加
 # 8: 丸岡RUCKの選手のXのアカウント(x)を追加
 # 9: ユナイテッド・ブルーサンダーの選手の経歴(career)と、選手紹介の短い項目(qa:趣味・座右の銘など)を追加
-VERSION = 10  # 10: ユナイテッドの背番号・ポジションを公式サイトの選手一覧から入れる(2026/12/1)
+VERSION = 11  # 11: 丸岡RUCKの出身地が公式の選手紹介に無いときは女子Fリーグの名簿の「出身」を使う(2026/12/11)
+# 10: ユナイテッドの背番号・ポジションを公式サイトの選手一覧から入れる(2026/12/1)
 
 
 def _text(fragment: str) -> str:
@@ -387,9 +388,11 @@ def ruck(fetch, ruck_photos):
             "number": tds[1].strip(),
             "position": tds[0].strip() or _ruck_info(info, "position"),
             "photo": _ruck_photo(info),
-            # 身長・出身地は丸岡RUCK公式の選手紹介から(体重・出身校は載っていない)
+            # 身長・出身地は丸岡RUCK公式の選手紹介から(体重・出身校は載っていない)。
+            # 出身地が丸岡RUCK公式に無い選手(公式の選手紹介にまだ載っていない新加入など)は、女子Fリーグの名簿の「出身」を使う
             "height": _ruck_info(info, "height"), "weight": "",
-            "hometown": _ruck_info(info, "hometown"), "school": "", "high_school": "",
+            "hometown": _ruck_info(info, "hometown") or (tds[5].strip() if len(tds) > 5 else ""),
+            "school": "", "high_school": "",
             # 選手本人のXのアカウント(丸岡RUCK公式の選手紹介から。無ければ空)
             "x": _ruck_info(info, "x"),
             "birthday": f"{int(bd.group(1)):04d}-{int(bd.group(2)):02d}-{int(bd.group(3)):02d}",
