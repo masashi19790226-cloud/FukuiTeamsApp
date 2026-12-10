@@ -8545,5 +8545,35 @@
     "source": "news.web",
     "image": "",
     "detected_at": "2026-12-10T03:41:16.588273+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2768587",
+    "team": "UNITED",
+    "title": "福井ユナイテッド「来年さらにパワーアップ」 福井で今季の報告会",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2768587",
+    "published": "2026-12-09T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.xQLlOysw97LFyqC5yFdMbg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-10T04:01:09.669143+00:00"
+  },
+  {
+    "id": "bing:https://www.oricon.co.jp/article/3455625/",
+    "team": "UNITED",
+    "title": "福井ユナイテッドの柴田峡監督が来季も続投 サッカー北信越リーグ1部",
+    "link": "https://www.oricon.co.jp/article/3455625/",
+    "published": "2026-12-02T13:02:00+00:00",
+    "source": "ORICON NEWS",
+    "image": "",
+    "detected_at": "2026-12-10T04:01:09.669159+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51946",
+    "team": "BLOWINDS",
+    "title": "【重要】第16節『BWZRS DAY』「ミラクルシュートチャレンジ スペシャルver.」実施日程・内容変更のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51946",
+    "published": "2026-12-10T09:00:00+09:00",
+    "detected_at": "2026-12-10T04:01:24.023498+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_EVENT.JPG"
   }
 ]
