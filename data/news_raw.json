@@ -8535,5 +8535,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DguZ2zrzkX1/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2k05aLJ61LFNFKKhNqRUCW",
     "published": "2026-12-09T16:48:55Z",
     "detected_at": "2026-12-10T00:21:06.695145+00:00"
+  },
+  {
+    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261210de89502",
+    "team": "UNITED",
+    "title": "福井ユナイテッドが報告会 来シーズンへの意気込み語る",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261210de89502",
+    "published": "2026-12-09T14:23:00+00:00",
+    "source": "news.web",
+    "image": "",
+    "detected_at": "2026-12-10T03:41:16.588273+00:00"
   }
 ]
