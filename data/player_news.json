@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T17:21:22.439005+00:00",
- "cursor": 74,
+ "updated_at": "2026-12-10T17:41:28.215413+00:00",
+ "cursor": 84,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1561,6 +1561,13 @@
    }
   ],
   "UNITED|前田稜太": [
+   {
+    "title": "J3ギラヴァンツ北九州、DF前田稜太のロングシュートで追いついたが ...",
+    "link": "https://www.yomiuri.co.jp/local/kyushu/news/20260407-GYS1T00029/",
+    "published": "2026-04-07T05:42:00+00:00",
+    "source": "読売新聞",
+    "detected_at": "2026-12-10T17:41:28.215413+00:00"
+   },
    {
     "title": "月間ベストゴール級のゴラッソ炸裂…ギラヴァンツ北九州DF前田 ...",
     "link": "https://www.footballchannel.jp/2026/04/05/post876951/",
