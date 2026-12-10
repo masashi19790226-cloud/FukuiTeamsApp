@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "v": 5,
  "pending": false,
  "photo_rule": 2,
  "log_rule": 2,
  "reading_rule": 1,
- "updated_at": "2026-12-09T15:09:02.556994+00:00",
+ "updated_at": "2026-12-10T15:12:41.371610+00:00",
  "teams": {
   "UNITED": {
    "source": "ユナイテッド公式サイトの試合情報",
@@ -66644,7 +66644,7 @@
        6
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "横山 夢花",
@@ -67554,7 +67554,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "荒井 一花",
@@ -69229,7 +69229,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "now_team": "バルドラール浦安ラス・ボニータス",
      "birthday": "2001-10-12",
      "hometown": "福井県",
@@ -73370,7 +73370,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "横山 凜花",
@@ -73912,7 +73912,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "平田 梨豊",
@@ -74963,7 +74963,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "others": {
       "apps": 11,
       "starts": 6,
@@ -75958,7 +75958,7 @@
        10
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "now_team": "SWHレディース西宮",
      "birthday": "1999-03-13",
      "hometown": "福井県",
@@ -77658,7 +77658,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "now_team": "アルコ神戸",
      "birthday": "2002-01-11",
      "hometown": "福井県",
@@ -77912,7 +77912,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "加藤 鈴菜",
@@ -78120,7 +78120,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "now_team": "SWHレディース西宮",
      "birthday": "2007-12-01",
      "hometown": "広島県",
@@ -78298,7 +78298,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "西端 円麻",
@@ -78577,7 +78577,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "長谷川 詩花",
@@ -78848,7 +78848,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "田中 悠香",
@@ -78972,7 +78972,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "鵜飼 真也子",
@@ -79080,7 +79080,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "五十嵐 愛海",
@@ -79174,7 +79174,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "佐藤 希穂",
@@ -79454,7 +79454,7 @@
        4
       ]
      ],
-     "now_checked": "2026-12-10",
+     "now_checked": "2026-12-11",
      "others": {
       "apps": 23,
       "starts": 17,
@@ -79578,7 +79578,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "山口 陽愛",
@@ -79693,7 +79693,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "今村 結里",
@@ -79766,7 +79766,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     },
     {
      "name": "福田 真悠",
@@ -79798,7 +79798,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-10"
+     "now_checked": "2026-12-11"
     }
    ],
    "players_from": "lineup",
@@ -155186,7 +155186,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/724/2026-27/5100000019_03.png",
      "now_team": "熊本ヴォルターズ",
      "now_team_id": "724",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1998-06-19",
      "height": "172",
      "hometown": "京都府",
@@ -155238,14 +155238,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 102,
       "reb": 41,
       "ast": 69,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -159067,7 +159067,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/22522_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1993-09-14",
      "height": "202",
      "hometown": "アメリカ合衆国",
@@ -169272,7 +169272,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/725/2026-27/8712_03.png",
      "now_team": "鹿児島レブナイズ",
      "now_team_id": "725",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1989-10-02",
      "height": "173",
      "hometown": "神奈川県",
@@ -169344,14 +169344,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 19,
       "pts": 113,
       "reb": 16,
       "ast": 26,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -171855,7 +171855,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/18398_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1991-04-09",
      "height": "211",
      "hometown": "アメリカ合衆国",
@@ -174414,7 +174414,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/699/2026-27/9329_03.png",
      "now_team": "京都ハンナリーズ",
      "now_team_id": "699",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1994-08-24",
      "height": "189",
      "hometown": "沖縄県",
@@ -174494,14 +174494,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 19,
       "pts": 14,
       "reb": 44,
       "ast": 28,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -176873,7 +176873,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/695/2026-27/8577_03.png",
      "now_team": "新潟アルビレックスBB",
      "now_team_id": "695",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1990-11-09",
      "height": "183",
      "hometown": "島根県",
@@ -176945,14 +176945,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 19,
       "pts": 119,
       "reb": 46,
       "ast": 69,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -179148,7 +179148,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/714/2026-27/18442_03.png",
      "now_team": "横浜エクセレンス",
      "now_team_id": "714",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1995-06-12",
      "height": "216",
      "hometown": "イギリス",
@@ -179220,14 +179220,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 190,
       "reb": 176,
       "ast": 39,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -181267,7 +181267,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/728/2026-27/9283_03.png",
      "now_team": "シーホース三河",
      "now_team_id": "728",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1992-02-22",
      "height": "198",
      "hometown": "大阪府",
@@ -181347,14 +181347,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 6,
       "pts": 3,
       "reb": 3,
       "ast": 0,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -186394,7 +186394,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/51000150_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2001-12-05",
      "height": "193",
      "hometown": "埼玉県",
@@ -187861,7 +187861,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2890/2026-27/51000272_03.png",
      "now_team": "徳島ガンバロウズ",
      "now_team_id": "2890",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1998-02-15",
      "height": "208",
      "hometown": "リトアニア",
@@ -187905,14 +187905,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 24,
       "pts": 452,
       "reb": 191,
       "ast": 62,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -189318,7 +189318,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/718/2026-27/5100000066_03.png",
      "now_team": "神戸ストークス",
      "now_team_id": "718",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2000-11-08",
      "height": "188",
      "hometown": "東京都",
@@ -189370,14 +189370,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 20,
       "pts": 109,
       "reb": 21,
       "ast": 16,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -190783,7 +190783,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/9456_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1984-08-07",
      "height": "206",
      "hometown": "アメリカ合衆国",
@@ -192150,7 +192150,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/716/2026-27/5100000087_03.png",
      "now_team": "信州ブレイブウォリアーズ",
      "now_team_id": "716",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2001-03-07",
      "height": "198",
      "hometown": "アメリカ合衆国",
@@ -192202,14 +192202,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 20,
       "pts": 68,
       "reb": 51,
       "ast": 12,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -193439,7 +193439,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/714/2026-27/43445_03.png",
      "now_team": "横浜エクセレンス",
      "now_team_id": "714",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1998-12-08",
      "height": "193",
      "hometown": "アメリカ合衆国",
@@ -193482,14 +193482,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 739,
       "reb": 109,
       "ast": 109,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -195745,7 +195745,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2000-05-03",
      "height": "185",
      "hometown": "滋賀県",
@@ -196786,7 +196786,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1994-05-06",
      "height": "182",
      "hometown": "北海道",
@@ -199505,7 +199505,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1982-08-09",
      "height": "204",
      "hometown": "アメリカ",
@@ -200928,7 +200928,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/695/2026-27/51000556_03.png",
      "now_team": "新潟アルビレックスBB",
      "now_team_id": "695",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "1990-11-05",
      "height": "205",
      "hometown": "韓国",
@@ -200964,14 +200964,14 @@
        }
       ]
      },
-     "career_date": "2026-12-10",
+     "career_date": "2026-12-11",
      "now_stats": {
       "season": "2026-27",
       "g": 17,
       "pts": 45,
       "reb": 22,
       "ast": 5,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
      }
     },
     {
@@ -201381,7 +201381,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/51000580_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2004-05-17",
      "height": "184",
      "hometown": "石川県",
@@ -201494,7 +201494,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "birthday": "2006-04-05",
      "height": "188",
      "hometown": "千葉県",
@@ -216102,7 +216102,7 @@
      "now": false,
      "pid": "1377",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Watanabe Renya"
     },
     {
@@ -216365,7 +216365,7 @@
      "now": false,
      "pid": "858",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Ishida Hyouma"
     },
     {
@@ -217106,7 +217106,7 @@
      "now": false,
      "pid": "5121",
      "now_team": "GIFU ASAHI BLUE DEVILS",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Hanayama Shota"
     },
     {
@@ -217340,7 +217340,7 @@
      "now": false,
      "pid": "357",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Wada Yoshihiro"
     },
     {
@@ -218175,7 +218175,7 @@
      "now": false,
      "pid": "290",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Aoyama Masanari"
     },
     {
@@ -218373,7 +218373,7 @@
      "now": false,
      "pid": "341",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Nomura Ko"
     },
     {
@@ -218956,7 +218956,7 @@
      "now": false,
      "pid": "349",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Wakuri Hirotaka"
     },
     {
@@ -219071,7 +219071,7 @@
      "now": false,
      "pid": "342",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Tomiyama Takazumi"
     },
     {
@@ -219188,7 +219188,7 @@
      "now": false,
      "pid": "1258",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Asakawa Umito"
     },
     {
@@ -219301,7 +219301,7 @@
      "now": false,
      "pid": "355",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Watanabe Shuichi"
     },
     {
@@ -219418,7 +219418,7 @@
      "now": false,
      "pid": "2336",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Kosuke Fukuda"
     },
     {
@@ -219524,7 +219524,7 @@
      "now": false,
      "pid": "355",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Watanabe Shuichi"
     },
     {
@@ -219722,7 +219722,7 @@
      "now": false,
      "pid": "300",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Tamekuni Ryuji"
     },
     {
@@ -219893,7 +219893,7 @@
      "now": false,
      "pid": "1235",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Nakagami Hiroki"
     },
     {
@@ -219981,7 +219981,7 @@
      "now": false,
      "pid": "338",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Maeda Takaaki"
     },
     {
@@ -220587,7 +220587,7 @@
      "now": false,
      "pid": "1103",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Miyakoshi Daisuke"
     },
     {
@@ -220975,7 +220975,7 @@
      "now": false,
      "pid": "5123",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Shibata Yuki"
     },
     {
@@ -221056,7 +221056,7 @@
      "now": false,
      "pid": "1361",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Taki Masasi"
     },
     {
@@ -221135,7 +221135,7 @@
      "now": false,
      "pid": "1055",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Nomura Takeru"
     },
     {
@@ -221176,7 +221176,7 @@
      "now": false,
      "pid": "1257",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Takamatsu Yuhi"
     },
     {
@@ -221208,7 +221208,7 @@
      "now": false,
      "pid": "5120",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Yoshida Kei"
     },
     {
@@ -221240,7 +221240,7 @@
      "now": false,
      "pid": "8019",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Miyagawa Naoki"
     },
     {
@@ -221272,7 +221272,7 @@
      "now": false,
      "pid": "8020",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Kobayashi Hiroyuki"
     },
     {
@@ -221304,7 +221304,7 @@
      "now": false,
      "pid": "1365",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Matsuyama Yosuke"
     },
     {
@@ -221365,7 +221365,7 @@
      "now": false,
      "pid": "7986",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Ishida Yuma"
     },
     {
@@ -221426,7 +221426,7 @@
      "now": false,
      "pid": "1259",
      "now_team": "",
-     "now_checked": "2026-12-04",
+     "now_checked": "2026-12-11",
      "reading": "Komano Takumi"
     },
     {
