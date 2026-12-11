@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T03:21:26.469645+00:00",
- "cursor": 92,
+ "updated_at": "2026-12-11T03:41:27.400958+00:00",
+ "cursor": 102,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -963,20 +963,6 @@
     "published": "2025-12-19T13:19:00+00:00",
     "source": "ゲキサカ",
     "detected_at": "2026-11-16T16:15:06.989182+00:00"
-   },
-   {
-    "title": "高松大DF辻岡の来季加入が内定【讃岐】",
-    "link": "https://sports.yahoo.co.jp/official/detail/2025121000083-spnaviow",
-    "published": "2025-12-11T03:00:00+00:00",
-    "source": "スポーツナビ",
-    "detected_at": "2026-11-16T16:15:06.989182+00:00"
-   },
-   {
-    "title": "高松大DF辻岡の来季加入が内定【讃岐】",
-    "link": "https://sports.yahoo.co.jp/column/detail/2025121000083-spnaviow",
-    "published": "2025-12-11T03:00:00+00:00",
-    "source": "スポーツナビ",
-    "detected_at": "2026-11-29T18:21:18.530387+00:00"
    }
   ],
   "VERCOSTA|齊藤容": [
