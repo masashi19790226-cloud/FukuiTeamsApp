@@ -8675,5 +8675,29 @@
     "source": "47NEWS",
     "image": "",
     "detected_at": "2026-12-11T15:01:07.465188+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:18218028939211763820",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"                 第14節 MIP賞   #日本 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2131372187865292804&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0kFxnBUun_kOh-XjAEwMUt",
+    "published": "2026-12-11T13:34:33Z",
+    "detected_at": "2026-12-11T15:41:07.592386+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5743357708486368393",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"                 第14節 MIP賞   #日本 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2131372187865292804/photo/1&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2YxwBqGcQqoQKgN8DZJzbP",
+    "published": "2026-12-11T13:34:33Z",
+    "detected_at": "2026-12-11T15:41:07.592427+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:735864005252870303",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"                 NEXT MATCH   明日 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2131371389827625415/photo/1&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2uksBk-a0AmReO8TEQ8xIv",
+    "published": "2026-12-11T13:34:33Z",
+    "detected_at": "2026-12-11T15:41:07.592462+00:00"
   }
 ]
