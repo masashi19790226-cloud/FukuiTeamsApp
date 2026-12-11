@@ -1,5 +1,35 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51739",
+    "team": "BLOWINDS",
+    "title": "【募集】11月ホームゲーム ボランティア募集をスタート！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51739",
+    "published": "2026-10-27T09:00:00+09:00",
+    "detected_at": "2026-10-27T06:46:37.080616+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51744",
+    "team": "BLOWINDS",
+    "title": "【スクール】スキルアップクラス 追加トライアウトについて",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51744",
+    "published": "2026-10-27T09:00:00+09:00",
+    "detected_at": "2026-10-27T06:46:37.080616+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/HP%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%BB%E5%83%8F.jpeg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51810",
+    "team": "BLOWINDS",
+    "title": "【レポート】10/20（火）福井市長を表敬訪問いたしました",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51810",
+    "published": "2026-10-27T09:00:00+09:00",
+    "detected_at": "2026-10-27T12:46:35.991087+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/DSC01783.jpeg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:15421433830192614380",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 | ・ ⁡ 【 #Uniteファンディング 】 11/13(金)からはじまる全国地域SCL ...",
