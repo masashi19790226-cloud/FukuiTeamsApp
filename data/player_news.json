@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T10:01:20.628376+00:00",
- "cursor": 0,
+ "updated_at": "2026-12-11T10:21:16.945288+00:00",
+ "cursor": 10,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -975,6 +975,13 @@
    }
   ],
   "BLOWINDS|トレイボイド": [
+   {
+    "title": "横浜エクセレンス、福岡に惜敗 終盤まで競り合うも勝利逃す",
+    "link": "https://www.hamakei.com/photoflash/12377/",
+    "published": "2026-12-10T16:00:00+00:00",
+    "source": "ヨコハマ経済新聞",
+    "detected_at": "2026-12-11T10:21:16.945288+00:00"
+   },
    {
     "title": "【おじゃスポ】ブローウィンズは横浜EXに連敗 トレイ・ボイド ...",
     "link": "https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026120705962828",
