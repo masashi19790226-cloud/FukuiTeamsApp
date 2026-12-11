@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-11T08:03:11.535452+00:00",
+    "updated_at": "2026-12-11T08:22:34.080334+00:00",
     "players": [
       {
         "number": "1",
@@ -2306,7 +2306,7 @@
         "key": "RPG",
         "label": "平均リバウンド数",
         "rank": 6,
-        "value": "40.1",
+        "value": "40.2",
         "unit": "本"
       },
       {
@@ -4560,7 +4560,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2725&tab=1",
-    "updated_at": "2026-12-11T08:03:12.764895+00:00",
+    "updated_at": "2026-12-11T08:22:35.271280+00:00",
     "players": [
       {
         "number": "2",
