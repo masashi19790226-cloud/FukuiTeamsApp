@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:03:04.818979+00:00",
+  "updated_at": "2026-12-11T20:23:11.168787+00:00",
   "streak_alert": 3,
   "problems": [],
   "restored": [],
@@ -11,7 +11,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_invite:RAC": {
       "label": "無料招待(Googleアラート) / 丸岡RUCK",
@@ -20,7 +20,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_invite:THUNDER": {
       "label": "無料招待(Googleアラート) / ブルーサンダー",
@@ -29,7 +29,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_invite:UNITED": {
       "label": "無料招待(Googleアラート) / ユナイテッド",
@@ -38,7 +38,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_news:BLOWINDS": {
       "label": "ニュース(Googleアラート) / ブローウィンズ",
@@ -47,7 +47,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_news:RAC": {
       "label": "ニュース(Googleアラート) / 丸岡RUCK",
@@ -56,7 +56,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_news:THUNDER": {
       "label": "ニュース(Googleアラート) / ブルーサンダー",
@@ -65,25 +65,25 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "alert_news:UNITED": {
       "label": "ニュース(Googleアラート) / ユナイテッド",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "bing:BLOWINDS": {
       "label": "ニュース(Bing) / ブローウィンズ",
       "ok": true,
-      "count": 24,
+      "count": 25,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "bing:RAC": {
       "label": "ニュース(Bing) / 丸岡RUCK",
@@ -92,7 +92,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "bing:THUNDER": {
       "label": "ニュース(Bing) / ブルーサンダー",
@@ -101,16 +101,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "bing:UNITED": {
       "label": "ニュース(Bing) / ユナイテッド",
       "ok": true,
-      "count": 13,
+      "count": 15,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "fresh:BLOWINDS": {
       "label": "新しいニュースが来ない / ブローウィンズ",
@@ -119,7 +119,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "fresh:RAC": {
       "label": "新しいニュースが来ない / 丸岡RUCK",
@@ -128,7 +128,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "fresh:THUNDER": {
       "label": "新しいニュースが来ない / ブルーサンダー",
@@ -137,16 +137,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "fresh:UNITED": {
       "label": "新しいニュースが来ない / ユナイテッド",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "official:BLOWINDS": {
       "label": "公式サイト / ブローウィンズ",
@@ -155,7 +155,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "official:RAC": {
       "label": "公式サイト / 丸岡RUCK",
@@ -164,7 +164,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "official:THUNDER": {
       "label": "公式サイト / ブルーサンダー",
@@ -173,7 +173,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "official:UNITED": {
       "label": "公式サイト / ユナイテッド",
@@ -182,7 +182,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:BW": {
       "label": "日程 / ブローウィンズ",
@@ -191,7 +191,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:MANUAL": {
       "label": "日程 / 手動の日程",
@@ -200,7 +200,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:RUCK": {
       "label": "日程 / 丸岡RUCK",
@@ -209,7 +209,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:THUNDER": {
       "label": "日程 / ブルーサンダー",
@@ -218,7 +218,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:UNITED": {
       "label": "日程 / ユナイテッド",
@@ -227,7 +227,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "schedule:VERCOSTA": {
       "label": "日程 / ヴェルコスタ",
@@ -236,7 +236,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:alerts": {
       "label": "処理「ニュース・招待」",
@@ -245,7 +245,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:gamelp": {
       "label": "処理「ブローウィンズ試合情報ページ」",
@@ -254,7 +254,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:official": {
       "label": "処理「公式サイトの招待」",
@@ -263,7 +263,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:previews": {
       "label": "処理「次の試合の展望」",
@@ -272,7 +272,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:results": {
       "label": "処理「結果」",
@@ -281,7 +281,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "step:schedule": {
       "label": "処理「日程」",
@@ -290,25 +290,25 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "vercosta_news:BING": {
       "label": "ヴェルコスタのニュース / Bing",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "vercosta_news:GNEWS": {
       "label": "ヴェルコスタのニュース / Googleニュース",
-      "ok": false,
-      "count": null,
-      "note": "ヴェルコスタ の取得に失敗 HTTP Error 429: Too Many Requests",
-      "streak": 1,
-      "failing_since": "2026-12-11T20:03:04.818979+00:00",
-      "last_ok_at": "2026-12-11T19:43:44.004600+00:00"
+      "ok": true,
+      "count": 31,
+      "note": "",
+      "streak": 0,
+      "failing_since": null,
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "vercosta_news:GOOGLE": {
       "label": "ヴェルコスタのニュース / Googleアラート",
@@ -317,7 +317,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     },
     "vercosta_news:HJL": {
       "label": "ヴェルコスタのニュース / ホッケージャパンリーグ公式",
@@ -326,7 +326,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-11T20:03:04.818979+00:00"
+      "last_ok_at": "2026-12-11T20:23:11.168787+00:00"
     }
   },
   "issue_keys": []
