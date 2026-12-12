@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-12T09:23:05.330488+00:00",
+    "updated_at": "2026-12-12T09:43:15.674789+00:00",
     "players": [
       {
         "number": "1",
@@ -4612,7 +4612,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2725&tab=1",
-    "updated_at": "2026-12-12T09:23:06.472838+00:00",
+    "updated_at": "2026-12-12T09:43:16.918422+00:00",
     "players": [
       {
         "number": "2",
@@ -6200,7 +6200,7 @@
       {
         "key": "PPG",
         "label": "平均得点数",
-        "rank": 16,
+        "rank": 15,
         "value": "80.2",
         "unit": "点"
       },
@@ -6214,7 +6214,7 @@
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 4,
+        "rank": 3,
         "value": "35.2",
         "unit": "%"
       },
@@ -6242,7 +6242,7 @@
       {
         "key": "BPG",
         "label": "平均ブロック数",
-        "rank": 3,
+        "rank": 2,
         "value": "3.48",
         "unit": "本"
       },
@@ -6254,7 +6254,7 @@
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月11日22:23",
+    "team_stats_updated": "2026年12月12日18:37",
     "league": "B.ONE",
     "league_teams": 25,
     "shot_cache": {
