@@ -181,16 +181,16 @@
         },
         {
           "team": "アルコ神戸",
-          "played": 2,
-          "win": 1,
+          "played": 3,
+          "win": 2,
           "draw": 0,
           "lose": 1,
-          "gf": 7,
-          "ga": 4,
-          "points": 3,
-          "gd": 3,
-          "form": "●○",
-          "record": "1勝1敗",
+          "gf": 10,
+          "ga": 6,
+          "points": 6,
+          "gd": 4,
+          "form": "●○○",
+          "record": "2勝1敗",
           "rank": 2
         },
         {
@@ -223,16 +223,16 @@
         },
         {
           "team": "福井丸岡ラック",
-          "played": 2,
+          "played": 3,
           "win": 0,
           "draw": 1,
-          "lose": 1,
-          "gf": 1,
-          "ga": 2,
+          "lose": 2,
+          "gf": 3,
+          "ga": 5,
           "points": 1,
-          "gd": -1,
-          "form": "●△",
-          "record": "0勝1敗1分",
+          "gd": -2,
+          "form": "●△●",
+          "record": "0勝2敗1分",
           "rank": 5
         },
         {
@@ -280,6 +280,17 @@
         },
         {
           "rank": 2,
+          "name": "高橋 京花",
+          "team": "アルコ神戸",
+          "goals": 12,
+          "pk": 0,
+          "shots": 58,
+          "games": 13,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
+          "number": "32"
+        },
+        {
+          "rank": 2,
           "name": "江口 未珂",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 12,
@@ -290,7 +301,7 @@
           "number": "3"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "平井 成美",
           "team": "立川アスレティックFCレディース",
           "goals": 11,
@@ -299,17 +310,6 @@
           "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
           "number": "18"
-        },
-        {
-          "rank": 4,
-          "name": "高橋 京花",
-          "team": "アルコ神戸",
-          "goals": 11,
-          "pk": 0,
-          "shots": 55,
-          "games": 12,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
-          "number": "32"
         },
         {
           "rank": 6,
@@ -328,8 +328,8 @@
           "team": "アルコ神戸",
           "goals": 9,
           "pk": 0,
-          "shots": 31,
-          "games": 12,
+          "shots": 36,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
           "number": "31"
         },
@@ -349,8 +349,8 @@
           "team": "アルコ神戸",
           "goals": 9,
           "pk": 0,
-          "shots": 81,
-          "games": 12,
+          "shots": 87,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02808-2-768x512.jpg",
           "number": "4"
         },
@@ -468,7 +468,7 @@
           "goals": 6,
           "pk": 0,
           "shots": 27,
-          "games": 12,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02887-768x512.jpg",
           "number": "20"
         },
@@ -479,9 +479,21 @@
           "goals": 6,
           "pk": 0,
           "shots": 28,
-          "games": 12,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02890-768x512.jpg",
           "number": "21"
+        },
+        {
+          "rank": 18,
+          "name": "荒井 一花",
+          "team": "福井丸岡ラック",
+          "goals": 6,
+          "pk": 0,
+          "shots": 30,
+          "games": 13,
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg",
+          "number": "17",
+          "position": "FP"
         },
         {
           "rank": 18,
@@ -527,7 +539,7 @@
           "number": "20"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "江川 凜",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 5,
@@ -538,7 +550,7 @@
           "number": "19"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "勝俣 里穗",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -549,31 +561,19 @@
           "number": "21"
         },
         {
-          "rank": 26,
-          "name": "荒井 一花",
-          "team": "福井丸岡ラック",
-          "goals": 5,
-          "pk": 0,
-          "shots": 28,
-          "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg",
-          "number": "17",
-          "position": "FP"
-        },
-        {
-          "rank": 26,
+          "rank": 27,
           "name": "平田 梨豊",
           "team": "福井丸岡ラック",
           "goals": 5,
           "pk": 0,
           "shots": 28,
-          "games": 12,
+          "games": 13,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-10-150x150.jpg",
           "number": "10",
           "position": "FP"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "大西 恋花",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 5,
@@ -584,7 +584,7 @@
           "number": "16"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "玉川 華帆",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -595,19 +595,7 @@
           "number": "23"
         },
         {
-          "rank": 26,
-          "name": "渡邊 優和",
-          "team": "福井丸岡ラック",
-          "goals": 5,
-          "pk": 0,
-          "shots": 37,
-          "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg",
-          "number": "9",
-          "position": "FP"
-        },
-        {
-          "rank": 26,
+          "rank": 27,
           "name": "黒田 茉耶",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -618,18 +606,19 @@
           "number": "13"
         },
         {
-          "rank": 26,
-          "name": "中島 菜月",
-          "team": "アルコ神戸",
+          "rank": 27,
+          "name": "渡邊 優和",
+          "team": "福井丸岡ラック",
           "goals": 5,
           "pk": 0,
-          "shots": 43,
-          "games": 12,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02829-2-edited-768x512.jpg",
-          "number": "8"
+          "shots": 40,
+          "games": 13,
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg",
+          "number": "9",
+          "position": "FP"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "吉野 遥菜",
           "team": "SWHレディース西宮",
           "goals": 5,
@@ -640,7 +629,18 @@
           "number": "8"
         },
         {
-          "rank": 26,
+          "rank": 27,
+          "name": "中島 菜月",
+          "team": "アルコ神戸",
+          "goals": 5,
+          "pk": 0,
+          "shots": 47,
+          "games": 13,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02829-2-edited-768x512.jpg",
+          "number": "8"
+        },
+        {
+          "rank": 27,
           "name": "中村 みづき",
           "team": "立川アスレティックFCレディース",
           "goals": 5,
@@ -719,8 +719,8 @@
           "team": "アルコ神戸",
           "goals": 4,
           "pk": 0,
-          "shots": 24,
-          "games": 12,
+          "shots": 25,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02836-2-1-768x512.jpg",
           "number": "9"
         },
@@ -751,8 +751,8 @@
           "team": "福井丸岡ラック",
           "goals": 4,
           "pk": 0,
-          "shots": 30,
-          "games": 12,
+          "shots": 31,
+          "games": 13,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-06-150x150.jpg",
           "number": "6",
           "position": "FP"
@@ -834,6 +834,17 @@
         },
         {
           "rank": 48,
+          "name": "三宅 怜",
+          "team": "アルコ神戸",
+          "goals": 3,
+          "pk": 0,
+          "shots": 22,
+          "games": 13,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02816-2-768x512.jpg",
+          "number": "5"
+        },
+        {
+          "rank": 48,
           "name": "松本 直美",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 3,
@@ -896,6 +907,17 @@
         },
         {
           "rank": 48,
+          "name": "山川 里佳子",
+          "team": "アルコ神戸",
+          "goals": 3,
+          "pk": 0,
+          "shots": 51,
+          "games": 13,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02880-768x512.jpg",
+          "number": "19"
+        },
+        {
+          "rank": 48,
           "name": "田中 ちひろ",
           "team": "アルコ神戸",
           "goals": 3,
@@ -906,7 +928,7 @@
           "number": "7"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "庄子 彩",
           "team": "フウガドールすみだレディース",
           "goals": 2,
@@ -917,7 +939,19 @@
           "number": "2"
         },
         {
-          "rank": 61,
+          "rank": 63,
+          "name": "小林 愛心",
+          "team": "福井丸岡ラック",
+          "goals": 2,
+          "pk": 0,
+          "shots": 6,
+          "games": 13,
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg",
+          "number": "19",
+          "position": "FP"
+        },
+        {
+          "rank": 63,
           "name": "岡部 茉帆",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 2,
@@ -928,18 +962,18 @@
           "number": "5"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "島田 有嘉",
           "team": "アルコ神戸",
           "goals": 2,
           "pk": 0,
           "shots": 9,
-          "games": 6,
+          "games": 7,
           "photo": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02862-2-edited-768x512.jpg",
           "number": "17"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "野口 はな",
           "team": "ミネルバ宇部",
           "goals": 2,
@@ -950,7 +984,7 @@
           "number": "87"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "松木 里緒",
           "team": "立川アスレティックFCレディース",
           "goals": 2,
@@ -960,7 +994,7 @@
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l10.jpg"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "笠井 美里",
           "team": "さいたまサイコロ",
           "goals": 2,
@@ -970,30 +1004,19 @@
           "number": "14"
         },
         {
-          "rank": 61,
-          "name": "三宅 怜",
-          "team": "アルコ神戸",
-          "goals": 2,
-          "pk": 0,
-          "shots": 18,
-          "games": 12,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02816-2-768x512.jpg",
-          "number": "5"
-        },
-        {
-          "rank": 61,
+          "rank": 63,
           "name": "足立 紗菜",
           "team": "福井丸岡ラック",
           "goals": 2,
           "pk": 0,
           "shots": 20,
-          "games": 12,
+          "games": 13,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-11-150x150.jpg",
           "number": "11",
           "position": "FP"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "加藤 鈴菜",
           "team": "SWHレディース西宮",
           "goals": 2,
@@ -1004,7 +1027,7 @@
           "number": "39"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "宮崎 愛",
           "team": "SWHレディース西宮",
           "goals": 2,
@@ -1015,31 +1038,31 @@
           "number": "7"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "横川 四葉",
           "team": "福井丸岡ラック",
           "goals": 2,
           "pk": 0,
           "shots": 22,
-          "games": 11,
+          "games": 12,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-04-150x150.jpg",
           "number": "4",
           "position": "FP"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "小林 望月",
           "team": "福井丸岡ラック",
           "goals": 2,
           "pk": 0,
           "shots": 23,
-          "games": 12,
+          "games": 13,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-01-150x150.jpg",
           "number": "1",
           "position": "GK"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "原田 絢未",
           "team": "さいたまサイコロ",
           "goals": 2,
@@ -1048,7 +1071,7 @@
           "games": 10
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "パオラ ニコリ レオン アラウジョ",
           "team": "ミネルバ宇部",
           "goals": 2,
@@ -1058,7 +1081,7 @@
           "number": "10"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "米山 涼美",
           "team": "立川アスレティックFCレディース",
           "goals": 2,
@@ -1069,7 +1092,7 @@
           "number": "4"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "鈴木 里歩",
           "team": "立川アスレティックFCレディース",
           "goals": 2,
@@ -1080,7 +1103,7 @@
           "number": "5"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "稲垣 遙",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 2,
@@ -1090,7 +1113,7 @@
           "number": "2"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "山本 想",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 2,
@@ -1101,7 +1124,7 @@
           "number": "9"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "タイス デリマ オリベイラ",
           "team": "ミネルバ宇部",
           "goals": 2,
@@ -1111,7 +1134,7 @@
           "number": "8"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "武井 柚香",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 2,
@@ -1122,7 +1145,7 @@
           "number": "25"
         },
         {
-          "rank": 61,
+          "rank": 63,
           "name": "倉元 美鈴",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 2,
@@ -1132,18 +1155,7 @@
           "number": "10"
         },
         {
-          "rank": 61,
-          "name": "山川 里佳子",
-          "team": "アルコ神戸",
-          "goals": 2,
-          "pk": 0,
-          "shots": 45,
-          "games": 12,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02880-768x512.jpg",
-          "number": "19"
-        },
-        {
-          "rank": 83,
+          "rank": 84,
           "name": "小森 胡璃",
           "team": "ミネルバ宇部",
           "goals": 1,
@@ -1154,7 +1166,7 @@
           "number": "17"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "愛沢 南",
           "team": "立川アスレティックFCレディース",
           "goals": 1,
@@ -1165,7 +1177,7 @@
           "number": "25"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "秋原 美優",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1176,7 +1188,7 @@
           "number": "17"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "中田 凪咲",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1187,7 +1199,7 @@
           "number": "1"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "小笹 璃緒",
           "team": "アニージャ湘南",
           "goals": 1,
@@ -1197,7 +1209,7 @@
           "number": "8"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "原川 菜々子",
           "team": "フウガドールすみだレディース",
           "goals": 1,
@@ -1208,19 +1220,7 @@
           "number": "19"
         },
         {
-          "rank": 83,
-          "name": "小林 愛心",
-          "team": "福井丸岡ラック",
-          "goals": 1,
-          "pk": 0,
-          "shots": 5,
-          "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg",
-          "number": "19",
-          "position": "FP"
-        },
-        {
-          "rank": 83,
+          "rank": 84,
           "name": "塚本 明日香",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1231,7 +1231,7 @@
           "number": "2"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "西澤 結菜",
           "team": "ミネルバ宇部",
           "goals": 1,
@@ -1242,7 +1242,7 @@
           "number": "29"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "大濱 あみ",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 1,
@@ -1252,7 +1252,7 @@
           "number": "15"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "児島 希里子",
           "team": "ミネルバ宇部",
           "goals": 1,
@@ -1261,7 +1261,7 @@
           "games": 3
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "鎮守 遥",
           "team": "ミネルバ宇部",
           "goals": 1,
@@ -1270,7 +1270,7 @@
           "games": 3
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "宮下 みのり",
           "team": "立川アスレティックFCレディース",
           "goals": 1,
@@ -1281,7 +1281,7 @@
           "number": "33"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "岡野 未央",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1292,7 +1292,7 @@
           "number": "18"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "本間 桃",
           "team": "フウガドールすみだレディース",
           "goals": 1,
@@ -1303,18 +1303,18 @@
           "number": "7"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "見矢 明日香",
           "team": "アルコ神戸",
           "goals": 1,
           "pk": 0,
           "shots": 11,
-          "games": 12,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02796-2-768x512.jpg",
           "number": "1"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "伊藤 かの果",
           "team": "ミネルバ宇部",
           "goals": 1,
@@ -1325,7 +1325,7 @@
           "number": "77"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "太田 涼日",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 1,
@@ -1336,7 +1336,7 @@
           "number": "17"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "勝又 野乃花",
           "team": "立川アスレティックFCレディース",
           "goals": 1,
@@ -1347,7 +1347,7 @@
           "number": "7"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "大西 紗瑛",
           "team": "アニージャ湘南",
           "goals": 1,
@@ -1357,7 +1357,7 @@
           "number": "13"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "山田 ひかる",
           "team": "さいたまサイコロ",
           "goals": 1,
@@ -1367,7 +1367,7 @@
           "number": "15"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "池内 天紀",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 1,
@@ -1378,7 +1378,7 @@
           "number": "10"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "井戸 里咲",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1389,31 +1389,19 @@
           "number": "6"
         },
         {
-          "rank": 83,
+          "rank": 84,
           "name": "加藤 はるな",
           "team": "福井丸岡ラック",
           "goals": 1,
           "pk": 0,
           "shots": 20,
-          "games": 12,
+          "games": 13,
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-05-150x150.jpg",
           "number": "5",
           "position": "FP"
         },
         {
-          "rank": 83,
-          "name": "加藤 ほのか",
-          "team": "福井丸岡ラック",
-          "goals": 1,
-          "pk": 0,
-          "shots": 25,
-          "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg",
-          "number": "7",
-          "position": "FP"
-        },
-        {
-          "rank": 83,
+          "rank": 84,
           "name": "三谷 宥乃",
           "team": "さいたまサイコロ",
           "goals": 1,
@@ -1423,7 +1411,19 @@
           "number": "22"
         },
         {
-          "rank": 83,
+          "rank": 84,
+          "name": "加藤 ほのか",
+          "team": "福井丸岡ラック",
+          "goals": 1,
+          "pk": 0,
+          "shots": 26,
+          "games": 13,
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg",
+          "number": "7",
+          "position": "FP"
+        },
+        {
+          "rank": 84,
           "name": "白戸 愛華",
           "team": "アニージャ湘南",
           "goals": 1,
@@ -1742,7 +1742,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T06:22:47.288704+00:00"
+    "updated_at": "2026-12-12T06:43:07.152656+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3484,7 +3484,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T06:22:47.288704+00:00"
+    "updated_at": "2026-12-12T06:43:07.152656+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-12",
@@ -9702,7 +9702,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T06:22:47.288704+00:00"
+    "updated_at": "2026-12-12T06:43:07.152656+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13153,7 +13153,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T06:22:47.288704+00:00"
+    "updated_at": "2026-12-12T06:43:07.152656+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-12",
