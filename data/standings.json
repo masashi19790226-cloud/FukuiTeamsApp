@@ -1732,7 +1732,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T05:02:39.968622+00:00"
+    "updated_at": "2026-12-12T05:23:15.758650+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3474,7 +3474,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:02:39.968622+00:00"
+    "updated_at": "2026-12-12T05:23:15.758650+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-12",
@@ -9692,7 +9692,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:02:39.968622+00:00"
+    "updated_at": "2026-12-12T05:23:15.758650+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13143,7 +13143,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T05:02:39.968622+00:00"
+    "updated_at": "2026-12-12T05:23:15.758650+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-12",
@@ -13868,7 +13868,7 @@
           "gd": -11,
           "draw": 0,
           "record": "2勝5敗",
-          "form": "●●○●○"
+          "form": "●○●○△"
         },
         {
           "rank": 8,
@@ -15837,6 +15837,238 @@
         "visitors": 30,
         "url": "https://hjl-hockey.tv/match_detail/?matchID=13726",
         "ha": "N"
+      },
+      "13746": {
+        "date": "2026-12-12",
+        "time": "14:00",
+        "venue": "大井ホッケー競技場メインピッチ（東京・品川区）",
+        "stage": "7位決定戦",
+        "opponent": "BlueSticks SHIGA",
+        "opp_id": "13",
+        "fukui_left": true,
+        "my": 0,
+        "opp": 0,
+        "so_my": null,
+        "so_opp": null,
+        "periods": [
+          {
+            "label": "1Q",
+            "my": 0,
+            "opp": 0
+          },
+          {
+            "label": "2Q",
+            "my": 0,
+            "opp": 0
+          }
+        ],
+        "goals": [],
+        "opp_goals": [],
+        "lineup": [
+          {
+            "name": "山内 大輝",
+            "number": "1",
+            "position": "GK",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "1362",
+            "captain": false
+          },
+          {
+            "name": "野村 健大郎",
+            "number": "2",
+            "position": "FB",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "5133",
+            "captain": false
+          },
+          {
+            "name": "野村 将汰",
+            "number": "4",
+            "position": "MF",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "1475",
+            "captain": false
+          },
+          {
+            "name": "佐伯 郁海",
+            "number": "9",
+            "position": "MF",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "453",
+            "captain": true
+          },
+          {
+            "name": "渡辺 晃大",
+            "number": "11",
+            "position": "FW",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "344",
+            "captain": false
+          },
+          {
+            "name": "藤井 陽月",
+            "number": "12",
+            "position": "FW",
+            "started": false,
+            "played": false,
+            "minute": null,
+            "pid": "1364",
+            "captain": false
+          },
+          {
+            "name": "山田 星碧",
+            "number": "13",
+            "position": "FW",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "8015",
+            "captain": false
+          },
+          {
+            "name": "若槻 翔馬",
+            "number": "14",
+            "position": "FW",
+            "started": false,
+            "played": false,
+            "minute": null,
+            "pid": "926",
+            "captain": false
+          },
+          {
+            "name": "渡辺 龍生",
+            "number": "15",
+            "position": "FW",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "1057",
+            "captain": false
+          },
+          {
+            "name": "齊藤 容",
+            "number": "16",
+            "position": "FB",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "924",
+            "captain": false
+          },
+          {
+            "name": "古川 海人",
+            "number": "17",
+            "position": "FB",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "927",
+            "captain": false
+          },
+          {
+            "name": "舘 亮佑",
+            "number": "18",
+            "position": "FB",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "350",
+            "captain": false
+          },
+          {
+            "name": "戸田 大貴",
+            "number": "19",
+            "position": "FW",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "8190",
+            "captain": false
+          },
+          {
+            "name": "山中 惇生",
+            "number": "20",
+            "position": "MF",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "2294",
+            "captain": false
+          },
+          {
+            "name": "髙島 一将",
+            "number": "21",
+            "position": "MF",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "7999",
+            "captain": false
+          },
+          {
+            "name": "佐伯 昂大",
+            "number": "23",
+            "position": "FW",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "2293",
+            "captain": false
+          },
+          {
+            "name": "渡辺 恵大",
+            "number": "26",
+            "position": "FB",
+            "started": false,
+            "played": true,
+            "minute": 5,
+            "pid": "1056",
+            "captain": false
+          },
+          {
+            "name": "吉田 登以",
+            "number": "27",
+            "position": "MF",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "2295",
+            "captain": false
+          },
+          {
+            "name": "中西 和輝",
+            "number": "31",
+            "position": "FB",
+            "started": true,
+            "played": true,
+            "minute": null,
+            "pid": "8189",
+            "captain": false
+          },
+          {
+            "name": "永宮 幸樹",
+            "number": "38",
+            "position": "GK",
+            "started": false,
+            "played": false,
+            "minute": null,
+            "pid": "8017",
+            "captain": false
+          }
+        ],
+        "visitors": null,
+        "url": "https://hjl-hockey.tv/match_detail/?matchID=13746",
+        "ha": "N"
       }
     },
     "roster": {
@@ -16191,15 +16423,15 @@
     },
     "scorers": {
       "label": "今季の得点",
-      "note": "ホッケージャパンリーグ公式の試合ごとの記録(7試合)から数えた数字です。出場=試合に出た試合数(先発と途中出場)。SO(シュートアウト)の得点は含みません。",
+      "note": "ホッケージャパンリーグ公式の試合ごとの記録(8試合)から数えた数字です。出場=試合に出た試合数(先発と途中出場)。SO(シュートアウト)の得点は含みません。",
       "source_url": "https://hjl-hockey.tv/schedule/",
       "rows": [
         {
           "name": "佐伯 郁海",
           "team": "ヴェルコスタ福井",
           "goals": 4,
-          "games": 7,
-          "starts": 7,
+          "games": 8,
+          "starts": 8,
           "number": "9",
           "position": "MF",
           "pid": "453",
@@ -16211,7 +16443,7 @@
           "name": "戸田 大貴",
           "team": "ヴェルコスタ福井",
           "goals": 3,
-          "games": 7,
+          "games": 8,
           "starts": 2,
           "number": "19",
           "position": "FW",
@@ -16224,8 +16456,8 @@
           "name": "渡辺 晃大",
           "team": "ヴェルコスタ福井",
           "goals": 3,
-          "games": 3,
-          "starts": 3,
+          "games": 4,
+          "starts": 4,
           "number": "11",
           "position": "FW",
           "pid": "344",
@@ -16237,8 +16469,8 @@
           "name": "齊藤 容",
           "team": "ヴェルコスタ福井",
           "goals": 1,
-          "games": 7,
-          "starts": 7,
+          "games": 8,
+          "starts": 8,
           "number": "16",
           "position": "FB",
           "pid": "924",
@@ -16263,8 +16495,8 @@
           "name": "佐伯 昂大",
           "team": "ヴェルコスタ福井",
           "goals": 1,
-          "games": 3,
-          "starts": 1,
+          "games": 4,
+          "starts": 2,
           "number": "23",
           "position": "FW",
           "pid": "2293",
@@ -16273,24 +16505,11 @@
           "rank": 4
         },
         {
-          "name": "野村 将汰",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 7,
-          "starts": 7,
-          "number": "4",
-          "position": "MF",
-          "pid": "1475",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p04.jpg",
-          "reading": "Nomura Shota",
-          "rank": 7
-        },
-        {
           "name": "古川 海人",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 7,
-          "starts": 7,
+          "games": 8,
+          "starts": 8,
           "number": "17",
           "position": "FB",
           "pid": "927",
@@ -16302,8 +16521,8 @@
           "name": "山内 大輝",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 7,
-          "starts": 6,
+          "games": 8,
+          "starts": 7,
           "number": "1",
           "position": "GK",
           "pid": "1362",
@@ -16312,11 +16531,24 @@
           "rank": 7
         },
         {
+          "name": "野村 将汰",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 8,
+          "starts": 7,
+          "number": "4",
+          "position": "MF",
+          "pid": "1475",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p04.jpg",
+          "reading": "Nomura Shota",
+          "rank": 7
+        },
+        {
           "name": "山中 惇生",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 7,
-          "starts": 6,
+          "games": 8,
+          "starts": 7,
           "number": "20",
           "position": "MF",
           "pid": "2294",
@@ -16325,10 +16557,23 @@
           "rank": 7
         },
         {
+          "name": "山田 星碧",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 7,
+          "starts": 7,
+          "number": "13",
+          "position": "FW",
+          "pid": "8015",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p13.jpg",
+          "reading": "YAMADA SEIA",
+          "rank": 7
+        },
+        {
           "name": "野村 健大郎",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 6,
+          "games": 7,
           "starts": 6,
           "number": "2",
           "position": "FB",
@@ -16338,24 +16583,11 @@
           "rank": 7
         },
         {
-          "name": "山田 星碧",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 6,
-          "starts": 6,
-          "number": "13",
-          "position": "FW",
-          "pid": "8015",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p13.jpg",
-          "reading": "YAMADA SEIA",
-          "rank": 7
-        },
-        {
           "name": "中西 和輝",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 6,
-          "starts": 3,
+          "games": 7,
+          "starts": 4,
           "number": "31",
           "position": "FB",
           "pid": "8189",
@@ -16403,6 +16635,32 @@
           "rank": 7
         },
         {
+          "name": "渡辺 龍生",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 5,
+          "starts": 0,
+          "number": "15",
+          "position": "FW",
+          "pid": "1057",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p15.jpg",
+          "reading": "Watanabe Ryusei",
+          "rank": 7
+        },
+        {
+          "name": "髙島 一将",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 5,
+          "starts": 0,
+          "number": "21",
+          "position": "MF",
+          "pid": "7999",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p21.jpg",
+          "reading": "Takashima Kazumasa",
+          "rank": 7
+        },
+        {
           "name": "山田 皇駕",
           "team": "ヴェルコスタ福井",
           "goals": 0,
@@ -16442,32 +16700,6 @@
           "rank": 7
         },
         {
-          "name": "渡辺 龍生",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 4,
-          "starts": 0,
-          "number": "15",
-          "position": "FW",
-          "pid": "1057",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p15.jpg",
-          "reading": "Watanabe Ryusei",
-          "rank": 7
-        },
-        {
-          "name": "髙島 一将",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 4,
-          "starts": 0,
-          "number": "21",
-          "position": "MF",
-          "pid": "7999",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p21.jpg",
-          "reading": "Takashima Kazumasa",
-          "rank": 7
-        },
-        {
           "name": "戸田 貴仁",
           "team": "ヴェルコスタ福井",
           "goals": 0,
@@ -16497,13 +16729,26 @@
           "name": "吉田 登以",
           "team": "ヴェルコスタ福井",
           "goals": 0,
-          "games": 2,
-          "starts": 0,
+          "games": 3,
+          "starts": 1,
           "number": "27",
           "position": "MF",
           "pid": "2295",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p27.jpg",
           "reading": "Yoshida Toi",
+          "rank": 7
+        },
+        {
+          "name": "渡辺 恵大",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 2,
+          "starts": 0,
+          "number": "26",
+          "position": "FB",
+          "pid": "1056",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p26.jpg",
+          "reading": "Watanabe Keita",
           "rank": 7
         },
         {
@@ -16533,6 +16778,19 @@
           "rank": 7
         },
         {
+          "name": "舘 亮佑",
+          "team": "ヴェルコスタ福井",
+          "goals": 0,
+          "games": 1,
+          "starts": 1,
+          "number": "18",
+          "position": "FB",
+          "pid": "350",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p18.jpg",
+          "reading": "Tachi Ryosuke",
+          "rank": 7
+        },
+        {
           "name": "藤井 陽月",
           "team": "ヴェルコスタ福井",
           "goals": 0,
@@ -16556,19 +16814,6 @@
           "pid": "926",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p14.jpg",
           "reading": "Shoma Wakatsuki",
-          "rank": 7
-        },
-        {
-          "name": "渡辺 恵大",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 1,
-          "starts": 0,
-          "number": "26",
-          "position": "FB",
-          "pid": "1056",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p26.jpg",
-          "reading": "Watanabe Keita",
           "rank": 7
         },
         {
@@ -16608,19 +16853,6 @@
           "pid": "343",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p10.jpg",
           "reading": "Mitani Genki",
-          "rank": 7
-        },
-        {
-          "name": "舘 亮佑",
-          "team": "ヴェルコスタ福井",
-          "goals": 0,
-          "games": 0,
-          "starts": 0,
-          "number": "18",
-          "position": "FB",
-          "pid": "350",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p18.jpg",
-          "reading": "Tachi Ryosuke",
           "rank": 7
         },
         {
@@ -16755,6 +16987,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:02:39.968622+00:00"
+    "updated_at": "2026-12-12T05:23:15.758650+00:00"
   }
 }
