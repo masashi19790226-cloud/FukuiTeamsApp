@@ -1468,5 +1468,33 @@
     "opponent_score": 3,
     "checked_at": "2026-12-12T06:41:57.028206",
     "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
+  },
+  "vc08": {
+    "my_score": 2,
+    "opponent_score": 0,
+    "checked_at": "2026-12-12T07:01:55.234192",
+    "source_url": "https://hjl-hockey.tv/match_detail/?matchID=13746",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "2Q",
+        "my": 0,
+        "opp": 0
+      },
+      {
+        "label": "3Q",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "4Q",
+        "my": 1,
+        "opp": 0
+      }
+    ]
   }
 }
