@@ -366,6 +366,16 @@
         },
         {
           "rank": 10,
+          "name": "アナ シュルハ",
+          "team": "ミネルバ宇部",
+          "goals": 8,
+          "pk": 0,
+          "shots": 41,
+          "games": 10,
+          "number": "21"
+        },
+        {
+          "rank": 10,
           "name": "澁川 鈴菜",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 8,
@@ -387,17 +397,7 @@
           "number": "14"
         },
         {
-          "rank": 13,
-          "name": "アナ シュルハ",
-          "team": "ミネルバ宇部",
-          "goals": 7,
-          "pk": 0,
-          "shots": 39,
-          "games": 9,
-          "number": "21"
-        },
-        {
-          "rank": 13,
+          "rank": 14,
           "name": "井口 優",
           "team": "SWHレディース西宮",
           "goals": 7,
@@ -408,7 +408,7 @@
           "number": "11"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "岩崎 裕加",
           "team": "フウガドールすみだレディース",
           "goals": 7,
@@ -419,7 +419,7 @@
           "number": "9"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "江川 涼",
           "team": "SWHレディース西宮",
           "goals": 7,
@@ -430,7 +430,7 @@
           "number": "9"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "尾田 緩奈",
           "team": "立川アスレティックFCレディース",
           "goals": 7,
@@ -523,8 +523,8 @@
           "team": "アニージャ湘南",
           "goals": 6,
           "pk": 0,
-          "shots": 42,
-          "games": 11,
+          "shots": 48,
+          "games": 12,
           "number": "77"
         },
         {
@@ -559,6 +559,17 @@
           "games": 12,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_f6e10019-1639-4014-be4d-2e59f0c3926f.jpg",
           "number": "21"
+        },
+        {
+          "rank": 27,
+          "name": "田中 夢",
+          "team": "ミネルバ宇部",
+          "goals": 5,
+          "pk": 0,
+          "shots": 25,
+          "games": 9,
+          "photo": "https://www.minerva-ube.jp/image/2026_minervaube_19.png",
+          "number": "19"
         },
         {
           "rank": 27,
@@ -651,7 +662,7 @@
           "number": "8"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "伊藤 沙莉",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -662,7 +673,7 @@
           "number": "4"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "小倉 杏梨沙",
           "team": "立川アスレティックFCレディース",
           "goals": 4,
@@ -673,7 +684,7 @@
           "number": "23"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "吉田 恋々菜",
           "team": "フウガドールすみだレディース",
           "goals": 4,
@@ -684,17 +695,28 @@
           "number": "6"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "小川 汐音",
           "team": "アニージャ湘南",
           "goals": 4,
           "pk": 0,
           "shots": 17,
-          "games": 11,
+          "games": 12,
           "number": "25"
         },
         {
-          "rank": 37,
+          "rank": 38,
+          "name": "濵田 莉那",
+          "team": "ミネルバ宇部",
+          "goals": 4,
+          "pk": 0,
+          "shots": 20,
+          "games": 9,
+          "photo": "https://www.minerva-ube.jp/image/2026_minervaube_20.png",
+          "number": "20"
+        },
+        {
+          "rank": 38,
           "name": "青木 友梨香",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -704,7 +726,7 @@
           "number": "36"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "米田 夢宝",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 4,
@@ -714,7 +736,7 @@
           "number": "9"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "野田 桜菜",
           "team": "アルコ神戸",
           "goals": 4,
@@ -725,7 +747,7 @@
           "number": "9"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "仲井 里奈",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -735,7 +757,7 @@
           "number": "17"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "土谷 美晴",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -746,7 +768,7 @@
           "number": "31"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "山森 しおん",
           "team": "福井丸岡ラック",
           "goals": 4,
@@ -758,7 +780,7 @@
           "position": "FP"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "肥尾 明里",
           "team": "フウガドールすみだレディース",
           "goals": 4,
@@ -769,7 +791,7 @@
           "number": "14"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "外村 美空",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -779,7 +801,7 @@
           "number": "3"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "後藤 穂香",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -789,7 +811,7 @@
           "number": "7"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "山本 奈波",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 3,
@@ -800,7 +822,7 @@
           "number": "25"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "齊藤 日向子",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 3,
@@ -811,18 +833,7 @@
           "number": "3"
         },
         {
-          "rank": 48,
-          "name": "濵田 莉那",
-          "team": "ミネルバ宇部",
-          "goals": 3,
-          "pk": 0,
-          "shots": 18,
-          "games": 8,
-          "photo": "https://www.minerva-ube.jp/image/2026_minervaube_20.png",
-          "number": "20"
-        },
-        {
-          "rank": 48,
+          "rank": 50,
           "name": "中野 瑞己",
           "team": "フウガドールすみだレディース",
           "goals": 3,
@@ -833,7 +844,7 @@
           "number": "10"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "三宅 怜",
           "team": "アルコ神戸",
           "goals": 3,
@@ -844,7 +855,7 @@
           "number": "5"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "松本 直美",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 3,
@@ -853,18 +864,7 @@
           "games": 7
         },
         {
-          "rank": 48,
-          "name": "田中 夢",
-          "team": "ミネルバ宇部",
-          "goals": 3,
-          "pk": 0,
-          "shots": 23,
-          "games": 8,
-          "photo": "https://www.minerva-ube.jp/image/2026_minervaube_19.png",
-          "number": "19"
-        },
-        {
-          "rank": 48,
+          "rank": 50,
           "name": "後藤 伊史",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -874,7 +874,7 @@
           "number": "11"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "長木 希果",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 3,
@@ -885,7 +885,7 @@
           "number": "42"
         },
         {
-          "rank": 48,
+          "rank": 50,
           "name": "網城 安奈",
           "team": "SWHレディース西宮",
           "goals": 3,
@@ -896,17 +896,7 @@
           "number": "10"
         },
         {
-          "rank": 48,
-          "name": "舘山 香緒里",
-          "team": "アニージャ湘南",
-          "goals": 3,
-          "pk": 0,
-          "shots": 50,
-          "games": 11,
-          "number": "24"
-        },
-        {
-          "rank": 48,
+          "rank": 50,
           "name": "山川 里佳子",
           "team": "アルコ神戸",
           "goals": 3,
@@ -917,7 +907,17 @@
           "number": "19"
         },
         {
-          "rank": 48,
+          "rank": 50,
+          "name": "舘山 香緒里",
+          "team": "アニージャ湘南",
+          "goals": 3,
+          "pk": 0,
+          "shots": 53,
+          "games": 12,
+          "number": "24"
+        },
+        {
+          "rank": 50,
           "name": "田中 ちひろ",
           "team": "アルコ神戸",
           "goals": 3,
@@ -978,8 +978,8 @@
           "team": "ミネルバ宇部",
           "goals": 2,
           "pk": 0,
-          "shots": 10,
-          "games": 6,
+          "shots": 12,
+          "games": 7,
           "photo": "https://www.minerva-ube.jp/image/2026_minervaube_87.png",
           "number": "87"
         },
@@ -1076,8 +1076,8 @@
           "team": "ミネルバ宇部",
           "goals": 2,
           "pk": 1,
-          "shots": 25,
-          "games": 7,
+          "shots": 26,
+          "games": 8,
           "number": "10"
         },
         {
@@ -1129,8 +1129,8 @@
           "team": "ミネルバ宇部",
           "goals": 2,
           "pk": 1,
-          "shots": 30,
-          "games": 7,
+          "shots": 32,
+          "games": 8,
           "number": "8"
         },
         {
@@ -1205,7 +1205,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 4,
-          "games": 5,
+          "games": 6,
           "number": "8"
         },
         {
@@ -1237,7 +1237,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 5,
-          "games": 7,
+          "games": 8,
           "photo": "https://www.minerva-ube.jp/image/2026_minervaube_29.png",
           "number": "29"
         },
@@ -1293,6 +1293,16 @@
         },
         {
           "rank": 84,
+          "name": "伊﨑 有那",
+          "team": "ミネルバ宇部",
+          "goals": 1,
+          "pk": 0,
+          "shots": 7,
+          "games": 8,
+          "number": "9"
+        },
+        {
+          "rank": 84,
           "name": "本間 桃",
           "team": "フウガドールすみだレディース",
           "goals": 1,
@@ -1319,10 +1329,20 @@
           "team": "ミネルバ宇部",
           "goals": 1,
           "pk": 0,
-          "shots": 13,
-          "games": 7,
+          "shots": 15,
+          "games": 8,
           "photo": "https://www.minerva-ube.jp/image/2026_minervaube_77.png",
           "number": "77"
+        },
+        {
+          "rank": 84,
+          "name": "小澤 弥奈",
+          "team": "アニージャ湘南",
+          "goals": 1,
+          "pk": 0,
+          "shots": 15,
+          "games": 7,
+          "number": "7"
         },
         {
           "rank": 84,
@@ -1428,8 +1448,8 @@
           "team": "アニージャ湘南",
           "goals": 1,
           "pk": 0,
-          "shots": 30,
-          "games": 11,
+          "shots": 32,
+          "games": 12,
           "number": "5"
         }
       ],
@@ -1742,7 +1762,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T08:22:41.481124+00:00"
+    "updated_at": "2026-12-12T08:43:21.134179+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3484,13 +3504,13 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T08:22:41.481124+00:00"
+    "updated_at": "2026-12-12T08:43:21.134179+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-12",
-    "v": 11,
+    "v": 12,
     "manual": "af6e5989a0d7",
-    "updated_at": "2026-12-11T15:11:10.614054+00:00",
+    "updated_at": "2026-12-12T08:43:21.134179+00:00",
     "players": [
       {
         "team": "UNITED",
@@ -5383,6 +5403,21 @@
         "_key": "united:87"
       },
       {
+        "team": "BLOWINDS",
+        "name": "サルダール・カルフーン",
+        "reading": "Sardaar Calhoun",
+        "number": "24",
+        "photo": "",
+        "birthday": "1999-08-25",
+        "height": "198",
+        "weight": "93",
+        "hometown": "",
+        "school": "",
+        "position": "",
+        "high_school": "Blue Ridge School",
+        "_key": "blowinds:51000630"
+      },
+      {
         "team": "RAC",
         "name": "平田 梨豊",
         "reading": "Hirata Riho",
@@ -6972,6 +7007,21 @@
         "position": "",
         "high_school": "",
         "checked": "2026-11-23"
+      },
+      "blowinds:51000630": {
+        "team": "BLOWINDS",
+        "name": "サルダール・カルフーン",
+        "reading": "Sardaar Calhoun",
+        "number": "24",
+        "photo": "",
+        "birthday": "1999-08-25",
+        "height": "198",
+        "weight": "93",
+        "hometown": "",
+        "school": "",
+        "position": "",
+        "high_school": "Blue Ridge School",
+        "checked": "2026-12-12"
       },
       "blowinds:51000668": {
         "team": "BLOWINDS",
@@ -9702,7 +9752,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T08:22:41.481124+00:00"
+    "updated_at": "2026-12-12T08:43:21.134179+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13153,7 +13203,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T08:22:41.481124+00:00"
+    "updated_at": "2026-12-12T08:43:21.134179+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-12",
@@ -17020,6 +17070,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T08:22:41.481124+00:00"
+    "updated_at": "2026-12-12T08:43:21.134179+00:00"
   }
 }
