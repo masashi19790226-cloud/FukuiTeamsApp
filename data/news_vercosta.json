@@ -1,6 +1,15 @@
 [
   {
     "team": "VERCOSTA",
+    "detected_at": "2026-12-12T11:41:08.608591+00:00",
+    "id": "gnews:CBMiXkFVX3lxTE9yTGxENlBRVFQwS3FITUNVYm5BUzdoSUdzUkJydkVHRU1PNnctazRaOTNkazFEZEotTDQ0OGFQM2NkTFk3ZENyV0RyZGQ3RHdCSTd0aEowMGszenlDckE",
+    "title": "ヴェルコスタ福井が勝利、1部残留懸けて入れ替え戦へ",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTGxENlBRVFQwS3FITUNVYm5BUzdoSUdzUkJydkVHRU1PNnctazRaOTNkazFEZEotTDQ0OGFQM2NkTFk3ZENyV0RyZGQ3RHdCSTd0aEowMGszenlDckE?oc=5",
+    "published": "2026-12-12T11:30:00+00:00",
+    "source": "福井新聞社"
+  },
+  {
+    "team": "VERCOSTA",
     "detected_at": "2026-12-11T05:41:11.737060+00:00",
     "id": "tag:google.com,2013:googlealerts/feed:11912210211183432335",
     "title": "ヴェルコスタ福井の新ユニホーム、朝日中生が考案 「躍進」テーマに恐竜の足跡デザイン",
