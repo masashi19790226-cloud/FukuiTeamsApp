@@ -1732,7 +1732,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T05:48:36.801797+00:00"
+    "updated_at": "2026-12-12T06:02:48.250344+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3474,7 +3474,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:48:36.801797+00:00"
+    "updated_at": "2026-12-12T06:02:48.250344+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-12",
@@ -9692,7 +9692,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:48:36.801797+00:00"
+    "updated_at": "2026-12-12T06:02:48.250344+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13143,7 +13143,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T05:48:36.801797+00:00"
+    "updated_at": "2026-12-12T06:02:48.250344+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-12",
@@ -13868,7 +13868,7 @@
           "gd": -11,
           "draw": 0,
           "record": "2勝5敗",
-          "form": "●○●○△"
+          "form": "●○●○○"
         },
         {
           "rank": 8,
@@ -15846,7 +15846,7 @@
         "opponent": "BlueSticks SHIGA",
         "opp_id": "13",
         "fukui_left": true,
-        "my": 0,
+        "my": 1,
         "opp": 0,
         "so_my": null,
         "so_opp": null,
@@ -15863,11 +15863,18 @@
           },
           {
             "label": "3Q",
-            "my": 0,
+            "my": 1,
             "opp": 0
           }
         ],
-        "goals": [],
+        "goals": [
+          {
+            "minute": 41,
+            "kind": "FG",
+            "name": "渡辺 晃大",
+            "pid": "344"
+          }
+        ],
         "opp_goals": [],
         "lineup": [
           {
@@ -16445,6 +16452,19 @@
           "rank": 1
         },
         {
+          "name": "渡辺 晃大",
+          "team": "ヴェルコスタ福井",
+          "goals": 4,
+          "games": 4,
+          "starts": 4,
+          "number": "11",
+          "position": "FW",
+          "pid": "344",
+          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p11.jpg",
+          "reading": "Watanabe Kota",
+          "rank": 1
+        },
+        {
           "name": "戸田 大貴",
           "team": "ヴェルコスタ福井",
           "goals": 3,
@@ -16455,20 +16475,7 @@
           "pid": "8190",
           "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p19.jpg",
           "reading": "Toda Hiroki",
-          "rank": 2
-        },
-        {
-          "name": "渡辺 晃大",
-          "team": "ヴェルコスタ福井",
-          "goals": 3,
-          "games": 4,
-          "starts": 4,
-          "number": "11",
-          "position": "FW",
-          "pid": "344",
-          "photo": "https://hjl-hockey.tv/wordpress/wp-content/themes/hjl2017/images/players/2026/04/2026_04_p11.jpg",
-          "reading": "Watanabe Kota",
-          "rank": 2
+          "rank": 3
         },
         {
           "name": "齊藤 容",
@@ -16992,6 +16999,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T05:48:36.801797+00:00"
+    "updated_at": "2026-12-12T06:02:48.250344+00:00"
   }
 }
