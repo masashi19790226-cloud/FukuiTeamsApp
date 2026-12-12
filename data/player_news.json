@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T09:41:21.226357+00:00",
- "cursor": 146,
+ "updated_at": "2026-12-12T10:01:25.708554+00:00",
+ "cursor": 9,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1594,6 +1594,50 @@
     "published": "2026-11-23T01:56:00+00:00",
     "source": "dメニューニュース",
     "detected_at": "2026-12-10T07:41:19.125677+00:00"
+   }
+  ],
+  "BLOWINDS|サルダールカルフーン": [
+   {
+    "title": "福井ブローウィンズ、今季香川でプレーした新外国人選手を獲得 ...",
+    "link": "https://www.msn.com/ja-jp/news/other/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E4%BB%8A%E5%AD%A3%E9%A6%99%E5%B7%9D%E3%81%A7%E3%83%97%E3%83%AC%E3%83%BC%E3%81%97%E3%81%9F%E6%96%B0%E5%A4%96%E5%9B%BD%E4%BA%BA%E9%81%B8%E6%89%8B%E3%82%92%E7%8D%B2%E5%BE%97-198cm%E3%81%AE%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A9%E3%83%AF%E3%83%BC%E3%83%89/ar-AA2jljcw",
+    "published": "2026-12-11T02:47:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
+   },
+   {
+    "title": "ファイブアローズだより＝2選手を自由交渉選手に公示",
+    "link": "https://www.shikoku-np.co.jp/sports/bj/print.aspx?id=20261209000180",
+    "published": "2026-12-08T20:00:00+00:00",
+    "source": "四国新聞",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
+   },
+   {
+    "title": "B.ONE・香川ファイブアローズ 外国人選手2人と契約解除・満了 ...",
+    "link": "https://news.ksb.co.jp/article/17114849",
+    "published": "2026-12-08T08:27:00+00:00",
+    "source": "KSBニュース",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
+   },
+   {
+    "title": "【香川ファイブアローズ】サルダール・カルフーン選手 契約解除の ...",
+    "link": "https://prtimes.jp/main/html/rd/p/000000757.000060406.html",
+    "published": "2026-12-07T16:00:00+00:00",
+    "source": "PR TIMES",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
+   },
+   {
+    "title": "サルダール・カルフーン選手 契約解除のお知らせ",
+    "link": "https://www.fivearrows.jp/news/detail/id=20777",
+    "published": "2026-12-07T16:00:00+00:00",
+    "source": "香川ファイブアローズ",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
+   },
+   {
+    "title": "【香川ファイブアローズ】2026-27シーズン サルダール・カルフーン ...",
+    "link": "https://prtimes.jp/main/html/rd/p/000000716.000060406.html",
+    "published": "2026-07-02T08:00:00+00:00",
+    "source": "PR TIMES",
+    "detected_at": "2026-12-12T10:01:25.708554+00:00"
    }
   ]
  }

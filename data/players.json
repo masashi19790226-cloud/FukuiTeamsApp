@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-12T09:43:15.674789+00:00",
+    "updated_at": "2026-12-12T10:03:33.695129+00:00",
     "players": [
       {
         "number": "1",
@@ -2319,7 +2319,7 @@
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 17,
+        "rank": 15,
         "value": "30.7",
         "unit": "%"
       },
@@ -2333,21 +2333,21 @@
       {
         "key": "RPG",
         "label": "平均リバウンド数",
-        "rank": 6,
+        "rank": 9,
         "value": "40.2",
         "unit": "本"
       },
       {
         "key": "APG",
         "label": "平均アシスト数",
-        "rank": 18,
+        "rank": 19,
         "value": "19.0",
         "unit": "本"
       },
       {
         "key": "BPG",
         "label": "平均ブロック数",
-        "rank": 17,
+        "rank": 18,
         "value": "2.48",
         "unit": "本"
       },
@@ -2359,7 +2359,7 @@
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月11日22:23",
+    "team_stats_updated": "2026年12月12日18:37",
     "league": "B.ONE",
     "league_teams": 25,
     "club_photos": {
@@ -4612,7 +4612,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2725&tab=1",
-    "updated_at": "2026-12-12T09:43:16.918422+00:00",
+    "updated_at": "2026-12-12T10:03:36.211300+00:00",
     "players": [
       {
         "number": "2",
