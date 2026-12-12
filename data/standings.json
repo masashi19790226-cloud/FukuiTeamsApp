@@ -167,16 +167,16 @@
       "table": [
         {
           "team": "SWHレディース西宮",
-          "played": 2,
-          "win": 2,
+          "played": 3,
+          "win": 3,
           "draw": 0,
           "lose": 0,
-          "gf": 9,
+          "gf": 11,
           "ga": 3,
-          "points": 6,
-          "gd": 6,
-          "form": "○○",
-          "record": "2勝0敗",
+          "points": 9,
+          "gd": 8,
+          "form": "○○○",
+          "record": "3勝0敗",
           "rank": 1
         },
         {
@@ -237,16 +237,16 @@
         },
         {
           "team": "立川アスレティックFCレディース",
-          "played": 2,
+          "played": 3,
           "win": 0,
           "draw": 1,
-          "lose": 1,
+          "lose": 2,
           "gf": 3,
-          "ga": 6,
+          "ga": 8,
           "points": 1,
-          "gd": -3,
-          "form": "●△",
-          "record": "0勝1敗1分",
+          "gd": -5,
+          "form": "●△●",
+          "record": "0勝2敗1分",
           "rank": 6
         }
       ]
@@ -295,8 +295,8 @@
           "team": "立川アスレティックFCレディース",
           "goals": 11,
           "pk": 0,
-          "shots": 51,
-          "games": 12,
+          "shots": 53,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
           "number": "18"
         },
@@ -318,7 +318,7 @@
           "goals": 10,
           "pk": 0,
           "shots": 54,
-          "games": 12,
+          "games": 13,
           "photo": "https://www.swh2003.com/img/202627-13.jpg",
           "number": "13"
         },
@@ -366,7 +366,18 @@
           "number": "20"
         },
         {
-          "rank": 11,
+          "rank": 10,
+          "name": "尾川 奈穂",
+          "team": "SWHレディース西宮",
+          "goals": 8,
+          "pk": 0,
+          "shots": 57,
+          "games": 13,
+          "photo": "https://www.swh2003.com/img/202627-14.jpg",
+          "number": "14"
+        },
+        {
+          "rank": 12,
           "name": "新垣 杏奈",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 7,
@@ -376,7 +387,7 @@
           "number": "17"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "アナ シュルハ",
           "team": "ミネルバ宇部",
           "goals": 7,
@@ -386,18 +397,18 @@
           "number": "21"
         },
         {
-          "rank": 11,
-          "name": "江川 涼",
+          "rank": 12,
+          "name": "井口 優",
           "team": "SWHレディース西宮",
           "goals": 7,
           "pk": 0,
-          "shots": 42,
-          "games": 12,
-          "photo": "https://www.swh2003.com/img/202627-9.jpg",
-          "number": "9"
+          "shots": 44,
+          "games": 13,
+          "photo": "https://www.swh2003.com/img/202627-11.jpg",
+          "number": "11"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "岩崎 裕加",
           "team": "フウガドールすみだレディース",
           "goals": 7,
@@ -408,29 +419,29 @@
           "number": "9"
         },
         {
-          "rank": 11,
-          "name": "尾川 奈穂",
+          "rank": 12,
+          "name": "江川 涼",
           "team": "SWHレディース西宮",
           "goals": 7,
           "pk": 0,
-          "shots": 54,
-          "games": 12,
-          "photo": "https://www.swh2003.com/img/202627-14.jpg",
-          "number": "14"
+          "shots": 45,
+          "games": 13,
+          "photo": "https://www.swh2003.com/img/202627-9.jpg",
+          "number": "9"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "尾田 緩奈",
           "team": "立川アスレティックFCレディース",
           "goals": 7,
           "pk": 0,
-          "shots": 60,
-          "games": 12,
+          "shots": 63,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
           "number": "19"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "若尾 和美",
           "team": "フウガドールすみだレディース",
           "goals": 6,
@@ -441,7 +452,7 @@
           "number": "24"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "木村 美桜",
           "team": "アルコ神戸",
           "goals": 6,
@@ -452,7 +463,7 @@
           "number": "20"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "高畠 早奈恵",
           "team": "アルコ神戸",
           "goals": 6,
@@ -463,7 +474,7 @@
           "number": "21"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "倉持 杏子",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 6,
@@ -474,7 +485,7 @@
           "number": "23"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "矢津田 明莉",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 6,
@@ -485,18 +496,7 @@
           "number": "7"
         },
         {
-          "rank": 17,
-          "name": "井口 優",
-          "team": "SWHレディース西宮",
-          "goals": 6,
-          "pk": 0,
-          "shots": 41,
-          "games": 12,
-          "photo": "https://www.swh2003.com/img/202627-11.jpg",
-          "number": "11"
-        },
-        {
-          "rank": 17,
+          "rank": 18,
           "name": "川村 このは",
           "team": "アニージャ湘南",
           "goals": 6,
@@ -506,13 +506,13 @@
           "number": "77"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "飯干 絵里",
           "team": "SWHレディース西宮",
           "goals": 6,
           "pk": 0,
-          "shots": 54,
-          "games": 12,
+          "shots": 58,
+          "games": 13,
           "photo": "https://www.swh2003.com/img/202627-20.jpg",
           "number": "20"
         },
@@ -619,17 +619,6 @@
         },
         {
           "rank": 25,
-          "name": "吉野 遥菜",
-          "team": "SWHレディース西宮",
-          "goals": 5,
-          "pk": 0,
-          "shots": 42,
-          "games": 12,
-          "photo": "https://www.swh2003.com/img/202627-8.jpg",
-          "number": "8"
-        },
-        {
-          "rank": 25,
           "name": "中島 菜月",
           "team": "アルコ神戸",
           "goals": 5,
@@ -641,12 +630,23 @@
         },
         {
           "rank": 25,
+          "name": "吉野 遥菜",
+          "team": "SWHレディース西宮",
+          "goals": 5,
+          "pk": 0,
+          "shots": 46,
+          "games": 13,
+          "photo": "https://www.swh2003.com/img/202627-8.jpg",
+          "number": "8"
+        },
+        {
+          "rank": 25,
           "name": "中村 みづき",
           "team": "立川アスレティックFCレディース",
           "goals": 5,
           "pk": 0,
-          "shots": 81,
-          "games": 12,
+          "shots": 87,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l08.jpg",
           "number": "8"
         },
@@ -834,17 +834,6 @@
         },
         {
           "rank": 46,
-          "name": "網城 安奈",
-          "team": "SWHレディース西宮",
-          "goals": 3,
-          "pk": 0,
-          "shots": 42,
-          "games": 11,
-          "photo": "https://www.swh2003.com/img/202627-10.jpg",
-          "number": "10"
-        },
-        {
-          "rank": 46,
           "name": "長木 希果",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 3,
@@ -853,6 +842,17 @@
           "games": 12,
           "photo": "https://espolada.com/wp-espolada/wp-content/uploads/2026/04/61669d949cfbd29869b930a16972233b.jpg",
           "number": "42"
+        },
+        {
+          "rank": 46,
+          "name": "網城 安奈",
+          "team": "SWHレディース西宮",
+          "goals": 3,
+          "pk": 0,
+          "shots": 47,
+          "games": 12,
+          "photo": "https://www.swh2003.com/img/202627-10.jpg",
+          "number": "10"
         },
         {
           "rank": 46,
@@ -1000,7 +1000,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 21,
-          "games": 11,
+          "games": 12,
           "photo": "https://www.swh2003.com/img/202627-7.jpg",
           "number": "7"
         },
@@ -1059,25 +1059,25 @@
         },
         {
           "rank": 58,
-          "name": "鈴木 里歩",
-          "team": "立川アスレティックFCレディース",
-          "goals": 2,
-          "pk": 0,
-          "shots": 26,
-          "games": 12,
-          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l05.jpg",
-          "number": "5"
-        },
-        {
-          "rank": 58,
           "name": "米山 涼美",
           "team": "立川アスレティックFCレディース",
           "goals": 2,
           "pk": 0,
           "shots": 26,
-          "games": 12,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l04.jpg",
           "number": "4"
+        },
+        {
+          "rank": 58,
+          "name": "鈴木 里歩",
+          "team": "立川アスレティックFCレディース",
+          "goals": 2,
+          "pk": 0,
+          "shots": 27,
+          "games": 13,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l05.jpg",
+          "number": "5"
         },
         {
           "rank": 58,
@@ -1150,20 +1150,9 @@
           "goals": 1,
           "pk": 0,
           "shots": 2,
-          "games": 12,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l25.jpg",
           "number": "25"
-        },
-        {
-          "rank": 82,
-          "name": "中田 凪咲",
-          "team": "SWHレディース西宮",
-          "goals": 1,
-          "pk": 0,
-          "shots": 3,
-          "games": 12,
-          "photo": "https://www.swh2003.com/img/202627-1.jpg",
-          "number": "1"
         },
         {
           "rank": 82,
@@ -1172,20 +1161,20 @@
           "goals": 1,
           "pk": 0,
           "shots": 4,
-          "games": 4,
+          "games": 5,
           "photo": "https://www.swh2003.com/img/202627-17.jpg",
           "number": "17"
         },
         {
           "rank": 82,
-          "name": "塚本 明日香",
+          "name": "中田 凪咲",
           "team": "SWHレディース西宮",
           "goals": 1,
           "pk": 0,
           "shots": 4,
-          "games": 11,
-          "photo": "https://www.swh2003.com/img/202627-2.jpg",
-          "number": "2"
+          "games": 13,
+          "photo": "https://www.swh2003.com/img/202627-1.jpg",
+          "number": "1"
         },
         {
           "rank": 82,
@@ -1219,6 +1208,17 @@
           "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg",
           "number": "19",
           "position": "FP"
+        },
+        {
+          "rank": 82,
+          "name": "塚本 明日香",
+          "team": "SWHレディース西宮",
+          "goals": 1,
+          "pk": 0,
+          "shots": 5,
+          "games": 12,
+          "photo": "https://www.swh2003.com/img/202627-2.jpg",
+          "number": "2"
         },
         {
           "rank": 82,
@@ -1277,7 +1277,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 7,
-          "games": 9,
+          "games": 10,
           "photo": "https://www.swh2003.com/img/202627-18.jpg",
           "number": "18"
         },
@@ -1327,17 +1327,6 @@
         },
         {
           "rank": 82,
-          "name": "井戸 里咲",
-          "team": "SWHレディース西宮",
-          "goals": 1,
-          "pk": 0,
-          "shots": 17,
-          "games": 11,
-          "photo": "https://www.swh2003.com/img/202627-6.jpg",
-          "number": "6"
-        },
-        {
-          "rank": 82,
           "name": "山田 ひかる",
           "team": "さいたまサイコロ",
           "goals": 1,
@@ -1353,7 +1342,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 17,
-          "games": 12,
+          "games": 13,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l07.jpg",
           "number": "7"
         },
@@ -1377,6 +1366,17 @@
           "games": 12,
           "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
           "number": "10"
+        },
+        {
+          "rank": 82,
+          "name": "井戸 里咲",
+          "team": "SWHレディース西宮",
+          "goals": 1,
+          "pk": 0,
+          "shots": 19,
+          "games": 12,
+          "photo": "https://www.swh2003.com/img/202627-6.jpg",
+          "number": "6"
         },
         {
           "rank": 82,
@@ -1732,7 +1732,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T03:42:36.057503+00:00"
+    "updated_at": "2026-12-12T04:03:03.409131+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3474,7 +3474,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T03:42:36.057503+00:00"
+    "updated_at": "2026-12-12T04:03:03.409131+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-12",
@@ -9692,7 +9692,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T03:42:36.057503+00:00"
+    "updated_at": "2026-12-12T04:03:03.409131+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13143,7 +13143,7 @@
         }
       }
     },
-    "updated_at": "2026-12-12T03:42:36.057503+00:00"
+    "updated_at": "2026-12-12T04:03:03.409131+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-12",
@@ -16755,6 +16755,6 @@
         }
       ]
     },
-    "updated_at": "2026-12-12T03:42:36.057503+00:00"
+    "updated_at": "2026-12-12T04:03:03.409131+00:00"
   }
 }
