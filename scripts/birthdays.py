@@ -61,7 +61,8 @@ def _load_manual():
 # 7: ブルーサンダーの選手を追加
 # 8: 丸岡RUCKの選手のXのアカウント(x)を追加
 # 9: ユナイテッド・ブルーサンダーの選手の経歴(career)と、選手紹介の短い項目(qa:趣味・座右の銘など)を追加
-VERSION = 11  # 11: 丸岡RUCKの出身地が公式の選手紹介に無いときは女子Fリーグの名簿の「出身」を使う(2026/12/11)
+VERSION = 12  # 12: 写真がまだ無いブローウィンズの新加入選手も、見出しと「#24」から名前・背番号を入れる(2026/12/12)
+# 11: 丸岡RUCKの出身地が公式の選手紹介に無いときは女子Fリーグの名簿の「出身」を使う(2026/12/11)
 # 10: ユナイテッドの背番号・ポジションを公式サイトの選手一覧から入れる(2026/12/1)
 
 
@@ -222,7 +223,9 @@ def blowinds(fetch, cache, today):
         hit = cache.get(key)
         # 身長・ポジションなどを入れる前に覚えた分("position" が無い)は読み直す
         # 読み方(reading)を入れる前に覚えた分も読み直す
-        if not (hit and _fresh(hit, today) and "high_school" in hit and "reading" in hit):
+        # 名前・背番号・写真のどれかが無い分(写真がまだ公開されていない新加入の選手など)は、そろうまで毎回読み直す
+        complete = bool(hit and hit.get("name") and hit.get("number") and hit.get("photo"))
+        if not (hit and _fresh(hit, today) and "high_school" in hit and "reading" in hit and complete):
             url = f"{BLOWINDS_SITE}/team/players/detail/id={detail_id}?PlayerID={pid}"
             try:
                 html = fetch(url)
@@ -244,6 +247,14 @@ def blowinds(fetch, cache, today):
                     number = num.group(1) if num else ""
                     break
             body = _text(html)
+            # 写真がまだ無い選手(新加入など)は、公式サイトの写真(files/user/common/)が無く、上で名前・背番号が取れない。
+            # そのときは、ページの見出し(<h1>サルダール・カルフーン</h1>)と「#24」から取る(写真は空のまま。公開されたら読み直す)
+            if not name:
+                h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", html, flags=re.S | re.I)
+                name = re.sub(r"[\s　]+", " ", _text(h1.group(1))).strip() if h1 else ""
+            if not number:
+                num = re.search(r"#\s*(\d{1,3})(?!\d)", body)
+                number = num.group(1) if num else ""
             # 出身高校はBリーグ公式の選手ページから(公式サイトのPlayerIDとBリーグのPlayerIDは同じ)
             high_school = ""
             try:
