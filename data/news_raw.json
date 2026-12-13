@@ -44,16 +44,6 @@
     "detected_at": "2026-10-30T04:01:08.077749+00:00"
   },
   {
-    "id": "bing:https://news.3rd-in.co.jp/article/47616ac4-d40b-11f1-a8eb-9ca3ba09c411",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの冠試合",
-    "link": "https://news.3rd-in.co.jp/article/47616ac4-d40b-11f1-a8eb-9ca3ba09c411",
-    "published": "2026-10-29T21:21:00+00:00",
-    "source": "news.3rd-in",
-    "image": "https://www.bing.com/th?id=ONUT.TOnhi6rGWKOXNUviAIni7A&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T04:21:11.348598+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:6283400091349906631",
     "team": "BLOWINDS",
     "title": "アトムがB.LEAGUE福井ブローウィンズ冠試合ATOM CUPを実施 - Dellows News",
@@ -8669,5 +8659,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.ZVDJkrt0tcKpB2d9hwiDTg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-13T20:21:07.697104+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7896545951853827473",
+    "team": "BLOWINDS",
+    "title": "ブローウィンズ×丸岡ＲＵＣＫ 初の同日、同会場でホーム戦 20日、福井市",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/reader/2771091&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2zl32V7xIi1eUDQD-0ZSxR",
+    "published": "2026-12-13T20:05:07Z",
+    "detected_at": "2026-12-13T21:21:12.029368+00:00"
   }
 ]
