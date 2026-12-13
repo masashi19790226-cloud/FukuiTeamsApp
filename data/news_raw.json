@@ -8653,5 +8653,21 @@
     "source": "ORICON NEWS",
     "image": "https://www.bing.com/th?id=ONUT._2rGpYXPyTE9cATk2pra2g&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-13T15:21:08.437086+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7505095563941124881",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 - X",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132068153161351401/photo/2&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0Qb_aCGsKigU_k9lwCgmcb",
+    "published": "2026-12-13T13:15:14Z",
+    "detected_at": "2026-12-13T18:01:09.378686+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6643597913902778811",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"／ 2026 SEASON PLAY BACK",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132037827923984624&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw07LLwal9_exHz4EIocufjb",
+    "published": "2026-12-13T13:15:14Z",
+    "detected_at": "2026-12-13T18:01:09.378710+00:00"
   }
 ]
