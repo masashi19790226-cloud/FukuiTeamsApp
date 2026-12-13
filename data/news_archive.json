@@ -1,5 +1,25 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51816",
+    "team": "BLOWINDS",
+    "title": "【第9節】会場アクセス・駐車場情報について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51816",
+    "published": "2026-10-29T09:00:00+09:00",
+    "detected_at": "2026-10-29T06:31:46.877244+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51824",
+    "team": "BLOWINDS",
+    "title": "【キャンペーン】LINE公式アカウントとB.LEAGUE IDの連携でホームゲーム招待券をプレゼント！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51824",
+    "published": "2026-10-29T09:00:00+09:00",
+    "detected_at": "2026-10-29T12:06:37.918883+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:1786831326322153148",
     "team": "BLOWINDS",
     "title": "新品 福井ブローウィンズ 第6節 数量限定Tシャツ XL② - Yahoo!フリマ",
