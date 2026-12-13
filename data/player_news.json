@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T05:21:18.057388+00:00",
- "cursor": 11,
+ "updated_at": "2026-12-13T05:41:29.538773+00:00",
+ "cursor": 21,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -387,13 +387,6 @@
     "published": "2025-12-13T11:49:00+00:00",
     "source": "Excite エキサイト",
     "detected_at": "2026-11-29T11:21:17.108409+00:00"
-   },
-   {
-    "title": "福井ブローウィンズ、青森ワッツに快勝 第1Q、川島聖那とライアン ...",
-    "link": "https://www.fukuishimbun.co.jp/articles/-/2481918",
-    "published": "2025-12-13T02:50:00+00:00",
-    "source": "Fukui Shimbun",
-    "detected_at": "2026-11-16T13:41:59.352846+00:00"
    }
   ],
   "BLOWINDS|常田耕平": [
