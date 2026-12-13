@@ -8661,5 +8661,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132037827923984624&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw07LLwal9_exHz4EIocufjb",
     "published": "2026-12-13T13:15:14Z",
     "detected_at": "2026-12-13T18:01:09.378710+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12692201135667436017",
+    "team": "BLOWINDS",
+    "title": "ブローウィンズ×丸岡ＲＵＣＫ 初の同日、同会場でホーム戦 20日、福井市",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2771091&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2MPWbC8yDz-D3zMaUJC43H",
+    "published": "2026-12-13T20:03:27Z",
+    "detected_at": "2026-12-13T20:21:06.781514+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2771091",
+    "team": "BLOWINDS",
+    "title": "ブローウィンズ×丸岡RUCK 初の同日、同会場でホーム戦 20日、福井市",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771091",
+    "published": "2026-12-13T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.ZVDJkrt0tcKpB2d9hwiDTg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-13T20:21:07.697104+00:00"
   }
 ]
