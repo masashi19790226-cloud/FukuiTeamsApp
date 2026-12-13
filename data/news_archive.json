@@ -1,5 +1,55 @@
 [
   {
+    "id": "bing:https://digitalpr.jp/r/147219",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
+    "link": "https://digitalpr.jp/r/147219",
+    "published": "2026-10-29T17:01:00+00:00",
+    "source": "Degital PR Platform",
+    "image": "https://www.bing.com/th?id=ONUT.YKGYJzn8ah5p5jqqTu1anQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-30T02:21:08.010377+00:00"
+  },
+  {
+    "id": "bing:https://www.asahi.com/and/pressrelease/17010237",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
+    "link": "https://www.asahi.com/and/pressrelease/17010237",
+    "published": "2026-10-29T17:01:00+00:00",
+    "source": "朝日新聞デジタル",
+    "image": "",
+    "detected_at": "2026-10-30T02:41:08.156814+00:00"
+  },
+  {
+    "id": "bing:https://news.livedoor.com/pr_topics/detail/32690964/",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合…",
+    "link": "https://news.livedoor.com/pr_topics/detail/32690964/",
+    "published": "2026-10-29T17:01:00+00:00",
+    "source": "ライブドアニュース",
+    "image": "https://www.bing.com/th?id=ONUT.pCWCvs9AndaybWZpSUp7ow&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-30T03:41:09.000927+00:00"
+  },
+  {
+    "id": "bing:https://kawasaki.keizai.biz/release/675027/",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
+    "link": "https://kawasaki.keizai.biz/release/675027/",
+    "published": "2026-10-29T17:01:00+00:00",
+    "source": "川崎経済新聞",
+    "image": "https://www.bing.com/th?id=ONUT.kHyROLpEo_bYp9rJ8tA_Bw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-30T05:21:08.995847+00:00"
+  },
+  {
+    "id": "bing:https://japan.cnet.com/release/31219885/",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
+    "link": "https://japan.cnet.com/release/31219885/",
+    "published": "2026-10-29T17:01:00+00:00",
+    "source": "CNET Japan",
+    "image": "https://www.bing.com/th?id=ONUT.eA7FagLbdt__eXpDsa_vIg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-10-30T06:21:09.288354+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:17397610529871261346",
     "team": "BLOWINDS",
     "title": "【緊急徹底検証】福井ブローウィンズはなぜ大崩壊したのか？売上13億メガクラブの誤算 - YouTube",

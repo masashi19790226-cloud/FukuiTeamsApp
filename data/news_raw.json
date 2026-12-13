@@ -18,16 +18,6 @@
     "detected_at": "2026-10-30T02:21:06.405860+00:00"
   },
   {
-    "id": "bing:https://digitalpr.jp/r/147219",
-    "team": "BLOWINDS",
-    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
-    "link": "https://digitalpr.jp/r/147219",
-    "published": "2026-10-29T17:01:00+00:00",
-    "source": "Degital PR Platform",
-    "image": "https://www.bing.com/th?id=ONUT.YKGYJzn8ah5p5jqqTu1anQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T02:21:08.010377+00:00"
-  },
-  {
     "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51814",
     "team": "BLOWINDS",
     "title": "【福井ブローウィンズ Girls U15】第3回 練習体験会 開催のお知らせ",
@@ -36,26 +26,6 @@
     "detected_at": "2026-10-30T02:21:11.404624+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/HP%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%BB%E5%83%8F-3.jpeg"
-  },
-  {
-    "id": "bing:https://www.asahi.com/and/pressrelease/17010237",
-    "team": "BLOWINDS",
-    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
-    "link": "https://www.asahi.com/and/pressrelease/17010237",
-    "published": "2026-10-29T17:01:00+00:00",
-    "source": "朝日新聞デジタル",
-    "image": "",
-    "detected_at": "2026-10-30T02:41:08.156814+00:00"
-  },
-  {
-    "id": "bing:https://news.livedoor.com/pr_topics/detail/32690964/",
-    "team": "BLOWINDS",
-    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合…",
-    "link": "https://news.livedoor.com/pr_topics/detail/32690964/",
-    "published": "2026-10-29T17:01:00+00:00",
-    "source": "ライブドアニュース",
-    "image": "https://www.bing.com/th?id=ONUT.pCWCvs9AndaybWZpSUp7ow&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T03:41:09.000927+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:17775611872596707297",
@@ -114,26 +84,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1955963&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0DCUIIFlX5uwsLYlG5sIt9",
     "published": "2026-10-30T03:18:12Z",
     "detected_at": "2026-10-30T04:41:07.946908+00:00"
-  },
-  {
-    "id": "bing:https://kawasaki.keizai.biz/release/675027/",
-    "team": "BLOWINDS",
-    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
-    "link": "https://kawasaki.keizai.biz/release/675027/",
-    "published": "2026-10-29T17:01:00+00:00",
-    "source": "川崎経済新聞",
-    "image": "https://www.bing.com/th?id=ONUT.kHyROLpEo_bYp9rJ8tA_Bw&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T05:21:08.995847+00:00"
-  },
-  {
-    "id": "bing:https://japan.cnet.com/release/31219885/",
-    "team": "BLOWINDS",
-    "title": "B.LEAGUE 2026-27シーズン ATOM CUP開催！福井ブローウィンズ冠試合を実施",
-    "link": "https://japan.cnet.com/release/31219885/",
-    "published": "2026-10-29T17:01:00+00:00",
-    "source": "CNET Japan",
-    "image": "https://www.bing.com/th?id=ONUT.eA7FagLbdt__eXpDsa_vIg&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-10-30T06:21:09.288354+00:00"
   },
   {
     "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51827",
