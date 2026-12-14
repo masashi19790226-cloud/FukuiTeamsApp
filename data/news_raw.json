@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:6283400091349906631",
-    "team": "BLOWINDS",
-    "title": "アトムがB.LEAGUE福井ブローウィンズ冠試合ATOM CUPを実施 - Dellows News",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.dellows.jp/964404/%3Ffrom%3Dtop_category_area&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3jpBaHYSvd1QkuKjO_i8_n",
-    "published": "2026-10-30T04:26:56Z",
-    "detected_at": "2026-10-30T04:41:07.946871+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:3908690072341366230",
     "team": "BLOWINDS",
     "title": "【ウインターカップ2026】福井県代表順位決定戦を福井ブローウィンズ ホームゲーム会場で開催！",
@@ -8579,5 +8571,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://tv-leagueh.stores.play.jp/lives/d199ea89-61df-4916-87f5-6b816611449d&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw0GDAHhLbAeJN9gUD8uUpn4",
     "published": "2026-12-14T01:18:29Z",
     "detected_at": "2026-12-14T03:41:11.686761+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2771091?f=nl-headline",
+    "team": "RAC",
+    "title": "ブローウィンズ×丸岡RUCK 初の同日、同会場でホーム戦 20日、福井市",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771091?f=nl-headline",
+    "published": "2026-12-13T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.ZVDJkrt0tcKpB2d9hwiDTg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-14T04:41:09.024838+00:00"
   }
 ]
