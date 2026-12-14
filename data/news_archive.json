@@ -1,5 +1,35 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51823",
+    "team": "BLOWINDS",
+    "title": "【イベント情報】ソフトバンク主催イベント参加のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51823",
+    "published": "2026-10-30T09:00:00+09:00",
+    "detected_at": "2026-10-30T01:41:09.140789+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_EVENT.JPG"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51814",
+    "team": "BLOWINDS",
+    "title": "【福井ブローウィンズ Girls U15】第3回 練習体験会 開催のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51814",
+    "published": "2026-10-30T09:00:00+09:00",
+    "detected_at": "2026-10-30T02:21:11.404624+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/HP%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%BB%E5%83%8F-3.jpeg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51827",
+    "team": "BLOWINDS",
+    "title": "【ウインターカップ2026】福井県代表順位決定戦を福井ブローウィンズ ホームゲーム会場で開催！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51827",
+    "published": "2026-10-30T09:00:00+09:00",
+    "detected_at": "2026-10-30T08:01:09.234188+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
+  },
+  {
     "id": "bing:https://news.3rd-in.co.jp/article/47616ac4-d40b-11f1-a8eb-9ca3ba09c411",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズの冠試合",

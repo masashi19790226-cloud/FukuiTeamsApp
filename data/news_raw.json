@@ -1,25 +1,5 @@
 [
   {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51823",
-    "team": "BLOWINDS",
-    "title": "【イベント情報】ソフトバンク主催イベント参加のお知らせ",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51823",
-    "published": "2026-10-30T09:00:00+09:00",
-    "detected_at": "2026-10-30T01:41:09.140789+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_EVENT.JPG"
-  },
-  {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51814",
-    "team": "BLOWINDS",
-    "title": "【福井ブローウィンズ Girls U15】第3回 練習体験会 開催のお知らせ",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51814",
-    "published": "2026-10-30T09:00:00+09:00",
-    "detected_at": "2026-10-30T02:21:11.404624+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/HP%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%BB%E5%83%8F-3.jpeg"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:17775611872596707297",
     "team": "BLOWINDS",
     "title": "【参加者募集】小浜から行く！福井ブローウィンズ応援バスツアー",
@@ -66,16 +46,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1955963&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0DCUIIFlX5uwsLYlG5sIt9",
     "published": "2026-10-30T03:18:12Z",
     "detected_at": "2026-10-30T04:41:07.946908+00:00"
-  },
-  {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51827",
-    "team": "BLOWINDS",
-    "title": "【ウインターカップ2026】福井県代表順位決定戦を福井ブローウィンズ ホームゲーム会場で開催！",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51827",
-    "published": "2026-10-30T09:00:00+09:00",
-    "detected_at": "2026-10-30T08:01:09.234188+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
   },
   {
     "id": "bing:https://news.yahoo.co.jp/articles/b46f6acbbf14d4c131d232c88b11162b65411fed",
