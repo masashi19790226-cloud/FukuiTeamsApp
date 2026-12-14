@@ -8681,5 +8681,47 @@
     "source": "47NEWS",
     "image": "https://www.bing.com/th?id=ONUT.LL1I1oECGouelRhyGunocg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-14T19:21:10.615361+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:11872821748548537893",
+    "team": "RAC",
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェルコスタは順位決定戦制し7位 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://tver.jp/episodes/ep4xgkfqu2&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1CsEOdY5xy5XeWnvzoPJS5",
+    "published": "2026-12-14T15:26:44Z",
+    "detected_at": "2026-12-14T21:21:14.927596+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:3565564142165506282",
+    "team": "RAC",
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェルコスタは順位決定戦制し7位 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026121402627545&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw3X_iIDjCjXQ77Q_R1NiWF2",
+    "published": "2026-12-14T14:14:16Z",
+    "detected_at": "2026-12-14T21:21:14.927615+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6128503911946663031",
+    "team": "RAC",
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェルコスタは ... - Yahoo!ニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/f96117b2a671db6ff4262d511956553b760ef951/images/000&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0zfcoRBt5FBocKr1QS_jxV",
+    "published": "2026-12-14T10:52:21Z",
+    "detected_at": "2026-12-14T21:21:14.927634+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12191105983229300137",
+    "team": "RAC",
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェルコスタは順位決定戦制し7位 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/category/society/fb52c6df5d5251443ebbc78a36fc6551bc&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1VSuNf4RxI-ky5BP8J1Kwx",
+    "published": "2026-12-14T10:33:18Z",
+    "detected_at": "2026-12-14T21:21:14.927648+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2772018",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ × 福井丸岡RUCK ホーム戦同会場で応援を 20日 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2772018",
+    "published": "2026-12-14T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.KuC7J9fVi82anbQgzGb9AQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-14T21:21:15.270987+00:00"
   }
 ]
