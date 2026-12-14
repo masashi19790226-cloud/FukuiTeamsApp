@@ -8645,5 +8645,39 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-14T13:21:14.218543+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7867134556947116953",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグワン第15節 - 47NEWS",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15378911.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3O4OAYNnjFx3qX5bjsA2j_",
+    "published": "2026-12-14T13:21:17Z",
+    "detected_at": "2026-12-14T13:41:09.128997+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:894353349275720087",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグワン第15節 | au Webポータル",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/5d017f47-621c-49d7-9461-1f4641f462b9&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2tgvWQVr-OVbxrqcz-wyIc",
+    "published": "2026-12-14T13:09:16Z",
+    "detected_at": "2026-12-14T13:41:09.129049+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16880586958397747245",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、堅守に阻まれ連勝ならず 東地区2位の東京ユナイテッドに黒星 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2771920&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw12FDTYOBwp_Jo5xoVxayKO",
+    "published": "2026-12-14T13:04:25Z",
+    "detected_at": "2026-12-14T13:41:09.129070+00:00"
+  },
+  {
+    "id": "bing:https://www.msn.com/ja-jp/news/other/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E6%96%B0%E5%8A%A0%E5%85%A5%E9%81%B8%E6%89%8B%E3%81%8C%E6%B4%BB%E8%BA%8D%E3%82%82%E6%9D%B1%E4%BA%AC%E3%81%A7%E7%97%9B%E3%81%84%E9%BB%92%E6%98%9F-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC15%E7%AF%80/ar-AA2jwAsm",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグ ...",
+    "link": "https://www.msn.com/ja-jp/news/other/%E7%A6%8F%E4%BA%95%E3%83%96%E3%83%AD%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA-%E6%96%B0%E5%8A%A0%E5%85%A5%E9%81%B8%E6%89%8B%E3%81%8C%E6%B4%BB%E8%BA%8D%E3%82%82%E6%9D%B1%E4%BA%AC%E3%81%A7%E7%97%9B%E3%81%84%E9%BB%92%E6%98%9F-b%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%AF%E3%83%B3%E7%AC%AC15%E7%AF%80/ar-AA2jwAsm",
+    "published": "2026-12-14T04:58:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "",
+    "detected_at": "2026-12-14T13:41:10.135935+00:00"
   }
 ]

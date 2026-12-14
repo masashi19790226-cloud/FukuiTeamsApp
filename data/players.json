@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-14T13:22:56.919059+00:00",
+    "updated_at": "2026-12-14T13:43:22.648898+00:00",
     "players": [
       {
         "number": "1",
@@ -4612,7 +4612,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2725&tab=1",
-    "updated_at": "2026-12-14T13:22:58.121784+00:00",
+    "updated_at": "2026-12-14T13:43:23.896385+00:00",
     "players": [
       {
         "number": "2",
@@ -6201,28 +6201,28 @@
         "key": "PPG",
         "label": "平均得点数",
         "rank": 15,
-        "value": "80.2",
+        "value": "80.4",
         "unit": "点"
       },
       {
         "key": "FG%",
         "label": "フィールドゴール成功率",
-        "rank": 3,
-        "value": "48.2",
+        "rank": 2,
+        "value": "48.4",
         "unit": "%"
       },
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 3,
-        "value": "35.2",
+        "rank": 4,
+        "value": "34.7",
         "unit": "%"
       },
       {
         "key": "FT%",
         "label": "フリースロー成功率",
         "rank": 19,
-        "value": "65.7",
+        "value": "65.3",
         "unit": "%"
       },
       {
@@ -6242,8 +6242,8 @@
       {
         "key": "BPG",
         "label": "平均ブロック数",
-        "rank": 2,
-        "value": "3.48",
+        "rank": 1,
+        "value": "3.58",
         "unit": "本"
       },
       {
@@ -6254,7 +6254,7 @@
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月13日18:01",
+    "team_stats_updated": "2026年12月14日22:31",
     "league": "B.ONE",
     "league_teams": 25,
     "shot_cache": {
