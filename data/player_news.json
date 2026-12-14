@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T19:41:27.112153+00:00",
- "cursor": 15,
+ "updated_at": "2026-12-14T20:01:20.361768+00:00",
+ "cursor": 25,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -397,6 +397,13 @@
    }
   ],
   "BLOWINDS|常田耕平": [
+   {
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグ ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771918",
+    "published": "2026-12-14T04:58:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-14T20:01:20.361768+00:00"
+   },
    {
     "title": "目指すは「Bプレミア」 全試合で入場率9割目指しさらなる集客へ ...",
     "link": "https://www.fnn.jp/articles/-/1136989",
