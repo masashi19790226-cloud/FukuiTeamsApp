@@ -1497,5 +1497,33 @@
         "opp": 0
       }
     ]
+  },
+  "bw20e": {
+    "my_score": 71,
+    "opponent_score": 83,
+    "checked_at": "2026-12-14T13:02:07.381625",
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507459",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 22,
+        "opp": 18
+      },
+      {
+        "label": "2Q",
+        "my": 14,
+        "opp": 29
+      },
+      {
+        "label": "3Q",
+        "my": 18,
+        "opp": 16
+      },
+      {
+        "label": "4Q",
+        "my": 17,
+        "opp": 20
+      }
+    ]
   }
 }
