@@ -8625,5 +8625,25 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search/matome/8d21a2b1bcfd408bb3d9eed823541067-1797240900%3Frkf%3D1%26ifr%3Dmatome_matometl&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2wlWS0X12gMXnV1WdXOQi2",
     "published": "2026-12-14T09:52:55Z",
     "detected_at": "2026-12-14T12:21:13.666467+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2771920",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、堅守に阻まれ連勝ならず 東地区2位の東京 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771920",
+    "published": "2026-12-14T04:44:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.ZElRNFkbfZ62RkFNS-v07w&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-14T13:21:14.218527+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2771918",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグ ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771918",
+    "published": "2026-12-14T04:58:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "",
+    "detected_at": "2026-12-14T13:21:14.218543+00:00"
   }
 ]
