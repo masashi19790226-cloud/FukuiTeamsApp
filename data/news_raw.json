@@ -8581,5 +8581,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.ZVDJkrt0tcKpB2d9hwiDTg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-14T04:41:09.024838+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15852662972656110513",
+    "team": "BLOWINDS",
+    "title": "東京ユナイテッドバスケットボールクラブvs福井ブローウィンズ 2026年12月15日【スパイア】",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://spaia.jp/basketball/bleague/b2/game-detail%3Fgame_id%3D507460&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3FT4gxhtAgvZ0DSiuYcVIt",
+    "published": "2026-12-14T01:27:53Z",
+    "detected_at": "2026-12-14T05:01:07.159719+00:00"
   }
 ]
