@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T15:01:25.414610+00:00",
- "cursor": 12,
+ "updated_at": "2026-12-14T15:21:20.029299+00:00",
+ "cursor": 22,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -367,6 +367,13 @@
    }
   ],
   "BLOWINDS|川島聖那": [
+   {
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグ ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2771918",
+    "published": "2026-12-14T04:58:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-14T15:21:20.029299+00:00"
+   },
    {
     "title": "児童がプロの技体感 ブローウィンズ選手指導 南越前・湯尾小",
     "link": "https://www.chunichi.co.jp/article/1342076",
