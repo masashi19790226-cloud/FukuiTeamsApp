@@ -8569,5 +8569,29 @@
     "source": "Yahoo!ニュース",
     "image": "https://www.bing.com/th?id=ONUT.jWzUK462W4J3rYCwSAbTLw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-14T10:01:13.216535+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10005526813670474258",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"／ 2026 SEASON PLAY BACK   ＼ HFL第3節 アルティスタ ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132309620320514300&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0IhTHms_fPH9XUNmUsphfv",
+    "published": "2026-12-14T09:02:26Z",
+    "detected_at": "2026-12-14T11:01:10.050535+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:3042149757503802527",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 - X",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132294510130466989&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw14bPhVGL8ayjYy2udaWMHf",
+    "published": "2026-12-14T08:54:22Z",
+    "detected_at": "2026-12-14T11:01:10.050549+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15089458703978050383",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"第3回「福井大好きコンテスト」の表彰式に参加しました   福井 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2132279409503580661&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2DHpz5e5VkAtOB8VYjfc4x",
+    "published": "2026-12-14T08:35:57Z",
+    "detected_at": "2026-12-14T11:01:10.050573+00:00"
   }
 ]
