@@ -8671,5 +8671,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DQ5TxlrDLMTQ&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1dptApMd07QlrHS0mybREF",
     "published": "2026-12-14T12:50:30Z",
     "detected_at": "2026-12-14T18:01:15.852029+00:00"
+  },
+  {
+    "id": "bing:https://www.47news.jp/15378911.html",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、新加入選手が活躍も東京で痛い黒星 Bリーグ ...",
+    "link": "https://www.47news.jp/15378911.html",
+    "published": "2026-12-14T04:58:00+00:00",
+    "source": "47NEWS",
+    "image": "https://www.bing.com/th?id=ONUT.LL1I1oECGouelRhyGunocg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-14T19:21:10.615361+00:00"
   }
 ]
