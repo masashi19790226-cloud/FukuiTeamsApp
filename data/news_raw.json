@@ -8603,5 +8603,21 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.ceqEFwlUZ3ovEkd-d4Eriw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-15T04:01:08.608258+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17857496333923563817",
+    "team": "BLOWINDS",
+    "title": "川崎鷹也ブローウィンズ | TikTok",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tiktok.com/discover/%25E5%25B7%259D%25E5%25B4%258E%25E9%25B7%25B9%25E4%25B9%259F%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3VcaBYNEkFSgPoVvU9cAwL",
+    "published": "2026-12-14T17:30:12Z",
+    "detected_at": "2026-12-15T05:21:08.816394+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5277560959738942710",
+    "team": "BLOWINDS",
+    "title": "サンディー登場で盛り上がる！代々木第二体育館での東京ユナイテッド vs 福井ブローウィンズ戦 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search/matome/8d21a2b1bcfd408bb3d9eed823541067-1797240900&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0F3DBWoCZpzE_mqTZ3B58R",
+    "published": "2026-12-14T16:23:31Z",
+    "detected_at": "2026-12-15T05:21:08.816432+00:00"
   }
 ]
