@@ -1,36 +1,42 @@
 {
-  "bw20f": {
-    "game_id": "bw20f",
+  "bw52": {
+    "game_id": "bw52",
     "team": "BLOWINDS",
     "my": {
       "label": "福井",
       "record": "11勝13敗",
-      "form": "○●●○●",
+      "form": "●●○●●",
       "rank": "中地区 3位"
     },
     "opp": {
-      "label": "東京U",
-      "record": "18勝8敗",
-      "rank": "東地区 2位",
-      "form": "○○○○○"
+      "label": "岐阜",
+      "record": "6勝20敗",
+      "rank": "中地区 5位",
+      "form": "●●●○●"
     },
-    "last_meeting": "12/14 ●71-83",
+    "last_meeting": "11/1 ○80-78",
     "key_players": [
       {
-        "number": "40",
-        "name": "ジョーダン・フェイゾン",
+        "number": "4",
+        "name": "タイラー・ワイドマン",
         "position": "C/PF",
-        "stat": "平均17.0点・4.9アシスト"
+        "stat": "平均15.3点"
       },
       {
-        "number": "18",
-        "name": "マックス・ヒサタケ",
+        "number": "32",
+        "name": "ブレイク・プレストン",
         "position": "PF",
-        "stat": "平均9.0リバウンド"
+        "stat": "平均11.1リバウンド"
+      },
+      {
+        "number": "11",
+        "name": "髙木 涼",
+        "position": "SG",
+        "stat": "平均3.8アシスト"
       }
     ],
     "players_note": "今季26試合の成績から",
-    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=2725",
+    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=1363",
     "h2h_checked": true,
     "my_key_players": [
       {
@@ -53,9 +59,9 @@
       }
     ],
     "my_players_note": "今季24試合の成績から",
-    "opp_team_id": "2725",
-    "summary": "福井は直近5試合で2勝3敗。東京Uは18勝8敗。前回対戦は12/14 ●71-83。東京Uは#40 ジョーダン・フェイゾン(平均17.0点)に注意。",
-    "updated_at": "2026-12-15T12:42:31.026471+00:00"
+    "opp_team_id": "1363",
+    "summary": "福井は直近5試合で1勝4敗。岐阜は6勝20敗。前回対戦は11/1 ○80-78。岐阜は#4 タイラー・ワイドマン(平均15.3点)に注意。",
+    "updated_at": "2026-12-15T13:03:48.350024+00:00"
   },
   "rc14": {
     "game_id": "rc14",
@@ -96,7 +102,7 @@
     "players_note": "女子Fリーグ公式の得点ランキングから",
     "opp_link": "https://w-fleague.jp/club/nishinomiya/",
     "summary": "丸岡は直近3試合で0勝2敗1分。SWHレディース西宮は3勝0敗。前回対戦は8/2 ●1-4。SWHレディース西宮は#13 高尾 茜利(今季10得点)に注意。",
-    "updated_at": "2026-12-15T12:42:31.026654+00:00"
+    "updated_at": "2026-12-15T13:03:48.350220+00:00"
   },
   "th09": {
     "game_id": "th09",
@@ -126,7 +132,7 @@
     "players_note": "リーグH公式の個人ランキング(得点)から",
     "opp_link": "https://leagueh.jp/team/bravekings/profile/",
     "summary": "11位の福井永平寺と3位のブレイヴキングス刈谷の対戦。福井永平寺は直近5試合で2勝3敗。ブレイヴキングス刈谷は7勝1敗。ブレイヴキングス刈谷は#9 杉岡 尚樹(今季52得点)に注意。",
-    "updated_at": "2026-12-15T12:42:31.026790+00:00"
+    "updated_at": "2026-12-15T13:03:48.350418+00:00"
   },
   "vc09": {
     "game_id": "vc09",
@@ -148,6 +154,6 @@
     "players_note": "",
     "opp_link": null,
     "summary": "ヴェルコスタは直近5試合で3勝2敗。",
-    "updated_at": "2026-12-15T12:42:31.026830+00:00"
+    "updated_at": "2026-12-15T13:03:48.350479+00:00"
   }
 }
