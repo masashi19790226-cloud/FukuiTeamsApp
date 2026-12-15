@@ -1,5 +1,15 @@
 [
   {
+    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261101de69252",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ 岐阜に2連勝",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261101de69252",
+    "published": "2026-10-31T21:27:00+00:00",
+    "source": "news.web",
+    "image": "https://www.bing.com/th?id=ONUT.XfIioheOr_hZN_iGeEQLZw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-01T10:01:11.334332+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:4298782878347878160",
     "team": "UNITED",
     "title": "サッカー地域CL2026組み合わせ決定 福井ユナイテッドは関西代表、全社1位と同組 - 47NEWS",
