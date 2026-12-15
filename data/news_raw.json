@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:4298782878347878160",
-    "team": "UNITED",
-    "title": "サッカー地域CL2026組み合わせ決定 福井ユナイテッドは関西代表、全社1位と同組 - 47NEWS",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15166550.html&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw040I5u2utDezbRQOmflvm1",
-    "published": "2026-10-31T19:50:09Z",
-    "detected_at": "2026-10-31T21:01:08.599254+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13075484520183429513",
     "team": "THUNDER",
     "title": "福井永平寺ブルーサンダー、開幕3連敗 大阪高石に惜敗",
@@ -8675,5 +8667,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jleague.jp/news/article/35617/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1VktvJZ9-6350JvUG8PVze",
     "published": "2026-12-15T18:26:53Z",
     "detected_at": "2026-12-15T19:01:08.863485+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1240424705063426843",
+    "team": "RAC",
+    "title": "AOIドライビングスクール福井校【公式】 on X: \"12月20日（日） 楽しみですね   #福井丸岡RUCK ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/aoids_fukui/status/2132800784308019251&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw11VOSm1yNpZ9td0Gs_bMby",
+    "published": "2026-12-15T19:02:58Z",
+    "detected_at": "2026-12-15T20:01:08.208688+00:00"
   }
 ]
