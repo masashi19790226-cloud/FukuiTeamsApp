@@ -1456,17 +1456,17 @@
       ],
       "photo_report": {
         "福井丸岡ラック": "ok",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
-        "SWHレディース西宮": "14人(前回の分)・得点表に14人",
-        "アルコ神戸": "12人(前回の分)・得点表に12人",
+        "エスポラーダ北海道イルネーヴェ": "8人・得点表に8人",
+        "バルドラール浦安ラス・ボニータス": "10人・得点表に10人",
+        "立川アスレティックFCレディース": "10人・得点表に10人",
+        "SWHレディース西宮": "14人・得点表に14人",
+        "アルコ神戸": "12人・得点表に12人",
         "ミネルバ宇部": "取得失敗 URLError・得点表に7人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
+        "フウガドールすみだレディース": "18人・得点表に11人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "矢津田明莉": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/43100d2d48fab57d3435a4fad3f0bd43.jpg",
             "大西恋花": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/84dac01f4466b8da3fd82359eefb2263-1.jpg",
@@ -1479,7 +1479,7 @@
           }
         },
         "バルドラール浦安ラス・ボニータス": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "塚本夏希": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
             "中村美月": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
@@ -1494,7 +1494,7 @@
           }
         },
         "立川アスレティックFCレディース": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "平井成美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
             "尾田緩奈": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
@@ -1509,7 +1509,7 @@
           }
         },
         "SWHレディース西宮": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "高尾茜利": "https://www.swh2003.com/img/202627-13.jpg",
             "尾川奈穂": "https://www.swh2003.com/img/202627-14.jpg",
@@ -1528,7 +1528,7 @@
           }
         },
         "アルコ神戸": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "高橋京花": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
             "鈴木心菜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
@@ -1557,7 +1557,7 @@
           }
         },
         "フウガドールすみだレディース": {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "photos": {
             "蔀萌香": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1340x2010_v-frms_webp_f83c1416-bd26-4caa-87cb-cc5c6d1fd86f.jpg",
             "庄子彩": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_9482903a-6bac-46fc-a156-a4421cceb0ef.jpg",
@@ -1581,7 +1581,7 @@
         }
       },
       "number_cache": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "numbers": {
           "伊藤唯": "2",
           "齊藤日向子": "3",
@@ -1764,7 +1764,7 @@
         }
       }
     },
-    "updated_at": "2026-12-15T14:44:03.944211+00:00"
+    "updated_at": "2026-12-15T15:13:02.900436+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3506,13 +3506,13 @@
         }
       ]
     },
-    "updated_at": "2026-12-15T14:44:03.944211+00:00"
+    "updated_at": "2026-12-15T15:13:02.900436+00:00"
   },
   "BIRTHDAYS": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "v": 12,
     "manual": "af6e5989a0d7",
-    "updated_at": "2026-12-14T15:11:14.613656+00:00",
+    "updated_at": "2026-12-15T15:13:02.900436+00:00",
     "players": [
       {
         "team": "UNITED",
@@ -7023,7 +7023,7 @@
         "school": "",
         "position": "",
         "high_school": "Blue Ridge School",
-        "checked": "2026-12-15"
+        "checked": "2026-12-16"
       },
       "blowinds:51000668": {
         "team": "BLOWINDS",
@@ -7122,7 +7122,7 @@
             "ご飯が美味しくて自然がたくさんある"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:125": {
         "team": "UNITED",
@@ -7184,7 +7184,7 @@
             "ソースカツ丼が美味しいところ"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:114": {
         "team": "UNITED",
@@ -7246,7 +7246,7 @@
             "空気が綺麗"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:115": {
         "team": "UNITED",
@@ -7308,7 +7308,7 @@
             "美味しいご飯屋さんがたくさんある"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:64": {
         "team": "UNITED",
@@ -7370,7 +7370,7 @@
             "食べ物が美味しい、人の温かさ"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:123": {
         "team": "UNITED",
@@ -7424,7 +7424,7 @@
             "過ごしやすい環境"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:128": {
         "team": "UNITED",
@@ -7478,7 +7478,7 @@
             "静かで過ごしやすい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:139": {
         "team": "UNITED",
@@ -7536,7 +7536,7 @@
             "人が温かい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:140": {
         "team": "UNITED",
@@ -7598,7 +7598,7 @@
             "良い景色が見れる"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:142": {
         "team": "UNITED",
@@ -7660,7 +7660,7 @@
             "田舎すぎないところ"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:143": {
         "team": "UNITED",
@@ -7722,7 +7722,7 @@
             "思っていたより都会なエリアがある"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:147": {
         "team": "UNITED",
@@ -7784,7 +7784,7 @@
             "ご飯が美味しい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:87": {
         "team": "UNITED",
@@ -7842,7 +7842,7 @@
             "カニが美味しい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:126": {
         "team": "UNITED",
@@ -7904,7 +7904,7 @@
             "人が優しい、恐竜"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:134": {
         "team": "UNITED",
@@ -7966,7 +7966,7 @@
             "自然が豊かで過ごしやすそう！"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:122": {
         "team": "UNITED",
@@ -8024,7 +8024,7 @@
             "ご飯が美味しい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:130": {
         "team": "UNITED",
@@ -8086,7 +8086,7 @@
             "美味しい食べ物があって穏やか"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:131": {
         "team": "UNITED",
@@ -8148,7 +8148,7 @@
             "穏やかで住みやすそう"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:138": {
         "team": "UNITED",
@@ -8210,7 +8210,7 @@
             "人が優しい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:144": {
         "team": "UNITED",
@@ -8272,7 +8272,7 @@
             "これから探します！"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:119": {
         "team": "UNITED",
@@ -8334,7 +8334,7 @@
             "カイリューがたくさんいる"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:127": {
         "team": "UNITED",
@@ -8388,7 +8388,7 @@
             "雨が多い"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:88": {
         "team": "UNITED",
@@ -8450,7 +8450,7 @@
             "人が優しい、子連れに優しいお店も多い"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:120": {
         "team": "UNITED",
@@ -8512,7 +8512,7 @@
             "ご飯が美味しい"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:129": {
         "team": "UNITED",
@@ -8574,7 +8574,7 @@
             "恐竜"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:137": {
         "team": "UNITED",
@@ -8624,7 +8624,7 @@
             "W杯を見て憧れた"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       },
       "united:141": {
         "team": "UNITED",
@@ -8686,7 +8686,7 @@
             "まだわかりません"
           ]
         ],
-        "checked": "2026-11-16"
+        "checked": "2026-12-16"
       }
     }
   },
@@ -9754,7 +9754,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-15T14:44:03.944211+00:00"
+    "updated_at": "2026-12-15T15:13:02.900436+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13205,12 +13205,12 @@
         }
       }
     },
-    "updated_at": "2026-12-15T14:44:03.944211+00:00"
+    "updated_at": "2026-12-15T15:13:02.900436+00:00"
   },
   "ALUMNI": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "v": 5,
-    "updated_at": "2026-12-14T15:11:14.613656+00:00",
+    "updated_at": "2026-12-15T15:13:02.900436+00:00",
     "players": [
       {
         "team": "RAC",
@@ -13220,7 +13220,7 @@
         "kind": "移籍",
         "dest": "バルドラール浦安ラス・ボニータス",
         "link": "https://ruck-fukui.com/archives/5721",
-        "photo": "",
+        "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
         "now": "バルドラール浦安ラス・ボニータス",
         "now_number": "10",
         "now_url": "https://w-fleague.jp/club/urayasu/",
@@ -13372,9 +13372,9 @@
     ]
   },
   "PHOTOS": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "v": 2,
-    "updated_at": "2026-12-14T15:11:14.613656+00:00",
+    "updated_at": "2026-12-15T15:13:02.900436+00:00",
     "teams": {
       "RAC": [
         {
