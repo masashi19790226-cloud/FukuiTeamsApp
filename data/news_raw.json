@@ -8601,5 +8601,37 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.SfggySjhrFj2U34RzM7OkA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-15T13:21:08.592010+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17687232797079592173",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 Bリーグワン第15節 - UQライフ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261215_1797339022651223&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2bKBripnLsKBK9fZEzJlTp",
+    "published": "2026-12-15T13:32:37Z",
+    "detected_at": "2026-12-15T14:01:15.226527+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12077797219500493971",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 Bリーグワン第15節 - 47NEWS",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15384261.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2M36rPxKE2zHzVnD4Tr4R7",
+    "published": "2026-12-15T13:20:39Z",
+    "detected_at": "2026-12-15T14:01:15.226549+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4969426394614815966",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 Bリーグワン第15節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/2facaf68-be85-43de-ba89-dc97d0184d4b&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3GGB1mPQeDoZdSLqs3kJyT",
+    "published": "2026-12-15T12:53:31Z",
+    "detected_at": "2026-12-15T14:01:15.226570+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6862987729946155163",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東地区2位の東京ユナイテッドに黒星 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2772927&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw04L5Kzs1_B2agKtfCDpoEM",
+    "published": "2026-12-15T12:37:11Z",
+    "detected_at": "2026-12-15T14:01:15.226586+00:00"
   }
 ]
