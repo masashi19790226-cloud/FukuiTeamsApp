@@ -8641,5 +8641,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8NQeYihRdrc&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3iDlN6B2zZ00mHPG9NryXL",
     "published": "2026-12-15T10:37:04Z",
     "detected_at": "2026-12-15T14:21:11.718839+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5791437382159140163",
+    "team": "UNITED",
+    "title": "東京ユナイテッドが福井に73対69で勝利 - バスケ歴ドットコム",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://basketball-history.com/post/7991/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1XrXcwWXIAkTzVknFOOGzm",
+    "published": "2026-12-15T13:35:31Z",
+    "detected_at": "2026-12-15T15:21:15.320094+00:00"
+  },
+  {
+    "id": "bing:https://www.oricon.co.jp/article/3468548/",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 B ...",
+    "link": "https://www.oricon.co.jp/article/3468548/",
+    "published": "2026-12-14T23:47:00+00:00",
+    "source": "ORICON NEWS",
+    "image": "https://www.bing.com/th?id=ONUT.H1w28nT7S-73hexDV9JKYA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-15T15:21:15.703758+00:00"
   }
 ]
