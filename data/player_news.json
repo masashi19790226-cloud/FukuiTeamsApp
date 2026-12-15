@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T10:01:26.017233+00:00",
- "cursor": 4,
+ "updated_at": "2026-12-15T10:21:18.928099+00:00",
+ "cursor": 14,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1010,6 +1010,13 @@
    }
   ],
   "BLOWINDS|トレイボイド": [
+   {
+    "title": "【横浜エクセレンス】試合結果「りそなグループ B.LEAGUE 2026-27 B ...",
+    "link": "https://www.sankei.com/pressrelease/prtimes/KLRZOTMPYNIRNER4KHPVC3453E/",
+    "published": "2026-12-13T11:09:00+00:00",
+    "source": "産経ニュース",
+    "detected_at": "2026-12-15T10:21:18.928099+00:00"
+   },
    {
     "title": "横浜エクセレンス、福岡に惜敗 終盤まで競り合うも勝利逃す",
     "link": "https://www.hamakei.com/photoflash/12377/",
