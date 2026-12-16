@@ -8681,5 +8681,31 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/akmred/status/1379599781731786756&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1LE-JGXtFuCl-cYIjdKQ--",
     "published": "2026-12-15T15:04:55Z",
     "detected_at": "2026-12-16T10:21:07.639735+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6922291081396195028",
+    "team": "BLOWINDS",
+    "title": "【12/18(金)新商品】「選手キャラクターグッズ」発売のお知らせ - 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51970&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3Um-nqJYGNBmXo2NAaWxa2",
+    "published": "2026-12-16T09:56:51Z",
+    "detected_at": "2026-12-16T10:41:07.468285+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:969901402604583682",
+    "team": "BLOWINDS",
+    "title": "【第一弾 選手コラボフード】先着200名様に限定カードプレゼント | 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51958&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1A8TdgBy8RV8QYjotz7PjG",
+    "published": "2026-12-16T08:56:34Z",
+    "detected_at": "2026-12-16T10:41:07.468321+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51970",
+    "team": "BLOWINDS",
+    "title": "【12/18(金)新商品】「選手キャラクターグッズ」発売のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51970",
+    "published": "2026-12-16T09:00:00+09:00",
+    "detected_at": "2026-12-16T10:41:28.782218+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/MD_1.jpg"
   }
 ]
