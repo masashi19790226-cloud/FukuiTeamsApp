@@ -8711,5 +8711,25 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://zaseki.music-mdata.com/event/uh0qqis&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw1hAFB9F585KsucPssQmah8",
     "published": "2026-12-16T14:52:13Z",
     "detected_at": "2026-12-16T19:21:06.156213+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2774062",
+    "team": "UNITED",
+    "title": "福井U、地域貢献一層 服部社長来社 中高生育成にも力",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2774062",
+    "published": "2026-12-16T02:01:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.bykiXToa3-_ZZdfHeQModw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-16T20:21:09.603310+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2774132",
+    "team": "THUNDER",
+    "title": "福井永平寺、7敗目喫す ハンドボールリーグH",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2774132",
+    "published": "2026-12-16T02:01:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-16T20:21:10.019059+00:00"
   }
 ]
