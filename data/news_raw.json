@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:17083344595399560293",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズ - 北陸版 - 爆サイ",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://bakusai.com/thr_res_show/acode%3D6/ctgid%3D104/bid%3D272/tid%3D13498677/rid%3D1755276853/word%3D%25E7%25A6%258F%25E4%25BA%2595/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0cuarf_JdZkN5FxPj94sLF",
-    "published": "2026-11-01T02:13:33Z",
-    "detected_at": "2026-11-01T06:21:09.423371+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2814644301863636786",
     "team": "BLOWINDS",
     "title": "本日のMIP賞     11/1(日)   福井ブローウィンズ MIPは、日本人最多の17得点、チーム最多の5 ...",
@@ -8659,5 +8651,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dg-C_LLgWPI/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0mpOaraXHGkOl4feGD8Okl",
     "published": "2026-12-15T16:15:48Z",
     "detected_at": "2026-12-16T02:01:08.018134+00:00"
+  },
+  {
+    "id": "bing:https://sports.yahoo.co.jp/official/detail/2026121500124-spnaviow",
+    "team": "UNITED",
+    "title": "福井ユナイテッドFCよりFW加納が復帰【長野】",
+    "link": "https://sports.yahoo.co.jp/official/detail/2026121500124-spnaviow",
+    "published": "2026-12-15T10:50:00+00:00",
+    "source": "スポーツナビ",
+    "image": "https://www.bing.com/th?id=ONUT.v5_vmnr9QSmsAxcB7xwR8A&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-16T02:21:15.879957+00:00"
   }
 ]
