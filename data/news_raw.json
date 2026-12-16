@@ -8723,5 +8723,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-16T20:21:10.019059+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14419208779954090155",
+    "team": "THUNDER",
+    "title": "福井永平寺ブルーサンダー、後半失速し7敗目 ハンドボールリーグＨ | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2773951&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw1ifc7Yzv0BQyxwl8fU4vxa",
+    "published": "2026-12-16T18:42:23Z",
+    "detected_at": "2026-12-16T21:41:14.735445+00:00"
   }
 ]
