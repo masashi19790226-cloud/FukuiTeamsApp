@@ -1553,5 +1553,23 @@
         "opp": 19
       }
     ]
+  },
+  "th09": {
+    "my_score": 27,
+    "opponent_score": 38,
+    "checked_at": "2026-12-16T12:02:06.335933",
+    "source_url": "https://leagueh.jp/schedule/511M67/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 15,
+        "opp": 18
+      },
+      {
+        "label": "後半",
+        "my": 12,
+        "opp": 20
+      }
+    ]
   }
 }
