@@ -8661,5 +8661,15 @@
     "source": "スポーツナビ",
     "image": "https://www.bing.com/th?id=ONUT.v5_vmnr9QSmsAxcB7xwR8A&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-16T02:21:15.879957+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51938",
+    "team": "BLOWINDS",
+    "title": "【重要】年末年始の休業に関するお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51938",
+    "published": "2026-12-16T09:00:00+09:00",
+    "detected_at": "2026-12-16T03:41:21.918238+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
   }
 ]
