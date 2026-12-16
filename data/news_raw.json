@@ -8,14 +8,6 @@
     "detected_at": "2026-11-01T20:01:08.948143+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:2555713391975370311",
-    "team": "UNITED",
-    "title": "地域リーグ 福井ユナイテッドFC vs 福山シティFC 日時 - スポカレ",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://spocale.com/sports/2/game/369675&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw22CXJjproDARYB-WJhsSrF",
-    "published": "2026-11-01T14:11:51Z",
-    "detected_at": "2026-11-01T20:01:08.948189+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:16334164942925555274",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ、2点差に迫られるも逃げ切り連勝 Bリーグワン第7節・岐阜スゥープス戦",
@@ -8703,5 +8695,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.iUwrcN1AHbmyZ7J_Nrj3ew&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-16T13:21:14.985714+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12498675245498721184",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"                             RUCK×BWS同日/同会場開催 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://twitter.com/RUCK_PR/status/2133191723811758194&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw24hGJb8YmxDhrw96n1rPyv",
+    "published": "2026-12-16T14:00:29Z",
+    "detected_at": "2026-12-16T14:21:07.462106+00:00"
   }
 ]
