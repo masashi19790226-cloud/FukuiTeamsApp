@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T10:41:26.253885+00:00",
- "cursor": 9,
+ "updated_at": "2026-12-16T11:01:18.821760+00:00",
+ "cursor": 19,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1191,6 +1191,13 @@
    }
   ],
   "BLOWINDS|小阪彰久": [
+   {
+    "title": "編集部の解説",
+    "link": "https://news.toremaga.com/sports/pro/4413625.html",
+    "published": "2026-12-15T16:52:00+00:00",
+    "source": "とれまがニュース",
+    "detected_at": "2026-12-16T11:01:18.821760+00:00"
+   },
    {
     "title": "【シーホース三河】選手加入のお知らせ(小阪 彰久選手)",
     "link": "https://prtimes.jp/main/html/rd/p/000001160.000097825.html",
