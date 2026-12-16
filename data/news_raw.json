@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:2814644301863636786",
-    "team": "BLOWINDS",
-    "title": "本日のMIP賞     11/1(日)   福井ブローウィンズ MIPは、日本人最多の17得点、チーム最多の5 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DfMV4UDzH67/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0Kj5h6rho8CcyZY7RQHT0h",
-    "published": "2026-11-01T08:52:49Z",
-    "detected_at": "2026-11-01T09:41:07.214724+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:8063694322842570315",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ、2点差に迫られるも逃げ切り連勝 Bリーグワン第7節・岐阜スゥープス戦",
@@ -8687,5 +8679,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://video.unext.jp/title/SID0329649&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw26eyZpxcAr_JSCXfvZ2VU_",
     "published": "2026-12-16T02:13:08Z",
     "detected_at": "2026-12-16T07:21:14.592939+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51958",
+    "team": "BLOWINDS",
+    "title": "【第一弾 選手コラボフード】先着200名様に限定カードプレゼント",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51958",
+    "published": "2026-12-16T09:00:00+09:00",
+    "detected_at": "2026-12-16T09:01:23.514010+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%B3%E3%83%A9%E3%83%9B%E3%82%99%E3%83%95%E3%83%BC%E3%83%88%E3%82%99.jpg"
   }
 ]
