@@ -8,22 +8,6 @@
     "detected_at": "2026-11-02T12:01:15.451785+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:9259852241995203713",
-    "team": "BLOWINDS",
-    "title": "【おじゃスポ】ブローウィンズ連敗を4で止める 最下位の岐阜に連勝 ブルーサンダーまたも1点に ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/91aac51aedb4c7326f67f91a3882a74646960124&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1Nkm9-3NkTnZXb-Z9HRBs7",
-    "published": "2026-11-02T11:18:46Z",
-    "detected_at": "2026-11-02T12:01:15.451816+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:16550748726899059473",
-    "team": "BLOWINDS",
-    "title": "【おじゃスポ】ブローウィンズ連敗を4で止める 最下位の岐阜に連勝 ブルーサンダーまたも1点に ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/category/society/fba8a600ab1f9644de8fa7d42f81bba74e&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw00bngmgwkKEbVS3DPC9NRV",
-    "published": "2026-11-02T11:17:23Z",
-    "detected_at": "2026-11-02T12:01:15.451834+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:12914741629037565786",
     "team": "BLOWINDS",
     "title": "【おじゃスポ】ブローウィンズ連敗を4で止める 最下位の岐阜に連勝 ブルーサンダーまたも1点に ...",
@@ -8737,5 +8721,15 @@
     "detected_at": "2026-12-17T09:01:28.319594+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/common/img/bg-game-header.png"
+  },
+  {
+    "id": "official-news:https://ruck-fukui.com/archives/6596",
+    "team": "RAC",
+    "title": "【第14節】メットライフ生命日本女子Fリーグ2026-27 結果",
+    "link": "https://ruck-fukui.com/archives/6596",
+    "published": "2026-12-17T11:10:50+00:00",
+    "detected_at": "2026-12-17T11:21:22.748449+00:00",
+    "source": "丸岡RUCK公式",
+    "image": ""
   }
 ]
