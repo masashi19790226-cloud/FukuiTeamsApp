@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:1786614076791305818",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズ：日刊県民福井Web - 中日新聞",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chunichi.co.jp/kenmin_fukui/f_blowinds/15&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3zq6FvudNsA3BmthYijrt-",
-    "published": "2026-11-02T02:34:17Z",
-    "detected_at": "2026-11-02T05:41:07.879396+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:10341491237431641987",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"  イベント情報   ｢秋の収穫祭in荒島の郷｣ブース出展のお知らせ ...",
@@ -8719,5 +8711,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51960&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1UCIDcQSD0MYDY-8Dim5v8",
     "published": "2026-12-17T02:04:18Z",
     "detected_at": "2026-12-17T02:21:11.160001+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51960",
+    "team": "BLOWINDS",
+    "title": "【アカデミー】コーチ・トレーナー インターン生募集のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51960",
+    "published": "2026-12-17T09:00:00+09:00",
+    "detected_at": "2026-12-17T02:41:24.114380+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%E5%8B%9F%E9%9B%86%E3%80%80%E4%BF%AE%E6%AD%A3%E7%89%88.jpg"
   }
 ]
