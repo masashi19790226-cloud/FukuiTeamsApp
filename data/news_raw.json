@@ -8695,5 +8695,31 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://zaseki.music-mdata.com/event/30utq26&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw3ZqZnKmV2Xh4XEI50bhyDv",
     "published": "2026-12-16T14:54:09Z",
     "detected_at": "2026-12-17T05:01:15.427953+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:18227133593255280628",
+    "team": "BLOWINDS",
+    "title": "「ブローウィンズ」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fp%3D%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%26ei%3DUTF-8%26md%3Dr%26rkf%3D1&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw39PfmxW2tNid2neC7mQWMR",
+    "published": "2026-12-17T04:43:16Z",
+    "detected_at": "2026-12-17T05:21:08.469085+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2708010594831838",
+    "team": "RAC",
+    "title": "新商品「BLUE RUCK タオル」販売‼️ 福井丸岡RUCKの凄腕デザイナーさんが、笑顔の写真に ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fukuiruck/status/2133407380553764938&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1bKT2KMWmSiKFn2DLANtsc",
+    "published": "2026-12-17T04:08:15Z",
+    "detected_at": "2026-12-17T05:21:08.469119+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51969",
+    "team": "BLOWINDS",
+    "title": "【第一弾コラボフード】事前申し込み受け取りについて",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51969",
+    "published": "2026-12-17T09:00:00+09:00",
+    "detected_at": "2026-12-17T05:21:25.211236+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E4%BA%8B%E5%89%8D.jpg"
   }
 ]
