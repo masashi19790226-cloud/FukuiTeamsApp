@@ -32,16 +32,6 @@
     "detected_at": "2026-11-04T02:01:09.777003+00:00"
   },
   {
-    "id": "bing:https://www.fnn.jp/articles/-/1145546",
-    "team": "BLOWINDS",
-    "title": "「福井ブローウィンズ」マテオ・ルビオHC契約解除 後任は福井市 ...",
-    "link": "https://www.fnn.jp/articles/-/1145546",
-    "published": "2026-11-03T16:00:00+00:00",
-    "source": "FNNプライムオンライン",
-    "image": "https://www.bing.com/th?id=ONUT.H98Lpa9Np-V9YrutKEtlIw&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-04T02:01:10.737336+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:14379770534149775093",
     "team": "BLOWINDS",
     "title": "鹿児島レブナイズ vs 福井ブローウィンズ - B.LEAGUE ONE(ビーリーグワン)のリセールチケット ...",
@@ -8604,5 +8594,69 @@
     "detected_at": "2026-12-18T11:41:18.430961+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/KV_magazine.jpg"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9387730517423064427",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの観戦をきっかけに街・食・文化を巡る一冊「FUKUI BLOWINDS",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51975&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3aQ0q4vHs6mQLSe8mfCtbP",
+    "published": "2026-12-18T11:08:31Z",
+    "detected_at": "2026-12-18T16:01:15.134983+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:445481002958272321",
+    "team": "BLOWINDS",
+    "title": "公式戦試合トップ｜ 福井ブローウィンズvs岐阜スゥープス 2026年12月19日【スパイア】 - SPAIA",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://spaia.jp/basketball/bleague/b2/game-detail%3Fgame_id%3D507487&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3m9dmQGFTLKLLUAdOfEXiS",
+    "published": "2026-12-18T09:15:57Z",
+    "detected_at": "2026-12-18T16:01:15.135004+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1824264356021427736",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、2点差に迫られるも逃げ切り連勝 Bリーグワン第7節・岐阜スゥープス戦",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/dkan-gallery/2736727&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw25unM_Tt0ggwbeqH6l-jwb",
+    "published": "2026-12-18T02:35:05Z",
+    "detected_at": "2026-12-18T16:01:15.135054+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2944713085453281404",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの「ぶーず」が11月1日、カルビ大将春江店の店長に 写真撮影や限定シールも",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/dkan-gallery/2729420&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1_hZD9OUR36-Mpk0etAdDL",
+    "published": "2026-12-18T00:39:27Z",
+    "detected_at": "2026-12-18T16:01:15.135066+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13115648731118169235",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【 トップチーム 】 #山口哲平 選手と2027シーズンの契約を更新 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2133759166053335295&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2Je7zFyKFsgFNedDz-rhC0",
+    "published": "2026-12-18T09:03:14Z",
+    "detected_at": "2026-12-18T16:01:15.209608+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6846049095327262959",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"／ 2026 SEASON PLAY BACK   ＼ HFL第12節 JAPAN.S.C. ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2133766710067167412&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1FuGY2J944qfQL0-cFh88l",
+    "published": "2026-12-18T09:00:58Z",
+    "detected_at": "2026-12-18T16:01:15.209626+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8180975320792299628",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【 トップチーム 】 #今道恭 選手と2027シーズンの契約を更新 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2133759157656342867/photo/1&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3P3t_sDLtOGhfdXv942B7J",
+    "published": "2026-12-18T07:44:18Z",
+    "detected_at": "2026-12-18T16:01:15.209641+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9266671361956188427",
+    "team": "UNITED",
+    "title": "「#福井ユナイテッド」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%2523%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%25A6%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2586%25E3%2583%2583%25E3%2583%2589%26md%3Dl%26rkf%3D1&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0b86uVWw5cMPqYSo7ZorXK",
+    "published": "2026-12-17T22:39:57Z",
+    "detected_at": "2026-12-18T16:01:15.209655+00:00"
   }
 ]
