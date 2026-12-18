@@ -97,7 +97,8 @@ def compute_table(matches, teams=None):
 
 
 def ruck_standings(page: str):
-    """丸岡RUCKのリーグの順位表(レギュラーシーズンと、丸岡RUCKのファイナルシーズンのグループ)。"""
+    """丸岡RUCKのリーグの順位表(レギュラーシーズンと、丸岡RUCKのファイナルシーズンのグループ)。
+    ファイナルシーズンの表は、レギュラーシーズンからの通算(公式の数え方)。"""
     season = [m for m in wfleague_matches(page) if WFL_SEASON[0] <= m["date"] <= WFL_SEASON[1]]
     regular = [m for m in season if m["date"] < WFL_FINAL_START]
     final = [m for m in season if m["date"] >= WFL_FINAL_START]
@@ -111,7 +112,13 @@ def ruck_standings(page: str):
         "regular": {"label": "レギュラーシーズン", "table": compute_table(regular)},
     }
     if len(group) > 1:
-        result["final"] = {"label": "ファイナルシーズン", "table": compute_table(final, teams=group)}
+        # 公式の順位表と同じく、ファイナルシーズンはレギュラーシーズンの成績を持ち越した通算で数える。
+        # 今季の全試合(グループの外のチームとの試合も含む)で計算し、丸岡RUCKのグループのチームだけを残して順位を付け直す。
+        # form(直近5試合)もファイナルシーズンを含めた直近5試合になる
+        table = [r for r in compute_table(season) if r["team"] in group]
+        for i, r in enumerate(table, 1):
+            r["rank"] = i
+        result["final"] = {"label": "ファイナルシーズン", "table": table}
     print(f"[順位] 女子Fリーグ: 今季の試合{len(season)}件(終了{sum(1 for m in season if m['hs'] is not None)}件)"
           f"・ファイナルシーズンのグループ{len(group)}チーム")
     return result
