@@ -16,14 +16,6 @@
     "detected_at": "2026-11-04T02:01:09.777003+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:14379770534149775093",
-    "team": "BLOWINDS",
-    "title": "鹿児島レブナイズ vs 福井ブローウィンズ - B.LEAGUE ONE(ビーリーグワン)のリセールチケット ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ticket.co.jp/sys/d/122720.htm%3Fki%3D127450&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0gkm5PhP5SDxfP2JytuoLf",
-    "published": "2026-11-03T21:47:38Z",
-    "detected_at": "2026-11-04T02:21:09.053828+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:2725743432935474935",
     "team": "BLOWINDS",
     "title": "ブローウィンズの藤永佳昭選手が激励 バスケ全国高校選手権出場の北陸高校を訪問 - 47NEWS",
@@ -8688,5 +8680,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2776020&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0XPjnU7jEMDydCh_rsF0KH",
     "published": "2026-12-18T17:20:19Z",
     "detected_at": "2026-12-18T19:01:07.925899+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14103620515032473578",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 - X",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2133879968958459927&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3tyFZbZo89Q1F4-pbxTjff",
+    "published": "2026-12-18T16:30:18Z",
+    "detected_at": "2026-12-18T22:01:07.876836+00:00"
   }
 ]
