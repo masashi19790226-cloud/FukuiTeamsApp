@@ -264,7 +264,6 @@
           "pk": 0,
           "shots": 84,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
           "number": "7"
         },
         {
@@ -275,7 +274,6 @@
           "pk": 0,
           "shots": 53,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
           "number": "8"
         },
         {
@@ -297,7 +295,6 @@
           "pk": 0,
           "shots": 98,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
           "number": "3"
         },
         {
@@ -382,7 +379,6 @@
           "pk": 0,
           "shots": 54,
           "games": 10,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/SHIBUKAWA_Suzuna.jpg",
           "number": "20"
         },
         {
@@ -404,7 +400,6 @@
           "pk": 0,
           "shots": 37,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
           "number": "23"
         },
         {
@@ -458,7 +453,6 @@
           "pk": 0,
           "shots": 15,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
           "number": "19"
         },
         {
@@ -817,7 +811,6 @@
           "pk": 0,
           "shots": 12,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
           "number": "25"
         },
         {
@@ -957,7 +950,6 @@
           "pk": 0,
           "shots": 7,
           "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/OKABE_Maho.jpg",
           "number": "5"
         },
         {
@@ -1068,7 +1060,6 @@
           "pk": 0,
           "shots": 24,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
           "number": "10"
         },
         {
@@ -1130,7 +1121,6 @@
           "pk": 0,
           "shots": 30,
           "games": 10,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Kokoro.jpg",
           "number": "9"
         },
         {
@@ -1455,17 +1445,17 @@
       ],
       "photo_report": {
         "福井丸岡ラック": "ok",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
-        "SWHレディース西宮": "13人(前回の分)・得点表に13人",
-        "アルコ神戸": "12人(前回の分)・得点表に12人",
+        "エスポラーダ北海道イルネーヴェ": "8人・得点表に8人",
+        "バルドラール浦安ラス・ボニータス": "0人・得点表に0人",
+        "立川アスレティックFCレディース": "10人・得点表に10人",
+        "SWHレディース西宮": "13人・得点表に13人",
+        "アルコ神戸": "12人・得点表に12人",
         "ミネルバ宇部": "取得失敗 URLError・得点表に7人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
+        "フウガドールすみだレディース": "18人・得点表に11人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "photos": {
             "矢津田明莉": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/43100d2d48fab57d3435a4fad3f0bd43.jpg",
             "大西恋花": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/84dac01f4466b8da3fd82359eefb2263-1.jpg",
@@ -1478,22 +1468,11 @@
           }
         },
         "バルドラール浦安ラス・ボニータス": {
-          "date": "2026-12-18",
-          "photos": {
-            "塚本夏希": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
-            "中村美月": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
-            "江口未珂": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
-            "澁川鈴菜": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/SHIBUKAWA_Suzuna.jpg",
-            "倉持杏子": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
-            "江川凜": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
-            "山本奈波": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
-            "岡部茉帆": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/OKABE_Maho.jpg",
-            "池内天紀": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
-            "山本想": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Kokoro.jpg"
-          }
+          "date": "2026-12-19",
+          "photos": {}
         },
         "立川アスレティックFCレディース": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "photos": {
             "平井成美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
             "尾田緩奈": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
@@ -1508,7 +1487,7 @@
           }
         },
         "SWHレディース西宮": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "photos": {
             "高尾茜利": "https://www.swh2003.com/img/202627-13.jpg",
             "尾川奈穂": "https://www.swh2003.com/img/202627-14.jpg",
@@ -1526,7 +1505,7 @@
           }
         },
         "アルコ神戸": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "photos": {
             "高橋京花": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
             "鈴木心菜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
@@ -1555,7 +1534,7 @@
           }
         },
         "フウガドールすみだレディース": {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "photos": {
             "蔀萌香": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1340x2010_v-frms_webp_f83c1416-bd26-4caa-87cb-cc5c6d1fd86f.jpg",
             "庄子彩": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_9482903a-6bac-46fc-a156-a4421cceb0ef.jpg",
@@ -1579,7 +1558,7 @@
         }
       },
       "number_cache": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "numbers": {
           "伊藤唯": "2",
           "齊藤日向子": "3",
@@ -1763,7 +1742,7 @@
         }
       }
     },
-    "updated_at": "2026-12-18T14:42:49.360658+00:00"
+    "updated_at": "2026-12-18T15:11:07.249616+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3505,13 +3484,13 @@
         }
       ]
     },
-    "updated_at": "2026-12-18T14:42:49.360658+00:00"
+    "updated_at": "2026-12-18T15:11:07.249616+00:00"
   },
   "BIRTHDAYS": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "v": 12,
     "manual": "af6e5989a0d7",
-    "updated_at": "2026-12-17T15:13:49.877456+00:00",
+    "updated_at": "2026-12-18T15:11:07.249616+00:00",
     "players": [
       {
         "team": "UNITED",
@@ -7022,7 +7001,7 @@
         "school": "",
         "position": "",
         "high_school": "Blue Ridge School",
-        "checked": "2026-12-18"
+        "checked": "2026-12-19"
       },
       "blowinds:51000668": {
         "team": "BLOWINDS",
@@ -9753,7 +9732,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-18T14:42:49.360658+00:00"
+    "updated_at": "2026-12-18T15:11:07.249616+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13586,12 +13565,12 @@
         }
       }
     },
-    "updated_at": "2026-12-18T14:42:49.360658+00:00"
+    "updated_at": "2026-12-18T15:11:07.249616+00:00"
   },
   "ALUMNI": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "v": 5,
-    "updated_at": "2026-12-17T15:13:49.877456+00:00",
+    "updated_at": "2026-12-18T15:11:07.249616+00:00",
     "players": [
       {
         "team": "RAC",
@@ -13601,7 +13580,7 @@
         "kind": "移籍",
         "dest": "バルドラール浦安ラス・ボニータス",
         "link": "https://ruck-fukui.com/archives/5721",
-        "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
+        "photo": "",
         "now": "バルドラール浦安ラス・ボニータス",
         "now_number": "10",
         "now_url": "https://w-fleague.jp/club/urayasu/",
@@ -13753,9 +13732,9 @@
     ]
   },
   "PHOTOS": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "v": 2,
-    "updated_at": "2026-12-17T15:13:49.877456+00:00",
+    "updated_at": "2026-12-18T15:11:07.249616+00:00",
     "teams": {
       "RAC": [
         {
