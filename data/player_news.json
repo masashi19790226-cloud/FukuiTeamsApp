@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T09:21:16.403018+00:00",
- "cursor": 19,
+ "updated_at": "2026-12-18T09:41:29.392078+00:00",
+ "cursor": 29,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -529,6 +529,13 @@
    }
   ],
   "BLOWINDS|藤永佳昭": [
+   {
+    "title": "福井の藤永佳昭がインジュアリーリスト抹消…12月19日の岐阜戦から ...",
+    "link": "https://news.yahoo.co.jp/articles/649fbe5cd65ec14fe27505df50d0e295ac5d0965",
+    "published": "2026-12-18T01:41:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-18T09:41:29.392078+00:00"
+   },
    {
     "title": "ブローウィンズの藤永佳昭選手が激励 バスケ全国高校選手権出場の ...",
     "link": "https://www.chunichi.co.jp/article/1334469",
