@@ -8648,5 +8648,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51971&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0ulgk5dt5IPGlr6SXnSGEb",
     "published": "2026-12-18T03:28:35Z",
     "detected_at": "2026-12-18T05:01:09.666001+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51973",
+    "team": "BLOWINDS",
+    "title": "#1 藤永 佳昭 選手インジュアリーリスト抹消のご報告",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51973",
+    "published": "2026-12-18T09:00:00+09:00",
+    "detected_at": "2026-12-18T06:29:13.761668+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_TOPTEAM.JPG"
   }
 ]
