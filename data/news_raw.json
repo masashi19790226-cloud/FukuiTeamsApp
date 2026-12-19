@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:14451252181611300374",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズが第4Qに追いつき3連勝 鹿児島レブナイズ戦 バスケBリーグワン - UQライフ",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261104_1793797517268195&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0Z1YQGpSVpQi2r_Tsh46Xb",
-    "published": "2026-11-04T13:50:27Z",
-    "detected_at": "2026-11-04T15:01:10.032674+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:10498734547288955626",
     "team": "BLOWINDS",
     "title": "これまで積み上げてきたすべての思いを胸に。 これからも、ともに戦おう。 #福井ブローウィンズ",
@@ -8702,5 +8694,37 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-19T13:41:10.727180+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14532009156336678006",
+    "team": "BLOWINDS",
+    "title": "\"AKI\" DEBUTS. #1 藤永佳昭 選手が長いリハビリを乗り越え、 ついに福井ブローウィンズでの ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel/DhIUHdLBkpv/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3PiQts0qK89jwKP5ri_G0I",
+    "published": "2026-12-19T12:33:14Z",
+    "detected_at": "2026-12-19T14:01:08.179839+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:3025745801332778573",
+    "team": "BLOWINDS",
+    "title": "残り2分で追いつかれ…福井ブローウィンズ、岐阜スゥープスに競り負け3連敗 バスケBリーグワン ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15404169.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw03Bim_lbcyZS2ttBW-kfJn",
+    "published": "2026-12-19T12:25:52Z",
+    "detected_at": "2026-12-19T14:01:08.179902+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13931702123791787953",
+    "team": "BLOWINDS",
+    "title": "【ハイライト】福井ブローウィンズvs岐阜スゥープス｜りそなグループ B.LEAGUE 2026-27｜B.ONE",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DS1KCiI9ySSI&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw23K_T8CAKkc3rr91xm4WFe",
+    "published": "2026-12-19T11:48:27Z",
+    "detected_at": "2026-12-19T14:01:08.180015+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5192935015499159666",
+    "team": "BLOWINDS",
+    "title": "終盤に逆転を許すも再逆転で勝利｜GAME HIGHLIGHTS 26.12.19 vs 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DgQHbnuDYzUk&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2JHANIrIuSnKkE5nsXJd5p",
+    "published": "2026-12-19T11:06:20Z",
+    "detected_at": "2026-12-19T14:01:08.180054+00:00"
   }
 ]
