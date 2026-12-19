@@ -8642,5 +8642,39 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-19T09:41:07.002610+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5430614715175512710",
+    "team": "RAC",
+    "title": "福井丸岡RUCK（女子フットサル）の月別一覧 - note",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://note.com/cage_nob/m/m0cf86fb01213/archive&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw31zAGf7BCm-PkHtj9h1MSU",
+    "published": "2026-12-18T21:13:27Z",
+    "detected_at": "2026-12-19T10:21:13.856248+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8359662257556368206",
+    "team": "RAC",
+    "title": "福井丸岡RUCK（女子フットサル）のハッシュタグ一覧 - note",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://note.com/cage_nob/m/m0cf86fb01213/hashtag&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1ejAR-vrH_CW3oF5S0WoEL",
+    "published": "2026-12-18T19:43:24Z",
+    "detected_at": "2026-12-19T10:21:13.856263+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12036091806329449608",
+    "team": "RAC",
+    "title": "福井丸岡RUCK（女子フットサル）｜「おとフト」「きょうとこれからSports」公式note / FMお ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://note.com/cage_nob/m/m0cf86fb01213&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1_EePN-GCKjtpIyh5cmaNa",
+    "published": "2026-12-18T18:38:42Z",
+    "detected_at": "2026-12-19T10:21:13.856279+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2776674?page=1",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、岐阜スゥープスに競り負け3連敗 バスケB ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2776674?page=1",
+    "published": "2026-12-19T01:57:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.MLk_xfkFjW8WOkIVPd7OhA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-19T10:21:14.179477+00:00"
   }
 ]
