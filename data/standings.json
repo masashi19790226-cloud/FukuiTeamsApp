@@ -1465,30 +1465,30 @@
       ],
       "photo_report": {
         "福井丸岡ラック": "ok",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
-        "SWHレディース西宮": "13人(前回の分)・得点表に13人",
-        "アルコ神戸": "12人(前回の分)・得点表に12人",
-        "ミネルバ宇部": "7人(前回の分)・得点表に7人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
+        "エスポラーダ北海道イルネーヴェ": "8人・得点表に8人",
+        "バルドラール浦安ラス・ボニータス": "10人・得点表に10人",
+        "立川アスレティックFCレディース": "10人・得点表に10人",
+        "SWHレディース西宮": "13人・得点表に13人",
+        "アルコ神戸": "12人・得点表に12人",
+        "ミネルバ宇部": "7人・得点表に7人",
+        "フウガドールすみだレディース": "18人・得点表に11人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
-            "矢津田明莉": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/43100d2d48fab57d3435a4fad3f0bd43.jpg",
             "大西恋花": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/84dac01f4466b8da3fd82359eefb2263-1.jpg",
+            "矢津田明莉": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/43100d2d48fab57d3435a4fad3f0bd43.jpg",
             "伊藤沙莉": "https://espolada.com/wp-espolada/wp-content/uploads/2026/04/d942d9d60f6954af06f23785cd842a48.jpg",
             "土谷美晴": "https://espolada.com/wp-espolada/wp-content/uploads/2026/04/1feb5f5f55177029ad0f8e5a77d1bb70.jpg",
-            "斉藤日向子": "https://espolada.com/wp-espolada/wp-content/uploads/2025/05/bc9a45d35a68a4011bfa3cc1a7cd09f2-1.jpg",
             "長木希果": "https://espolada.com/wp-espolada/wp-content/uploads/2026/04/61669d949cfbd29869b930a16972233b.jpg",
+            "斉藤日向子": "https://espolada.com/wp-espolada/wp-content/uploads/2025/05/bc9a45d35a68a4011bfa3cc1a7cd09f2-1.jpg",
             "武井柚香": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/ab0081e78f58eb95dcf61c057666b79e-1.jpg",
             "太田涼日": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/d5a2cf2850983753fb75585ee7ab68a2-1.jpg"
           }
         },
         "バルドラール浦安ラス・ボニータス": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "塚本夏希": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
             "中村美月": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
@@ -1503,7 +1503,7 @@
           }
         },
         "立川アスレティックFCレディース": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "平井成美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
             "尾田緩奈": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
@@ -1518,7 +1518,7 @@
           }
         },
         "SWHレディース西宮": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "高尾茜利": "https://www.swh2003.com/img/202627-13.jpg",
             "尾川奈穂": "https://www.swh2003.com/img/202627-14.jpg",
@@ -1536,15 +1536,15 @@
           }
         },
         "アルコ神戸": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "高橋京花": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
             "鈴木心菜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
             "伊藤沙世": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02808-2-768x512.jpg",
             "木村美桜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02887-768x512.jpg",
             "高畠早奈恵": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02890-768x512.jpg",
-            "中島菜月": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02829-2-edited-768x512.jpg",
             "野田桜菜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02836-2-1-768x512.jpg",
+            "中島菜月": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02829-2-edited-768x512.jpg",
             "三宅怜": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02816-2-768x512.jpg",
             "山川里佳子": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02880-768x512.jpg",
             "田中ちひろ": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02824-2-768x512.jpg",
@@ -1553,7 +1553,7 @@
           }
         },
         "ミネルバ宇部": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "田中夢": "https://www.minerva-ube.jp/image/2026_minervaube_19.png",
             "浜田莉那": "https://www.minerva-ube.jp/image/2026_minervaube_20.png",
@@ -1565,7 +1565,7 @@
           }
         },
         "フウガドールすみだレディース": {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "photos": {
             "蔀萌香": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1340x2010_v-frms_webp_f83c1416-bd26-4caa-87cb-cc5c6d1fd86f.jpg",
             "庄子彩": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_9482903a-6bac-46fc-a156-a4421cceb0ef.jpg",
@@ -1589,7 +1589,7 @@
         }
       },
       "number_cache": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "numbers": {
           "伊藤唯": "2",
           "齊藤日向子": "3",
@@ -1773,7 +1773,7 @@
         }
       }
     },
-    "updated_at": "2026-12-19T14:43:14.576717+00:00"
+    "updated_at": "2026-12-19T15:10:34.699516+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3515,13 +3515,13 @@
         }
       ]
     },
-    "updated_at": "2026-12-19T14:43:14.576717+00:00"
+    "updated_at": "2026-12-19T15:10:34.699516+00:00"
   },
   "BIRTHDAYS": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "v": 12,
     "manual": "af6e5989a0d7",
-    "updated_at": "2026-12-18T15:11:07.249616+00:00",
+    "updated_at": "2026-12-19T15:10:34.699516+00:00",
     "players": [
       {
         "team": "UNITED",
@@ -7032,7 +7032,7 @@
         "school": "",
         "position": "",
         "high_school": "Blue Ridge School",
-        "checked": "2026-12-19"
+        "checked": "2026-12-20"
       },
       "blowinds:51000668": {
         "team": "BLOWINDS",
@@ -9763,7 +9763,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-19T14:43:14.576717+00:00"
+    "updated_at": "2026-12-19T15:10:34.699516+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13596,12 +13596,12 @@
         }
       }
     },
-    "updated_at": "2026-12-19T14:43:14.576717+00:00"
+    "updated_at": "2026-12-19T15:10:34.699516+00:00"
   },
   "ALUMNI": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "v": 5,
-    "updated_at": "2026-12-18T15:11:07.249616+00:00",
+    "updated_at": "2026-12-19T15:10:34.699516+00:00",
     "players": [
       {
         "team": "RAC",
@@ -13611,7 +13611,7 @@
         "kind": "移籍",
         "dest": "バルドラール浦安ラス・ボニータス",
         "link": "https://ruck-fukui.com/archives/5721",
-        "photo": "",
+        "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
         "now": "バルドラール浦安ラス・ボニータス",
         "now_number": "10",
         "now_url": "https://w-fleague.jp/club/urayasu/",
@@ -13763,9 +13763,9 @@
     ]
   },
   "PHOTOS": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "v": 2,
-    "updated_at": "2026-12-18T15:11:07.249616+00:00",
+    "updated_at": "2026-12-19T15:10:34.699516+00:00",
     "teams": {
       "RAC": [
         {
