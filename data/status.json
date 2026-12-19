@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T23:03:40.063655+00:00",
+  "updated_at": "2026-12-19T23:23:13.493837+00:00",
   "steps": {
     "alerts": "success",
     "official": "success",
-    "schedule": "success",
+    "schedule": "failure",
     "results": "success",
     "previews": "success",
     "gamelp": "success"
