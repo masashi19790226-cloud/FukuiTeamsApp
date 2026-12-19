@@ -1,6 +1,24 @@
 [
   {
     "team": "VERCOSTA",
+    "detected_at": "2026-12-19T22:01:09.276220+00:00",
+    "id": "tag:google.com,2013:googlealerts/feed:17706011266207124326",
+    "title": "ヴェルコスタ福井、1部残留決定 ホッケー日本リーグ男子入れ替え戦、小矢部RED OXに勝利",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2776636&ct=ga&cd=CAIyHDJlYmU5MTE3NzQ4MzZiZDY6Y28uanA6amE6SlA&usg=AOvVaw3AfYeV-02cW27JuCt3PuG1",
+    "published": "2026-12-19T20:27:04Z",
+    "source": "Googleアラート"
+  },
+  {
+    "team": "VERCOSTA",
+    "detected_at": "2026-12-19T22:01:09.276220+00:00",
+    "id": "tag:google.com,2013:googlealerts/feed:4021269512274675984",
+    "title": "ヴェルコスタ、１部残留 入れ替え戦 小矢部に８－１ 日本Ｌ男子 佐伯郁が流れ - 福井新聞",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2776832&ct=ga&cd=CAIyHDJlYmU5MTE3NzQ4MzZiZDY6Y28uanA6amE6SlA&usg=AOvVaw03yLCBOeytgi-kDHu1Una_",
+    "published": "2026-12-19T20:18:06Z",
+    "source": "Googleアラート"
+  },
+  {
+    "team": "VERCOSTA",
     "detected_at": "2026-12-19T14:41:07.956026+00:00",
     "id": "tag:google.com,2013:googlealerts/feed:12046197126650286045",
     "title": "※ 2026.12.19 SAT 小矢部RED OX 1-8 ヴェルコスタ福井 D1昇格をかけて臨んだ入替戦。 結果 ...",
