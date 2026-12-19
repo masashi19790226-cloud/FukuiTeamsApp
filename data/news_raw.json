@@ -8,14 +8,6 @@
     "detected_at": "2026-11-04T21:01:08.186047+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:17499878963709640824",
-    "team": "BLOWINDS",
-    "title": "第7節 岐阜スゥープスvs福井ブローウィンズ 11/1 [B.ONE] - 動画配信 - U-NEXT",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://aeoncinema-video.unext.jp/live/browse/relation/LIV0000016593/live%3Faeon%3D1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0xnbMFjsoEWQOpJ65NWVH5",
-    "published": "2026-11-04T19:21:20Z",
-    "detected_at": "2026-11-04T21:41:14.782187+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13651495925040148261",
     "team": "BLOWINDS",
     "title": "WIN   #福井ブローウィンズ 78-75 #鹿児島レブナイズ 多くの皆様のご声援ありがとうございました",
@@ -8798,5 +8790,21 @@
     "source": "ORICON NEWS",
     "image": "https://www.bing.com/th?id=ONUT.hC-IETszNzhaPCDMlFdN0g&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-19T18:41:07.878489+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9613167902910370469",
+    "team": "THUNDER",
+    "title": "【マッチレポート】2026-27リーグH第9戦vs福井永平寺ブルーサンダー「日本選手権優勝の勢い ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://bravekings.com/archives/activitielist/261216_match-report&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw13ud47vapB2DIS47I76rbc",
+    "published": "2026-12-19T08:55:13Z",
+    "detected_at": "2026-12-19T19:41:06.579870+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4188371492227716285",
+    "team": "THUNDER",
+    "title": "【03/16(火) 19:00】福井永平寺ブルーサンダー vs トヨタ自動車東日本レガロッソ宮城のリセール ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ticketjam.jp/tickets/handball-men/event/1302382&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw0cW33geFfWzo4Mg2G3MjXI",
+    "published": "2026-12-19T03:15:24Z",
+    "detected_at": "2026-12-19T19:41:06.579897+00:00"
   }
 ]
