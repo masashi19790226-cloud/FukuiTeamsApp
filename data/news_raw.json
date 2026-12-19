@@ -8676,5 +8676,31 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.MLk_xfkFjW8WOkIVPd7OhA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-19T10:21:14.179477+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9285884894696919306",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、連勝ストップの要因は？BリーグONE第9節詳報 | バスケットボールライン.com",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://xn--eckzax5bza8b6eyera6fte.com/b-league/%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%25E3%2580%2581%25E9%2580%25A3%25E5%258B%259D%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%25E3%2581%25AE%25E8%25A6%2581%25E5%259B%25A0%25E3%2581%25AF%25EF%25BC%259Fb%25E3%2583%25AA/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3IYrQK6FrHxDst4zVFzm59",
+    "published": "2026-12-19T09:32:55Z",
+    "detected_at": "2026-12-19T10:41:09.193962+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:13956621136294013989",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、岐阜スゥープスに競り負け3連敗 バスケBリーグワン",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/reader/2776674&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3GN6BfdgFm5Ro2nWH0D4bI",
+    "published": "2026-12-19T09:17:00Z",
+    "detected_at": "2026-12-19T10:41:09.193977+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2776706",
+    "team": "BLOWINDS",
+    "title": "残り2分で追いつかれ…福井ブローウィンズ、岐阜スゥープスに ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2776706",
+    "published": "2026-12-19T02:30:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "",
+    "detected_at": "2026-12-19T10:41:09.675560+00:00"
   }
 ]
