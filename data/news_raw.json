@@ -8702,5 +8702,15 @@
     "source": "福井新聞ONLINE",
     "image": "",
     "detected_at": "2026-12-19T10:41:09.675560+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51989",
+    "team": "BLOWINDS",
+    "title": "【12/20（日） 岐阜スゥープス戦】観戦チケット「立ち見席」追加販売のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51989",
+    "published": "2026-12-19T09:00:00+09:00",
+    "detected_at": "2026-12-19T11:01:23.530129+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
   }
 ]
