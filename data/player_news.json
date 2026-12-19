@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T16:21:16.421830+00:00",
- "cursor": 97,
+ "updated_at": "2026-12-19T16:41:13.569286+00:00",
+ "cursor": 107,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1039,13 +1039,6 @@
     "link": "https://news.infoseek.co.jp/article/gekisaka_451793/",
     "published": "2026-05-20T11:58:00+00:00",
     "source": "楽天Infoseek",
-    "detected_at": "2026-11-16T16:15:06.989182+00:00"
-   },
-   {
-    "title": "[MOM1138]高松大DF辻岡招真(4年)_前日に兄がJ3→J1移籍「背中を追って ...",
-    "link": "https://web.gekisaka.jp/news/incolle/detail/%3F443037-443037-fl",
-    "published": "2025-12-19T13:19:00+00:00",
-    "source": "ゲキサカ",
     "detected_at": "2026-11-16T16:15:06.989182+00:00"
    }
   ],
