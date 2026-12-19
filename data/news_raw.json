@@ -16,14 +16,6 @@
     "detected_at": "2026-11-04T05:01:09.858151+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:16762053374040467866",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズ ルビオヘッドコーチとの契約を解除 - NHKニュース",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.web.nhk/newsweb/na/nd-20261104de70252&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw15SwYFAjGgvNbWDUSwv_G-",
-    "published": "2026-11-04T03:36:54Z",
-    "detected_at": "2026-11-04T05:01:09.858165+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:9489489395633146692",
     "team": "BLOWINDS",
     "title": "藤原 隆充 アソシエイトヘッドコーチ 役職変更のお知らせ - 福井ブローウィンズ",
@@ -8668,5 +8660,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fu_ei_bluethun/reposts&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw0xxv_K59tYwEoBBxIOkMnA",
     "published": "2026-12-18T17:23:55Z",
     "detected_at": "2026-12-19T02:21:06.519326+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51987",
+    "team": "BLOWINDS",
+    "title": "【BLOWINDS CREW】ボランティア交流イベント開催のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51987",
+    "published": "2026-12-17T09:00:00+09:00",
+    "detected_at": "2026-12-19T03:41:18.298564+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%83%9B%E3%82%99%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E7%94%A8.png"
   }
 ]
