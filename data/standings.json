@@ -195,30 +195,30 @@
         },
         {
           "team": "アルコ神戸",
-          "played": 13,
-          "win": 10,
+          "played": 14,
+          "win": 11,
           "draw": 0,
           "lose": 3,
-          "gf": 63,
+          "gf": 64,
           "ga": 22,
-          "points": 30,
-          "gd": 41,
-          "form": "●○●○○",
-          "record": "10勝3敗",
+          "points": 33,
+          "gd": 42,
+          "form": "○●○○○",
+          "record": "11勝3敗",
           "rank": 3
         },
         {
           "team": "フウガドールすみだレディース",
-          "played": 13,
+          "played": 14,
           "win": 7,
           "draw": 0,
-          "lose": 6,
+          "lose": 7,
           "gf": 46,
-          "ga": 47,
+          "ga": 48,
           "points": 21,
-          "gd": -1,
-          "form": "○○○●●",
-          "record": "7勝6敗",
+          "gd": -2,
+          "form": "○○●●●",
+          "record": "7勝7敗",
           "rank": 4
         },
         {
@@ -284,8 +284,8 @@
           "team": "アルコ神戸",
           "goals": 12,
           "pk": 0,
-          "shots": 58,
-          "games": 13,
+          "shots": 65,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02934-2-768x512.jpg",
           "number": "32"
         },
@@ -328,8 +328,8 @@
           "team": "アルコ神戸",
           "goals": 9,
           "pk": 0,
-          "shots": 36,
-          "games": 13,
+          "shots": 37,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02914-768x512.jpg",
           "number": "31"
         },
@@ -349,8 +349,8 @@
           "team": "アルコ神戸",
           "goals": 9,
           "pk": 0,
-          "shots": 87,
-          "games": 13,
+          "shots": 90,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02808-2-768x512.jpg",
           "number": "4"
         },
@@ -434,8 +434,8 @@
           "team": "フウガドールすみだレディース",
           "goals": 7,
           "pk": 0,
-          "shots": 50,
-          "games": 11,
+          "shots": 57,
+          "games": 12,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1545x2318_v-frms_webp_7859de3e-98bc-4707-834e-ac7773cfb098.jpg",
           "number": "9"
         },
@@ -478,7 +478,7 @@
           "goals": 6,
           "pk": 0,
           "shots": 25,
-          "games": 13,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_e2eb8ecb-e1a1-4cc8-af7e-1561256e3f22.jpg",
           "number": "24"
         },
@@ -488,21 +488,10 @@
           "team": "アルコ神戸",
           "goals": 6,
           "pk": 0,
-          "shots": 27,
-          "games": 13,
+          "shots": 28,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02887-768x512.jpg",
           "number": "20"
-        },
-        {
-          "rank": 19,
-          "name": "高畠 早奈恵",
-          "team": "アルコ神戸",
-          "goals": 6,
-          "pk": 0,
-          "shots": 28,
-          "games": 13,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02890-768x512.jpg",
-          "number": "21"
         },
         {
           "rank": 19,
@@ -526,6 +515,17 @@
           "games": 13,
           "photo": "https://espolada.com/wp-espolada/wp-content/uploads/2025/06/84dac01f4466b8da3fd82359eefb2263-1.jpg",
           "number": "16"
+        },
+        {
+          "rank": 19,
+          "name": "高畠 早奈恵",
+          "team": "アルコ神戸",
+          "goals": 6,
+          "pk": 0,
+          "shots": 33,
+          "games": 14,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02890-768x512.jpg",
+          "number": "21"
         },
         {
           "rank": 19,
@@ -576,8 +576,8 @@
           "team": "フウガドールすみだレディース",
           "goals": 5,
           "pk": 0,
-          "shots": 27,
-          "games": 13,
+          "shots": 28,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_f6e10019-1639-4014-be4d-2e59f0c3926f.jpg",
           "number": "21"
         },
@@ -595,12 +595,23 @@
         },
         {
           "rank": 29,
+          "name": "野田 桜菜",
+          "team": "アルコ神戸",
+          "goals": 5,
+          "pk": 0,
+          "shots": 31,
+          "games": 14,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02836-2-1-768x512.jpg",
+          "number": "9"
+        },
+        {
+          "rank": 29,
           "name": "玉川 華帆",
           "team": "フウガドールすみだレディース",
           "goals": 5,
           "pk": 0,
-          "shots": 34,
-          "games": 11,
+          "shots": 37,
+          "games": 12,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_14ed1885-e058-4ed0-9374-e36f533c5299.jpg",
           "number": "23"
         },
@@ -622,8 +633,8 @@
           "team": "フウガドールすみだレディース",
           "goals": 5,
           "pk": 1,
-          "shots": 43,
-          "games": 13,
+          "shots": 46,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_60b00a8e-85f7-432c-9a7c-6bbe69a5720d.jpg",
           "number": "13"
         },
@@ -644,8 +655,8 @@
           "team": "アルコ神戸",
           "goals": 5,
           "pk": 0,
-          "shots": 47,
-          "games": 13,
+          "shots": 49,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02829-2-edited-768x512.jpg",
           "number": "8"
         },
@@ -661,7 +672,7 @@
           "number": "8"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "伊藤 沙莉",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -672,7 +683,7 @@
           "number": "4"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "小倉 杏梨沙",
           "team": "立川アスレティックFCレディース",
           "goals": 4,
@@ -683,18 +694,18 @@
           "number": "23"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "吉田 恋々菜",
           "team": "フウガドールすみだレディース",
           "goals": 4,
           "pk": 0,
           "shots": 17,
-          "games": 13,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_26030724-0b8e-4ad2-94cf-1fe287849d98.jpg",
           "number": "6"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "小川 汐音",
           "team": "アニージャ湘南",
           "goals": 4,
@@ -704,7 +715,7 @@
           "number": "25"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "濵田 莉那",
           "team": "ミネルバ宇部",
           "goals": 4,
@@ -715,7 +726,7 @@
           "number": "20"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "米田 夢宝",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 4,
@@ -725,7 +736,7 @@
           "number": "9"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "青木 友梨香",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -735,18 +746,7 @@
           "number": "36"
         },
         {
-          "rank": 38,
-          "name": "野田 桜菜",
-          "team": "アルコ神戸",
-          "goals": 4,
-          "pk": 0,
-          "shots": 25,
-          "games": 13,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02836-2-1-768x512.jpg",
-          "number": "9"
-        },
-        {
-          "rank": 38,
+          "rank": 39,
           "name": "仲井 里奈",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -756,7 +756,7 @@
           "number": "17"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "山森 しおん",
           "team": "福井丸岡ラック",
           "goals": 4,
@@ -768,7 +768,7 @@
           "position": "FP"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "土谷 美晴",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -779,18 +779,18 @@
           "number": "31"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "肥尾 明里",
           "team": "フウガドールすみだレディース",
           "goals": 4,
           "pk": 0,
-          "shots": 41,
-          "games": 13,
+          "shots": 43,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1351x2027_v-frms_webp_1557c84e-0e04-49a3-af04-fe39f5b46670.jpg",
           "number": "14"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "長木 希果",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -848,21 +848,10 @@
           "team": "フウガドールすみだレディース",
           "goals": 3,
           "pk": 0,
-          "shots": 20,
-          "games": 13,
+          "shots": 21,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_2a9a9677-efeb-4987-9160-5ba631879bd7.jpg",
           "number": "10"
-        },
-        {
-          "rank": 51,
-          "name": "三宅 怜",
-          "team": "アルコ神戸",
-          "goals": 3,
-          "pk": 0,
-          "shots": 22,
-          "games": 13,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02816-2-768x512.jpg",
-          "number": "5"
         },
         {
           "rank": 51,
@@ -872,6 +861,17 @@
           "pk": 0,
           "shots": 23,
           "games": 7
+        },
+        {
+          "rank": 51,
+          "name": "三宅 怜",
+          "team": "アルコ神戸",
+          "goals": 3,
+          "pk": 0,
+          "shots": 23,
+          "games": 14,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02816-2-768x512.jpg",
+          "number": "5"
         },
         {
           "rank": 51,
@@ -907,17 +907,6 @@
         },
         {
           "rank": 51,
-          "name": "山川 里佳子",
-          "team": "アルコ神戸",
-          "goals": 3,
-          "pk": 0,
-          "shots": 51,
-          "games": 13,
-          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02880-768x512.jpg",
-          "number": "19"
-        },
-        {
-          "rank": 51,
           "name": "舘山 香緒里",
           "team": "アニージャ湘南",
           "goals": 3,
@@ -928,12 +917,23 @@
         },
         {
           "rank": 51,
+          "name": "山川 里佳子",
+          "team": "アルコ神戸",
+          "goals": 3,
+          "pk": 0,
+          "shots": 55,
+          "games": 14,
+          "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02880-768x512.jpg",
+          "number": "19"
+        },
+        {
+          "rank": 51,
           "name": "田中 ちひろ",
           "team": "アルコ神戸",
           "goals": 3,
           "pk": 0,
           "shots": 68,
-          "games": 12,
+          "games": 13,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02824-2-768x512.jpg",
           "number": "7"
         },
@@ -944,7 +944,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 4,
-          "games": 13,
+          "games": 14,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_9482903a-6bac-46fc-a156-a4421cceb0ef.jpg",
           "number": "2"
         },
@@ -978,7 +978,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 9,
-          "games": 7,
+          "games": 8,
           "photo": "https://arco-kobe.com/wp-content/uploads/2026/05/DSC02862-2-edited-768x512.jpg",
           "number": "17"
         },
@@ -1230,17 +1230,6 @@
         },
         {
           "rank": 86,
-          "name": "原川 菜々子",
-          "team": "フウガドールすみだレディース",
-          "goals": 1,
-          "pk": 0,
-          "shots": 5,
-          "games": 2,
-          "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1489x2233_v-frms_webp_77d8950e-028e-437f-895e-32bbee492007.jpg",
-          "number": "19"
-        },
-        {
-          "rank": 86,
           "name": "塚本 明日香",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1260,6 +1249,17 @@
           "games": 8,
           "photo": "https://www.minerva-ube.jp/image/2026_minervaube_29.png",
           "number": "29"
+        },
+        {
+          "rank": 86,
+          "name": "原川 菜々子",
+          "team": "フウガドールすみだレディース",
+          "goals": 1,
+          "pk": 0,
+          "shots": 6,
+          "games": 3,
+          "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1489x2233_v-frms_webp_77d8950e-028e-437f-895e-32bbee492007.jpg",
+          "number": "19"
         },
         {
           "rank": 86,
@@ -1329,7 +1329,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 11,
-          "games": 12,
+          "games": 13,
           "photo": "https://storage.googleapis.com/studio-design-asset-files/projects/BVqXYzv8aR/s-1327x1991_v-frms_webp_99b69d5a-dbd8-4bc5-b37a-eced47148ab7.jpg",
           "number": "7"
         },
@@ -1339,8 +1339,8 @@
           "team": "アルコ神戸",
           "goals": 1,
           "pk": 0,
-          "shots": 11,
-          "games": 13,
+          "shots": 12,
+          "games": 14,
           "photo": "https://arco-kobe.com/wp-content/uploads/2024/06/DSC02796-2-768x512.jpg",
           "number": "1"
         },
@@ -1763,7 +1763,7 @@
         }
       }
     },
-    "updated_at": "2026-12-19T09:03:16.331154+00:00"
+    "updated_at": "2026-12-19T09:23:32.606651+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3505,7 +3505,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-19T09:03:16.331154+00:00"
+    "updated_at": "2026-12-19T09:23:32.606651+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-19",
@@ -9753,7 +9753,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-19T09:03:16.331154+00:00"
+    "updated_at": "2026-12-19T09:23:32.606651+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13586,7 +13586,7 @@
         }
       }
     },
-    "updated_at": "2026-12-19T09:03:16.331154+00:00"
+    "updated_at": "2026-12-19T09:23:32.606651+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-19",
