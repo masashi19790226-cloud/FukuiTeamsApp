@@ -8872,5 +8872,29 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.ZrBRncn0O1XHm2PWFxPANw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-20T10:21:07.992810+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10603806151197800006",
+    "team": "BLOWINDS",
+    "title": "福井丸岡ＲＵＣＫ惜敗 初のブローウィンズと同日同会場で試合 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2777238&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2pSFoURlh2bxn0APNRedwG",
+    "published": "2026-12-20T10:30:43Z",
+    "detected_at": "2026-12-20T10:41:13.159119+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2189597572442938229",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの新戦力が躍動…岐阜を下し連敗脱出 バスケBリーグワン第16節",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2777162&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0XZY5Pvo0cTtCnqZtQuo-h",
+    "published": "2026-12-20T09:07:12Z",
+    "detected_at": "2026-12-20T10:41:13.159147+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:4561296676317713747",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの新戦力が躍動…岐阜を下し連敗脱出 バスケBリーグワン第16節 - UQライフ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.uqmobile.jp/detail/1/2/5/10211_5_r_20261220_1797755756898844&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3YYar2NyZiqKL6bmVd5M9b",
+    "published": "2026-12-20T08:50:51Z",
+    "detected_at": "2026-12-20T10:41:13.159161+00:00"
   }
 ]
