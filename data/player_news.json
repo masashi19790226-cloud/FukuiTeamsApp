@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T23:21:18.688879+00:00",
- "cursor": 8,
+ "updated_at": "2026-12-20T13:21:25.183046+00:00",
+ "cursor": 32,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -99,6 +99,13 @@
   ],
   "BLOWINDS|ドゥシャンリスティッチ": [
    {
+    "title": "福井ブローウィンズ勝利、連敗脱出 ホームの岐阜戦、前日の逆転 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777097",
+    "published": "2026-12-20T00:11:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T12:41:19.415279+00:00"
+   },
+   {
     "title": "中盤まで互角、終盤シュート精度落ち…福井ブローウィンズ3連勝 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2758582",
     "published": "2026-11-28T00:30:00+00:00",
@@ -156,6 +163,13 @@
    }
   ],
   "BLOWINDS|ヒシグバータルオーギル": [
+   {
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 B ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2772934",
+    "published": "2026-12-15T04:40:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T12:41:19.415279+00:00"
+   },
    {
     "title": "ヒシグバータル・オーギル 選手「B.ONE/B.NEXT SELECTED WEST」選出のお ...",
     "link": "https://www.fukuiblowinds.com/news/detail/id=51898",
@@ -584,6 +598,13 @@
     "published": "2026-05-19T21:12:00+00:00",
     "source": "Yahoo!ニュース",
     "detected_at": "2026-11-16T17:41:27.095754+00:00"
+   },
+   {
+    "title": "藤永佳昭が富山グラウジーズを退団…すでに移籍先決定「新たな ...",
+    "link": "https://news.yahoo.co.jp/articles/b1eb15d1d51208fa09ff5418c5e7faa8e06f7801",
+    "published": "2026-05-19T21:07:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-20T03:21:27.005452+00:00"
    }
   ],
   "BLOWINDS|西野曜": [
@@ -618,6 +639,20 @@
   ],
   "BLOWINDS|高橋育実": [
    {
+    "title": "福井ブローウィンズの新戦力が躍動…岐阜を下し連敗脱出 バスケB ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777162",
+    "published": "2026-12-20T00:29:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T13:21:25.183046+00:00"
+   },
+   {
+    "title": "福井ブローウィンズ勝利、連敗脱出 ホームの岐阜戦、前日の逆転 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777097",
+    "published": "2026-12-20T00:11:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T13:21:25.183046+00:00"
+   },
+   {
     "title": "プレーで地元を盛り上げる気持ちがより強く 福井ブローウィンズの ...",
     "link": "https://www.47news.jp/14755543.html",
     "published": "2026-08-05T22:05:00+00:00",
@@ -644,6 +679,13 @@
     "published": "2026-06-12T04:10:00+00:00",
     "source": "Fukui Shimbun",
     "detected_at": "2026-11-16T14:01:24.369970+00:00"
+   },
+   {
+    "title": "福井ブローウィンズに香川ファイブアローズから28歳SG加入 高橋 ...",
+    "link": "https://www.47news.jp/14460045.html",
+    "published": "2026-06-12T04:10:00+00:00",
+    "source": "47NEWS",
+    "detected_at": "2026-12-20T13:21:25.183046+00:00"
    },
    {
     "title": "【香川ファイブアローズ】2025-26シーズン 高橋育実選手 契約満了の ...",
@@ -883,6 +925,20 @@
   ],
   "UNITED|廣岡睦樹": [
    {
+    "title": "廣岡主将が移籍、2選手契約更新 サッカー福井U",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2776835",
+    "published": "2026-12-19T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T01:01:22.582362+00:00"
+   },
+   {
+    "title": "サッカー福井ユナイテッド、主将のMF廣岡が移籍へ 2選手とは契約更新",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2776720",
+    "published": "2026-12-19T03:20:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-19T11:41:22.044485+00:00"
+   },
+   {
     "title": "福井ユナイテッド「来年さらにパワーアップ」 福井で今季の報告会",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2768587",
     "published": "2026-12-09T16:00:00+00:00",
@@ -982,6 +1038,13 @@
     "published": "2026-07-09T13:04:00+00:00",
     "source": "中日新聞",
     "detected_at": "2026-11-16T16:15:06.989182+00:00"
+   },
+   {
+    "title": "高森町出身の山雅・萩原選手に教わるサッカー 地元児童「まね ...",
+    "link": "https://www.shinmai.co.jp/news/article/gf01d55qnk6fm43p2oigb4ug",
+    "published": "2025-12-24T01:37:00+00:00",
+    "source": "信濃毎日新聞デジタル",
+    "detected_at": "2026-12-19T07:01:00.215744+00:00"
    }
   ],
   "UNITED|辻岡招真": [
@@ -1025,13 +1088,6 @@
     "link": "https://news.infoseek.co.jp/article/gekisaka_451793/",
     "published": "2026-05-20T11:58:00+00:00",
     "source": "楽天Infoseek",
-    "detected_at": "2026-11-16T16:15:06.989182+00:00"
-   },
-   {
-    "title": "[MOM1138]高松大DF辻岡招真(4年)_前日に兄がJ3→J1移籍「背中を追って ...",
-    "link": "https://web.gekisaka.jp/news/incolle/detail/%3F443037-443037-fl",
-    "published": "2025-12-19T13:19:00+00:00",
-    "source": "ゲキサカ",
     "detected_at": "2026-11-16T16:15:06.989182+00:00"
    }
   ],

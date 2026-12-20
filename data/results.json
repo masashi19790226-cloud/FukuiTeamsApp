@@ -1571,5 +1571,95 @@
         "opp": 20
       }
     ]
+  },
+  "vc09": {
+    "my_score": 8,
+    "opponent_score": 1,
+    "checked_at": "2026-12-19T05:02:33.184367",
+    "source_url": "https://hjl-hockey.tv/match_detail/?matchID=13752",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "2Q",
+        "my": 4,
+        "opp": 0
+      },
+      {
+        "label": "3Q",
+        "my": 1,
+        "opp": 0
+      },
+      {
+        "label": "4Q",
+        "my": 2,
+        "opp": 1
+      }
+    ]
+  },
+  "bw52": {
+    "my_score": 66,
+    "opponent_score": 70,
+    "checked_at": "2026-12-19T09:02:01.082729",
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507487",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 19,
+        "opp": 18
+      },
+      {
+        "label": "2Q",
+        "my": 6,
+        "opp": 15
+      },
+      {
+        "label": "3Q",
+        "my": 26,
+        "opp": 20
+      },
+      {
+        "label": "4Q",
+        "my": 15,
+        "opp": 17
+      }
+    ]
+  },
+  "bw53": {
+    "my_score": 81,
+    "opponent_score": 59,
+    "checked_at": "2026-12-20T06:02:04.936388",
+    "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507488",
+    "periods": [
+      {
+        "label": "1Q",
+        "my": 23,
+        "opp": 21
+      },
+      {
+        "label": "2Q",
+        "my": 22,
+        "opp": 12
+      },
+      {
+        "label": "3Q",
+        "my": 9,
+        "opp": 10
+      },
+      {
+        "label": "4Q",
+        "my": 27,
+        "opp": 16
+      }
+    ]
+  },
+  "rc14": {
+    "my_score": 0,
+    "opponent_score": 1,
+    "checked_at": "2026-12-20T10:01:58.718045",
+    "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
   }
 }
