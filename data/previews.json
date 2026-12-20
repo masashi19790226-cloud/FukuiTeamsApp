@@ -1,42 +1,42 @@
 {
-  "bw53": {
-    "game_id": "bw53",
+  "bw21": {
+    "game_id": "bw21",
     "team": "BLOWINDS",
     "my": {
       "label": "福井",
       "record": "11勝15敗",
-      "form": "●○●●●",
+      "form": "○●●●○",
       "rank": "中地区 4位"
     },
     "opp": {
-      "label": "岐阜",
-      "record": "7勝20敗",
-      "rank": "中地区 5位",
-      "form": "●●○●○"
+      "label": "鹿児島",
+      "record": "10勝14敗",
+      "rank": "南地区 3位",
+      "form": "●●○●●"
     },
-    "last_meeting": "12/19 ●66-70",
+    "last_meeting": "11/4 ○78-75",
     "key_players": [
       {
-        "number": "4",
-        "name": "タイラー・ワイドマン",
+        "number": "23",
+        "name": "アンソニー・ゲインズ・ジュニア",
+        "position": "SG/SF",
+        "stat": "平均16.9点"
+      },
+      {
+        "number": "31",
+        "name": "ケビン・ラーセン",
         "position": "C/PF",
-        "stat": "平均15.3点"
+        "stat": "平均9.5リバウンド"
       },
       {
-        "number": "32",
-        "name": "ブレイク・プレストン",
-        "position": "PF",
-        "stat": "平均11.3リバウンド"
-      },
-      {
-        "number": "33",
-        "name": "ニコラス・ホーンズビー",
-        "position": "SF",
-        "stat": "平均4.7アシスト"
+        "number": "9",
+        "name": "藤本 巧太",
+        "position": "PG",
+        "stat": "平均4.5アシスト"
       }
     ],
-    "players_note": "今季27試合の成績から",
-    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=1363",
+    "players_note": "今季24試合の成績から",
+    "opp_link": "https://www.bleague.jp/club_detail/?TeamID=725",
     "h2h_checked": true,
     "my_key_players": [
       {
@@ -59,9 +59,9 @@
       }
     ],
     "my_players_note": "今季26試合の成績から",
-    "opp_team_id": "1363",
-    "summary": "福井は直近5試合で1勝4敗。岐阜は7勝20敗。前回対戦は12/19 ●66-70。岐阜は#4 タイラー・ワイドマン(平均15.3点)に注意。",
-    "updated_at": "2026-12-20T05:42:57.755321+00:00"
+    "opp_team_id": "725",
+    "summary": "福井は直近5試合で2勝3敗。鹿児島は10勝14敗。前回対戦は11/4 ○78-75。鹿児島は#23 アンソニー・ゲインズ・ジュニア(平均16.9点)に注意。",
+    "updated_at": "2026-12-20T06:03:27.906222+00:00"
   },
   "rc14": {
     "game_id": "rc14",
@@ -102,7 +102,7 @@
     "players_note": "女子Fリーグ公式の得点ランキングから",
     "opp_link": "https://w-fleague.jp/club/nishinomiya/",
     "summary": "丸岡は直近5試合で1勝2敗2分。SWHレディース西宮は12勝0敗1分。前回対戦は8/2 ●1-4。SWHレディース西宮は#13 高尾 茜利(今季10得点)に注意。",
-    "updated_at": "2026-12-20T05:42:57.755471+00:00"
+    "updated_at": "2026-12-20T06:03:27.906407+00:00"
   },
   "th10": {
     "game_id": "th10",
@@ -146,6 +146,6 @@
     "players_note": "リーグH公式の試合ごとの記録から数えた今季の得点",
     "opp_link": "https://leagueh.jp/team/dreams/profile/",
     "summary": "14位の福井永平寺と10位の富山ドリームスの対戦。福井永平寺は直近5試合で2勝3敗。富山ドリームスは3勝6敗。富山ドリームスは#5 高尾 将吾(今季37得点)に注意。",
-    "updated_at": "2026-12-20T05:42:57.755650+00:00"
+    "updated_at": "2026-12-20T06:03:27.906664+00:00"
   }
 }
