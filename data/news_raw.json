@@ -8750,5 +8750,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-19T21:21:10.597094+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7985661811944375908",
+    "team": "BLOWINDS",
+    "title": "B.LEAGUE 2026-27 横浜エクセレンス vs 福井ブローウィンズ（3月28日）",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=http://matsurievent.sustia.co.jp/event/b-league-2026-27-%25E6%25A8%25AA%25E6%25B5%259C%25E3%2582%25A8%25E3%2582%25AF%25E3%2582%25BB%25E3%2583%25AC%25E3%2583%25B3%25E3%2582%25B9-vs-%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%25EF%25BC%25883%25E6%259C%258828/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw21iNwy3kiKG7DXNWYlE-er",
+    "published": "2026-12-19T21:45:19Z",
+    "detected_at": "2026-12-20T00:41:08.757741+00:00"
   }
 ]
