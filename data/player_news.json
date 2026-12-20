@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T23:01:21.357700+00:00",
- "cursor": 18,
+ "updated_at": "2026-12-20T23:21:18.602134+00:00",
+ "cursor": 28,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -623,6 +623,13 @@
   ],
   "BLOWINDS|西野曜": [
    {
+    "title": "福井、連敗脱す 岐阜に81－59 意思統一、岡本が旗印 戦い方 認識 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777360",
+    "published": "2026-12-20T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T23:21:18.602134+00:00"
+   },
+   {
     "title": "中盤まで互角、終盤シュート精度落ち…福井ブローウィンズ3連勝 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2758582",
     "published": "2026-11-28T00:30:00+00:00",
@@ -652,6 +659,13 @@
    }
   ],
   "BLOWINDS|高橋育実": [
+   {
+    "title": "福井、連敗脱す 岐阜に81－59 意思統一、岡本が旗印 戦い方 認識 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777360",
+    "published": "2026-12-20T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T23:21:18.602134+00:00"
+   },
    {
     "title": "福井ブローウィンズの新戦力が躍動…岐阜を下し連敗脱出 バスケB ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2777162",
