@@ -1,0 +1,50 @@
+{
+  "UNITED": {
+    "next_season": "2027",
+    "until": "2027-03-01",
+    "updated_at": "2026-12-20T23:03:33+09:00",
+    "source_url": "https://fukuiunited.co.jp/news/",
+    "players": [
+      {
+        "name": "加納 大",
+        "status": "leave",
+        "note": "期限付き移籍満了",
+        "date": "2026-12-15",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7154"
+      },
+      {
+        "name": "今道 恭",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "山口 哲平",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "和田 俊星",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "廣岡 睦樹",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7174"
+      },
+      {
+        "name": "清水 雅仁",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      }
+    ],
+    "last_news_id": 7139,
+    "auto": []
+  }
+}
