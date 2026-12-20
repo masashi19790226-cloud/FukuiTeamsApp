@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T12:21:25.987871+00:00",
- "cursor": 2,
+ "updated_at": "2026-12-20T12:41:19.415279+00:00",
+ "cursor": 12,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -99,6 +99,13 @@
   ],
   "BLOWINDS|ドゥシャンリスティッチ": [
    {
+    "title": "福井ブローウィンズ勝利、連敗脱出 ホームの岐阜戦、前日の逆転 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777097",
+    "published": "2026-12-20T00:11:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T12:41:19.415279+00:00"
+   },
+   {
     "title": "中盤まで互角、終盤シュート精度落ち…福井ブローウィンズ3連勝 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2758582",
     "published": "2026-11-28T00:30:00+00:00",
@@ -156,6 +163,13 @@
    }
   ],
   "BLOWINDS|ヒシグバータルオーギル": [
+   {
+    "title": "福井ブローウィンズ、残り1分で逆転許す 東京ユナイテッドに黒星 B ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2772934",
+    "published": "2026-12-15T04:40:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T12:41:19.415279+00:00"
+   },
    {
     "title": "ヒシグバータル・オーギル 選手「B.ONE/B.NEXT SELECTED WEST」選出のお ...",
     "link": "https://www.fukuiblowinds.com/news/detail/id=51898",
