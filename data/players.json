@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-20T18:43:22.946981+00:00",
+    "updated_at": "2026-12-20T19:19:14.979955+00:00",
     "players": [
       {
         "number": "1",
@@ -1143,12 +1143,12 @@
         "three_pct": "40.3%",
         "ft_pct": "45.5%",
         "eff": "21.7",
-        "fgm": "120",
-        "fga": "230",
-        "three_m": "27",
-        "three_a": "70",
-        "ftm": "23",
-        "fta": "52",
+        "fgm": "130",
+        "fga": "244",
+        "three_m": "29",
+        "three_a": "72",
+        "ftm": "25",
+        "fta": "55",
         "game_log": [
           {
             "date": "2026-12-20",
@@ -2130,10 +2130,10 @@
         "three_pct": "36.0%",
         "ft_pct": "60.0%",
         "eff": "2.1",
-        "fgm": "23",
-        "fga": "61",
-        "three_m": "16",
-        "three_a": "46",
+        "fgm": "25",
+        "fga": "65",
+        "three_m": "18",
+        "three_a": "50",
         "ftm": "3",
         "fta": "5",
         "game_log": [
@@ -3356,12 +3356,12 @@
         "type": "BO",
         "g": "22",
         "v": {
-          "fgm": "120",
-          "fga": "230",
-          "three_m": "27",
-          "three_a": "70",
-          "ftm": "23",
-          "fta": "52"
+          "fgm": "130",
+          "fga": "244",
+          "three_m": "29",
+          "three_a": "72",
+          "ftm": "25",
+          "fta": "55"
         },
         "log": [
           {
@@ -4075,10 +4075,10 @@
         "type": "BO",
         "g": "25",
         "v": {
-          "fgm": "23",
-          "fga": "61",
-          "three_m": "16",
-          "three_a": "46",
+          "fgm": "25",
+          "fga": "65",
+          "three_m": "18",
+          "three_a": "50",
           "ftm": "3",
           "fta": "5"
         },
@@ -4952,7 +4952,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=725&tab=1",
-    "updated_at": "2026-12-20T18:43:26.375657+00:00",
+    "updated_at": "2026-12-20T19:19:54.030603+00:00",
     "players": [
       {
         "number": "0",
@@ -5231,8 +5231,8 @@
         "three_pct": "39.5%",
         "ft_pct": "100.0%",
         "eff": "3.1",
-        "fgm": "24",
-        "fga": "61",
+        "fgm": "27",
+        "fga": "64",
         "three_m": "15",
         "three_a": "38",
         "ftm": "12",
@@ -6963,8 +6963,8 @@
         "type": "BO",
         "g": "20",
         "v": {
-          "fgm": "24",
-          "fga": "61",
+          "fgm": "27",
+          "fga": "64",
           "three_m": "15",
           "three_a": "38",
           "ftm": "12",
