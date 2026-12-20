@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T00:41:27.197891+00:00",
- "cursor": 83,
+ "updated_at": "2026-12-20T01:01:22.582362+00:00",
+ "cursor": 93,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -882,6 +882,13 @@
    }
   ],
   "UNITED|廣岡睦樹": [
+   {
+    "title": "廣岡主将が移籍、2選手契約更新 サッカー福井U",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2776835",
+    "published": "2026-12-19T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2026-12-20T01:01:22.582362+00:00"
+   },
    {
     "title": "サッカー福井ユナイテッド、主将のMF廣岡が移籍へ 2選手とは契約更新",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2776720",
