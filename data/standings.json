@@ -308,6 +308,7 @@
           "pk": 0,
           "shots": 60,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
           "number": "18"
         },
         {
@@ -457,6 +458,7 @@
           "pk": 0,
           "shots": 63,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
           "number": "19"
         },
         {
@@ -677,6 +679,7 @@
           "pk": 0,
           "shots": 91,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l08.jpg",
           "number": "8"
         },
         {
@@ -698,6 +701,7 @@
           "pk": 0,
           "shots": 16,
           "games": 7,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l23.jpg",
           "number": "23"
         },
         {
@@ -1006,7 +1010,8 @@
           "goals": 2,
           "pk": 0,
           "shots": 12,
-          "games": 6
+          "games": 6,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l10.jpg"
         },
         {
           "rank": 65,
@@ -1124,6 +1129,7 @@
           "pk": 0,
           "shots": 26,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l04.jpg",
           "number": "4"
         },
         {
@@ -1144,6 +1150,7 @@
           "pk": 0,
           "shots": 27,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l05.jpg",
           "number": "5"
         },
         {
@@ -1196,6 +1203,7 @@
           "pk": 0,
           "shots": 2,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l25.jpg",
           "number": "25"
         },
         {
@@ -1299,6 +1307,7 @@
           "pk": 0,
           "shots": 6,
           "games": 8,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l33.jpg",
           "number": "33"
         },
         {
@@ -1331,6 +1340,7 @@
           "pk": 0,
           "shots": 8,
           "games": 4,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/12/uetsu.png",
           "number": "29"
         },
         {
@@ -1405,6 +1415,7 @@
           "pk": 0,
           "shots": 18,
           "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l07.jpg",
           "number": "7"
         },
         {
@@ -1467,7 +1478,7 @@
         "福井丸岡ラック": "ok",
         "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
         "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "0人・得点表に0人",
+        "立川アスレティックFCレディース": "11人・得点表に11人",
         "SWHレディース西宮": "13人(前回の分)・得点表に13人",
         "アルコ神戸": "12人(前回の分)・得点表に12人",
         "ミネルバ宇部": "7人(前回の分)・得点表に7人",
@@ -1504,7 +1515,19 @@
         },
         "立川アスレティックFCレディース": {
           "date": "2026-12-21",
-          "photos": {}
+          "photos": {
+            "平井成美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
+            "尾田緩奈": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
+            "中村みづき": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l08.jpg",
+            "小倉杏梨沙": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l23.jpg",
+            "松木里緒": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l10.jpg",
+            "米山涼美": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l04.jpg",
+            "鈴木里歩": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l05.jpg",
+            "愛沢南": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l25.jpg",
+            "宮下みのり": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l33.jpg",
+            "上津原千賀": "https://tachikawa-athletic.jp/wp-content/uploads/2026/12/uetsu.png",
+            "勝又野乃花": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l07.jpg"
+          }
         },
         "SWHレディース西宮": {
           "date": "2026-12-21",
@@ -1762,7 +1785,7 @@
         }
       }
     },
-    "updated_at": "2026-12-20T15:22:46.211498+00:00"
+    "updated_at": "2026-12-20T15:43:40.972995+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3504,7 +3527,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-20T15:22:46.211498+00:00"
+    "updated_at": "2026-12-20T15:43:40.972995+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-21",
@@ -9752,7 +9775,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-20T15:22:46.211498+00:00"
+    "updated_at": "2026-12-20T15:43:40.972995+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -13717,7 +13740,7 @@
         }
       }
     },
-    "updated_at": "2026-12-20T15:22:46.211498+00:00"
+    "updated_at": "2026-12-20T15:43:40.972995+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-21",
