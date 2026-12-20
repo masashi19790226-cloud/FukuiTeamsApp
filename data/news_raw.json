@@ -8758,5 +8758,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://kumin.news/fukui/fukui/articles/1303360&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0FHJI196As7z-aJyFNnl7g",
     "published": "2026-12-19T16:17:01Z",
     "detected_at": "2026-12-20T04:41:05.487497+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7802735245123565486",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの新ヘッドコーチに中堀純希氏が就任",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/dkan-gallery/2739566&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2hBSEongnk6ZhWoaMn8yzd",
+    "published": "2026-12-20T02:33:51Z",
+    "detected_at": "2026-12-20T05:21:06.267997+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/reader/2776674",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、岐阜スゥープスに競り負け3連敗 バスケB ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/reader/2776674",
+    "published": "2026-12-19T01:55:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.MLk_xfkFjW8WOkIVPd7OhA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-20T05:21:06.958865+00:00"
   }
 ]
