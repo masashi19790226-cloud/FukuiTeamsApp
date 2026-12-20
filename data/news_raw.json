@@ -8918,5 +8918,25 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.p8Gex7qkkak6kk2yTuKZfQ&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-20T20:53:54.791946+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2777357",
+    "team": "RAC",
+    "title": "丸岡RUCK惜敗 フットサル 女子Fリーグ 西宮に0－1 無敗女王に圧力 ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777357",
+    "published": "2026-12-20T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.p8Gex7qkkak6kk2yTuKZfQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-20T21:21:11.654222+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2777355",
+    "team": "THUNDER",
+    "title": "富山に競り勝ち福井永平寺3勝 ハンドボール リーグH",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2777355",
+    "published": "2026-12-20T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-20T21:21:12.686884+00:00"
   }
 ]
