@@ -1,6 +1,15 @@
 [
   {
     "team": "VERCOSTA",
+    "detected_at": "2026-12-20T22:38:56.574865+00:00",
+    "id": "tag:google.com,2013:googlealerts/feed:7364950238606605864",
+    "title": "ヴェルコスタ、１部残留 入れ替え戦 小矢部に８－１ 日本Ｌ男子 佐伯郁が流れ - 福井新聞",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/reader/2776832&ct=ga&cd=CAIyHDJlYmU5MTE3NzQ4MzZiZDY6Y28uanA6amE6SlA&usg=AOvVaw20iHg49lFo7BLZzv9iCxwj",
+    "published": "2026-12-20T02:45:16Z",
+    "source": "Googleアラート"
+  },
+  {
+    "team": "VERCOSTA",
     "detected_at": "2026-12-19T22:01:09.276220+00:00",
     "id": "tag:google.com,2013:googlealerts/feed:17706011266207124326",
     "title": "ヴェルコスタ福井、1部残留決定 ホッケー日本リーグ男子入れ替え戦、小矢部RED OXに勝利",
