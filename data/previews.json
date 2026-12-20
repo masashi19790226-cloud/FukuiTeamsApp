@@ -55,7 +55,7 @@
     "my_players_note": "今季27試合の成績から",
     "opp_team_id": "725",
     "summary": "福井は直近5試合で2勝3敗。鹿児島は10勝15敗。前回対戦は11/4 ○78-75。鹿児島は#23 アンソニー・ゲインズ・ジュニア(平均16.9点)に注意。",
-    "updated_at": "2026-12-20T14:55:44.550508+00:00"
+    "updated_at": "2026-12-20T15:03:37.216340+00:00"
   },
   "rc26": {
     "game_id": "rc26",
@@ -77,10 +77,10 @@
     "players_note": "",
     "opp_link": null,
     "summary": "丸岡は直近5試合で0勝3敗2分。",
-    "updated_at": "2026-12-20T14:55:44.550717+00:00"
+    "updated_at": "2026-12-20T15:03:37.216499+00:00"
   },
-  "th10": {
-    "game_id": "th10",
+  "th11": {
+    "game_id": "th11",
     "team": "THUNDER",
     "my": {
       "label": "福井永平寺",
@@ -89,38 +89,38 @@
       "rank": "14位(勝ち点4)"
     },
     "opp": {
-      "label": "富山ドリームス",
-      "record": "3勝6敗",
-      "rank": "10位(勝ち点6)",
+      "label": "安芸高田わくながハンドボールクラブ",
+      "record": "5勝4敗1分",
+      "rank": "6位(勝ち点11)",
       "form": ""
     },
     "last_meeting": null,
     "key_players": [
       {
-        "number": "5",
-        "name": "高尾 将吾",
-        "position": "RW",
-        "stat": "今季37得点(8試合)",
-        "photo": "https://leagueh.jp/files/2026/player/dreams/p31506.jpg"
-      },
-      {
-        "number": "21",
-        "name": "大久保 光将",
-        "position": "CB",
-        "stat": "今季33得点(9試合)",
-        "photo": "https://leagueh.jp/files/2026/player/dreams/p31665.jpg"
-      },
-      {
-        "number": "32",
-        "name": "坂田 温哉",
+        "number": "4",
+        "name": "山﨑 洸平",
         "position": "LB",
-        "stat": "今季31得点(8試合)",
-        "photo": "https://leagueh.jp/files/2026/player/dreams/p31505.jpg"
+        "stat": "今季44得点(10試合)",
+        "photo": "https://leagueh.jp/files/2026/player/wakunaga/p31192.jpg"
+      },
+      {
+        "number": "28",
+        "name": "白井 祐登",
+        "position": "RB",
+        "stat": "今季31得点(9試合)",
+        "photo": "https://leagueh.jp/files/2026/player/wakunaga/p31645.jpg"
+      },
+      {
+        "number": "22",
+        "name": "中村 仁宣",
+        "position": "CB",
+        "stat": "今季24得点(10試合)",
+        "photo": "https://leagueh.jp/files/2026/player/wakunaga/p31191.jpg"
       }
     ],
     "players_note": "リーグH公式の試合ごとの記録から数えた今季の得点",
-    "opp_link": "https://leagueh.jp/team/dreams/profile/",
-    "summary": "14位の福井永平寺と10位の富山ドリームスの対戦。福井永平寺は直近5試合で2勝3敗。富山ドリームスは3勝6敗。富山ドリームスは#5 高尾 将吾(今季37得点)に注意。",
-    "updated_at": "2026-12-20T14:55:44.550924+00:00"
+    "opp_link": "https://leagueh.jp/team/wakunaga/profile/",
+    "summary": "14位の福井永平寺と6位の安芸高田わくながハンドボールクラブの対戦。福井永平寺は直近5試合で2勝3敗。安芸高田わくながハンドボールクラブは5勝4敗1分。安芸高田わくながハンドボールクラブは#4 山﨑 洸平(今季44得点)に注意。",
+    "updated_at": "2026-12-20T15:03:37.216705+00:00"
   }
 }
