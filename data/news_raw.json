@@ -8938,5 +8938,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-20T21:21:12.686884+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1095930429139630771",
+    "team": "UNITED",
+    "title": "福井丸岡ＲＵＣＫ惜敗 初のブローウィンズと同日同会場で試合 | スポーツ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2777238&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2pSFoURlh2bxn0APNRedwG",
+    "published": "2026-12-20T16:30:44Z",
+    "detected_at": "2026-12-20T21:41:10.950664+00:00"
   }
 ]
