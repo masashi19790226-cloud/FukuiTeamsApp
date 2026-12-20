@@ -166,6 +166,20 @@
       "label": "ファイナルシーズン",
       "table": [
         {
+          "team": "バルドラール浦安ラス・ボニータス",
+          "played": 14,
+          "win": 12,
+          "draw": 1,
+          "lose": 1,
+          "gf": 82,
+          "ga": 13,
+          "points": 37,
+          "gd": 69,
+          "form": "△○●○○",
+          "record": "12勝1敗1分",
+          "rank": 1
+        },
+        {
           "team": "SWHレディース西宮",
           "played": 13,
           "win": 12,
@@ -177,20 +191,6 @@
           "gd": 46,
           "form": "○△○○○",
           "record": "12勝0敗1分",
-          "rank": 1
-        },
-        {
-          "team": "バルドラール浦安ラス・ボニータス",
-          "played": 13,
-          "win": 11,
-          "draw": 1,
-          "lose": 1,
-          "gf": 74,
-          "ga": 12,
-          "points": 34,
-          "gd": 62,
-          "form": "○△○●○",
-          "record": "11勝1敗1分",
           "rank": 2
         },
         {
@@ -223,16 +223,16 @@
         },
         {
           "team": "立川アスレティックFCレディース",
-          "played": 13,
+          "played": 14,
           "win": 5,
           "draw": 1,
-          "lose": 7,
-          "gf": 37,
-          "ga": 34,
+          "lose": 8,
+          "gf": 38,
+          "ga": 42,
           "points": 16,
-          "gd": 3,
-          "form": "●○●△●",
-          "record": "5勝7敗1分",
+          "gd": -4,
+          "form": "○●△●●",
+          "record": "5勝8敗1分",
           "rank": 5
         },
         {
@@ -262,8 +262,8 @@
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 15,
           "pk": 0,
-          "shots": 84,
-          "games": 13,
+          "shots": 88,
+          "games": 14,
           "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/TSUKAMOTO_Natsuki.jpg",
           "number": "7"
         },
@@ -271,15 +271,26 @@
           "rank": 2,
           "name": "中村 美月",
           "team": "バルドラール浦安ラス・ボニータス",
-          "goals": 12,
+          "goals": 13,
           "pk": 0,
-          "shots": 53,
-          "games": 13,
+          "shots": 55,
+          "games": 14,
           "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/NAKAMURA_Mizuki.jpg",
           "number": "8"
         },
         {
           "rank": 2,
+          "name": "江口 未珂",
+          "team": "バルドラール浦安ラス・ボニータス",
+          "goals": 13,
+          "pk": 0,
+          "shots": 102,
+          "games": 14,
+          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
+          "number": "3"
+        },
+        {
+          "rank": 4,
           "name": "高橋 京花",
           "team": "アルコ神戸",
           "goals": 12,
@@ -290,24 +301,13 @@
           "number": "32"
         },
         {
-          "rank": 2,
-          "name": "江口 未珂",
-          "team": "バルドラール浦安ラス・ボニータス",
-          "goals": 12,
-          "pk": 0,
-          "shots": 98,
-          "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGUCHI_Mika.jpg",
-          "number": "3"
-        },
-        {
           "rank": 5,
           "name": "平井 成美",
           "team": "立川アスレティックFCレディース",
           "goals": 11,
           "pk": 0,
-          "shots": 53,
-          "games": 13,
+          "shots": 60,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l18.jpg",
           "number": "18"
         },
@@ -335,6 +335,17 @@
         },
         {
           "rank": 7,
+          "name": "倉持 杏子",
+          "team": "バルドラール浦安ラス・ボニータス",
+          "goals": 9,
+          "pk": 0,
+          "shots": 39,
+          "games": 14,
+          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
+          "number": "23"
+        },
+        {
+          "rank": 7,
           "name": "高橋 菜津希",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 9,
@@ -355,7 +366,7 @@
           "number": "4"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "新垣 杏奈",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 8,
@@ -365,7 +376,7 @@
           "number": "17"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "アナ シュルハ",
           "team": "ミネルバ宇部",
           "goals": 8,
@@ -375,7 +386,7 @@
           "number": "21"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "澁川 鈴菜",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 8,
@@ -386,7 +397,7 @@
           "number": "20"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "尾川 奈穂",
           "team": "SWHレディース西宮",
           "goals": 8,
@@ -397,18 +408,18 @@
           "number": "14"
         },
         {
-          "rank": 14,
-          "name": "倉持 杏子",
+          "rank": 15,
+          "name": "江川 凜",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 7,
           "pk": 0,
-          "shots": 37,
-          "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/KURAMOCHI_Kyoko.jpg",
-          "number": "23"
+          "shots": 18,
+          "games": 14,
+          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
+          "number": "19"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "井口 優",
           "team": "SWHレディース西宮",
           "goals": 7,
@@ -418,7 +429,7 @@
           "number": "11"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "江川 涼",
           "team": "SWHレディース西宮",
           "goals": 7,
@@ -429,7 +440,7 @@
           "number": "9"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "岩崎 裕加",
           "team": "フウガドールすみだレディース",
           "goals": 7,
@@ -440,29 +451,29 @@
           "number": "9"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "尾田 緩奈",
           "team": "立川アスレティックFCレディース",
           "goals": 7,
           "pk": 0,
           "shots": 63,
-          "games": 13,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l19.jpg",
           "number": "19"
         },
         {
-          "rank": 19,
-          "name": "江川 凜",
+          "rank": 20,
+          "name": "山本 奈波",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 6,
           "pk": 0,
           "shots": 15,
           "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/EGAWA_Rin.jpg",
-          "number": "19"
+          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
+          "number": "25"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "若尾 和美",
           "team": "フウガドールすみだレディース",
           "goals": 6,
@@ -473,7 +484,7 @@
           "number": "24"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "木村 美桜",
           "team": "アルコ神戸",
           "goals": 6,
@@ -484,19 +495,17 @@
           "number": "20"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "荒井 一花",
           "team": "福井丸岡ラック",
           "goals": 6,
           "pk": 0,
           "shots": 30,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg",
-          "number": "17",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-17-150x150.jpg"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "大西 恋花",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 6,
@@ -507,7 +516,7 @@
           "number": "16"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "高畠 早奈恵",
           "team": "アルコ神戸",
           "goals": 6,
@@ -518,7 +527,7 @@
           "number": "21"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "高田 夏恋",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 6,
@@ -528,7 +537,7 @@
           "number": "11"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "矢津田 明莉",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 6,
@@ -539,7 +548,7 @@
           "number": "7"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "川村 このは",
           "team": "アニージャ湘南",
           "goals": 6,
@@ -549,7 +558,7 @@
           "number": "77"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "飯干 絵里",
           "team": "SWHレディース西宮",
           "goals": 6,
@@ -560,7 +569,7 @@
           "number": "20"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "田中 夢",
           "team": "ミネルバ宇部",
           "goals": 5,
@@ -571,7 +580,7 @@
           "number": "19"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "勝俣 里穗",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -582,19 +591,17 @@
           "number": "21"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "平田 梨豊",
           "team": "福井丸岡ラック",
           "goals": 5,
           "pk": 0,
           "shots": 28,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-10-150x150.jpg",
-          "number": "10",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-10-150x150.jpg"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "野田 桜菜",
           "team": "アルコ神戸",
           "goals": 5,
@@ -605,7 +612,7 @@
           "number": "9"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "玉川 華帆",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -616,19 +623,17 @@
           "number": "23"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "渡邊 優和",
           "team": "福井丸岡ラック",
           "goals": 5,
           "pk": 0,
           "shots": 40,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg",
-          "number": "9",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-09-150x150.jpg"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "黒田 茉耶",
           "team": "フウガドールすみだレディース",
           "goals": 5,
@@ -639,7 +644,7 @@
           "number": "13"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "吉野 遥菜",
           "team": "SWHレディース西宮",
           "goals": 5,
@@ -650,7 +655,7 @@
           "number": "8"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "中島 菜月",
           "team": "アルコ神戸",
           "goals": 5,
@@ -661,18 +666,18 @@
           "number": "8"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "中村 みづき",
           "team": "立川アスレティックFCレディース",
           "goals": 5,
           "pk": 0,
-          "shots": 87,
-          "games": 13,
+          "shots": 91,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l08.jpg",
           "number": "8"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "伊藤 沙莉",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -683,18 +688,18 @@
           "number": "4"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "小倉 杏梨沙",
           "team": "立川アスレティックFCレディース",
           "goals": 4,
           "pk": 0,
-          "shots": 14,
-          "games": 6,
+          "shots": 16,
+          "games": 7,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l23.jpg",
           "number": "23"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "吉田 恋々菜",
           "team": "フウガドールすみだレディース",
           "goals": 4,
@@ -705,7 +710,7 @@
           "number": "6"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "小川 汐音",
           "team": "アニージャ湘南",
           "goals": 4,
@@ -715,7 +720,7 @@
           "number": "25"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "濵田 莉那",
           "team": "ミネルバ宇部",
           "goals": 4,
@@ -726,7 +731,7 @@
           "number": "20"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "青木 友梨香",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -736,7 +741,7 @@
           "number": "36"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "米田 夢宝",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 4,
@@ -746,7 +751,7 @@
           "number": "9"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "仲井 里奈",
           "team": "さいたまサイコロ",
           "goals": 4,
@@ -756,19 +761,17 @@
           "number": "17"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "山森 しおん",
           "team": "福井丸岡ラック",
           "goals": 4,
           "pk": 0,
           "shots": 31,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-06-150x150.jpg",
-          "number": "6",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-06-150x150.jpg"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "土谷 美晴",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -779,7 +782,7 @@
           "number": "31"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "肥尾 明里",
           "team": "フウガドールすみだレディース",
           "goals": 4,
@@ -790,7 +793,7 @@
           "number": "14"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "長木 希果",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 4,
@@ -801,7 +804,7 @@
           "number": "42"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "後藤 穂香",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -811,18 +814,7 @@
           "number": "7"
         },
         {
-          "rank": 51,
-          "name": "山本 奈波",
-          "team": "バルドラール浦安ラス・ボニータス",
-          "goals": 3,
-          "pk": 0,
-          "shots": 12,
-          "games": 12,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/YAMAMOTO_Nanami.jpg",
-          "number": "25"
-        },
-        {
-          "rank": 51,
+          "rank": 52,
           "name": "外村 美空",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -832,7 +824,7 @@
           "number": "3"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "齊藤 日向子",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 3,
@@ -843,7 +835,7 @@
           "number": "3"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "中野 瑞己",
           "team": "フウガドールすみだレディース",
           "goals": 3,
@@ -854,7 +846,7 @@
           "number": "10"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "松本 直美",
           "team": "バルドラール浦安ラス・ボニータス",
           "goals": 3,
@@ -863,7 +855,7 @@
           "games": 7
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "三宅 怜",
           "team": "アルコ神戸",
           "goals": 3,
@@ -874,7 +866,7 @@
           "number": "5"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "倉元 美鈴",
           "team": "流経大メニーナ龍ケ崎",
           "goals": 3,
@@ -884,7 +876,7 @@
           "number": "10"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "後藤 伊史",
           "team": "さいたまサイコロ",
           "goals": 3,
@@ -894,7 +886,7 @@
           "number": "11"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "武井 柚香",
           "team": "エスポラーダ北海道イルネーヴェ",
           "goals": 3,
@@ -905,7 +897,7 @@
           "number": "25"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "網城 安奈",
           "team": "SWHレディース西宮",
           "goals": 3,
@@ -916,7 +908,7 @@
           "number": "10"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "山川 里佳子",
           "team": "アルコ神戸",
           "goals": 3,
@@ -927,7 +919,7 @@
           "number": "19"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "舘山 香緒里",
           "team": "アニージャ湘南",
           "goals": 3,
@@ -937,7 +929,7 @@
           "number": "24"
         },
         {
-          "rank": 51,
+          "rank": 52,
           "name": "田中 ちひろ",
           "team": "アルコ神戸",
           "goals": 3,
@@ -966,9 +958,7 @@
           "pk": 0,
           "shots": 6,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg",
-          "number": "19",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-19-150x150.jpg"
         },
         {
           "rank": 65,
@@ -977,7 +967,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 7,
-          "games": 12,
+          "games": 13,
           "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/OKABE_Maho.jpg",
           "number": "5"
         },
@@ -1031,9 +1021,7 @@
           "pk": 0,
           "shots": 20,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-11-150x150.jpg",
-          "number": "11",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-11-150x150.jpg"
         },
         {
           "rank": 65,
@@ -1075,9 +1063,7 @@
           "pk": 0,
           "shots": 22,
           "games": 12,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-04-150x150.jpg",
-          "number": "4",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-04-150x150.jpg"
         },
         {
           "rank": 65,
@@ -1087,20 +1073,7 @@
           "pk": 0,
           "shots": 23,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-01-150x150.jpg",
-          "number": "1",
-          "position": "GK"
-        },
-        {
-          "rank": 65,
-          "name": "池内 天紀",
-          "team": "バルドラール浦安ラス・ボニータス",
-          "goals": 2,
-          "pk": 0,
-          "shots": 24,
-          "games": 13,
-          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
-          "number": "10"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-01-150x150.jpg"
         },
         {
           "rank": 65,
@@ -1110,6 +1083,17 @@
           "pk": 0,
           "shots": 24,
           "games": 10
+        },
+        {
+          "rank": 65,
+          "name": "池内 天紀",
+          "team": "バルドラール浦安ラス・ボニータス",
+          "goals": 2,
+          "pk": 0,
+          "shots": 26,
+          "games": 14,
+          "photo": "https://www.bardral-urayasu.com/wp/wp-content/uploads/2026/05/IKEUCHI_Aki.jpg",
+          "number": "10"
         },
         {
           "rank": 65,
@@ -1128,7 +1112,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 26,
-          "games": 13,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l04.jpg",
           "number": "4"
         },
@@ -1149,7 +1133,7 @@
           "goals": 2,
           "pk": 0,
           "shots": 27,
-          "games": 13,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l05.jpg",
           "number": "5"
         },
@@ -1202,7 +1186,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 2,
-          "games": 13,
+          "games": 14,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l25.jpg",
           "number": "25"
         },
@@ -1306,7 +1290,7 @@
           "goals": 1,
           "pk": 0,
           "shots": 6,
-          "games": 7,
+          "games": 8,
           "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l33.jpg",
           "number": "33"
         },
@@ -1331,6 +1315,16 @@
           "games": 8,
           "photo": "https://www.minerva-ube.jp/image/2026_minervaube_9.png",
           "number": "9"
+        },
+        {
+          "rank": 87,
+          "name": "上津原 千賀",
+          "team": "立川アスレティックFCレディース",
+          "goals": 1,
+          "pk": 0,
+          "shots": 8,
+          "games": 4,
+          "number": "29"
         },
         {
           "rank": 87,
@@ -1378,17 +1372,6 @@
         },
         {
           "rank": 87,
-          "name": "勝又 野乃花",
-          "team": "立川アスレティックFCレディース",
-          "goals": 1,
-          "pk": 0,
-          "shots": 17,
-          "games": 13,
-          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l07.jpg",
-          "number": "7"
-        },
-        {
-          "rank": 87,
           "name": "大西 紗瑛",
           "team": "アニージャ湘南",
           "goals": 1,
@@ -1409,6 +1392,17 @@
         },
         {
           "rank": 87,
+          "name": "勝又 野乃花",
+          "team": "立川アスレティックFCレディース",
+          "goals": 1,
+          "pk": 0,
+          "shots": 18,
+          "games": 14,
+          "photo": "https://tachikawa-athletic.jp/wp-content/uploads/2026/05/l07.jpg",
+          "number": "7"
+        },
+        {
+          "rank": 87,
           "name": "井戸 里咲",
           "team": "SWHレディース西宮",
           "goals": 1,
@@ -1426,9 +1420,7 @@
           "pk": 0,
           "shots": 20,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-05-150x150.jpg",
-          "number": "5",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-05-150x150.jpg"
         },
         {
           "rank": 87,
@@ -1448,9 +1440,7 @@
           "pk": 0,
           "shots": 26,
           "games": 13,
-          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg",
-          "number": "7",
-          "position": "FP"
+          "photo": "https://ruck-fukui.com/wp2018/wp-content/uploads/2026/05/profile2026-07-150x150.jpg"
         },
         {
           "rank": 87,
@@ -1464,14 +1454,14 @@
         }
       ],
       "photo_report": {
-        "福井丸岡ラック": "ok",
-        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に8人",
-        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に10人",
-        "立川アスレティックFCレディース": "10人(前回の分)・得点表に10人",
-        "SWHレディース西宮": "13人(前回の分)・得点表に13人",
-        "アルコ神戸": "12人(前回の分)・得点表に12人",
-        "ミネルバ宇部": "7人(前回の分)・得点表に7人",
-        "フウガドールすみだレディース": "18人(前回の分)・得点表に11人"
+        "福井丸岡ラック": "取得失敗 URLError(前回の写真を81人分引き継ぎ)",
+        "エスポラーダ北海道イルネーヴェ": "8人(前回の分)・得点表に0人",
+        "バルドラール浦安ラス・ボニータス": "10人(前回の分)・得点表に0人",
+        "立川アスレティックFCレディース": "10人(前回の分)・得点表に0人",
+        "SWHレディース西宮": "13人(前回の分)・得点表に0人",
+        "アルコ神戸": "12人(前回の分)・得点表に0人",
+        "ミネルバ宇部": "7人(前回の分)・得点表に0人",
+        "フウガドールすみだレディース": "18人(前回の分)・得点表に0人"
       },
       "club_photo_cache": {
         "エスポラーダ北海道イルネーヴェ": {
@@ -1773,7 +1763,7 @@
         }
       }
     },
-    "updated_at": "2026-12-20T04:43:32.228474+00:00"
+    "updated_at": "2026-12-20T05:05:07.732692+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3515,7 +3505,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-20T04:43:32.228474+00:00"
+    "updated_at": "2026-12-20T05:05:07.732692+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-20",
@@ -9763,7 +9753,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-20T04:43:32.228474+00:00"
+    "updated_at": "2026-12-20T05:05:07.732692+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -9875,14 +9865,14 @@
           "team": "大崎オーソル埼玉",
           "slug": "osaki",
           "points": 9,
-          "played": 9,
+          "played": 10,
           "win": 4,
           "draw": 1,
-          "lose": 4,
-          "gf": 280,
-          "ga": 282,
-          "gd": -2,
-          "record": "4勝4敗1分"
+          "lose": 5,
+          "gf": 306,
+          "ga": 313,
+          "gd": -7,
+          "record": "4勝5敗1分"
         },
         {
           "rank": 9,
@@ -9914,6 +9904,20 @@
         },
         {
           "rank": 11,
+          "team": "ゴールデンウルヴス福岡",
+          "slug": "goldenwolves",
+          "points": 6,
+          "played": 11,
+          "win": 3,
+          "draw": 0,
+          "lose": 8,
+          "gf": 269,
+          "ga": 322,
+          "gd": -53,
+          "record": "3勝8敗"
+        },
+        {
+          "rank": 12,
           "team": "琉球コラソン",
           "slug": "corazon",
           "points": 5,
@@ -9927,7 +9931,7 @@
           "record": "2勝8敗1分"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "堺リエゾン",
           "slug": "liaison",
           "points": 5,
@@ -9941,7 +9945,7 @@
           "record": "2勝6敗1分"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "福井永平寺ブルーサンダー",
           "slug": "bluethunder",
           "points": 4,
@@ -9954,20 +9958,6 @@
           "gd": -25,
           "record": "2勝7敗",
           "form": "●○○●●"
-        },
-        {
-          "rank": 14,
-          "team": "ゴールデンウルヴス福岡",
-          "slug": "goldenwolves",
-          "points": 4,
-          "played": 10,
-          "win": 2,
-          "draw": 0,
-          "lose": 8,
-          "gf": 238,
-          "ga": 296,
-          "gd": -58,
-          "record": "2勝8敗"
         },
         {
           "rank": 15,
@@ -13596,7 +13586,7 @@
         }
       }
     },
-    "updated_at": "2026-12-20T04:43:32.228474+00:00"
+    "updated_at": "2026-12-20T05:05:07.732692+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-20",
