@@ -68,6 +68,13 @@ jobs:
         continue-on-error: true
         run: python3 scripts/build_game_lp.py
 
+      - name: Read next-season contracts
+        id: contracts
+        # 来季の契約(契約更新・退団・新加入)を data/contracts.json に(Web版の選手一覧・選手ページの印。2026/12/20 追加)。
+        # 失敗しても保存は続ける
+        continue-on-error: true
+        run: python3 scripts/contracts.py
+
       - name: Check data health
         id: health
         # 保存前の点検(おかしいファイルは前回の版に戻す)・取得状況のまとめ(data/health.json)・
@@ -123,6 +130,8 @@ jobs:
           if [ -f data/history.json ]; then git add data/history.json; fi
           # 取得状況のまとめ(scripts/data_health.py。2026/11/29 追加)
           if [ -f data/health.json ]; then git add data/health.json; fi
+          # 来季の契約(scripts/contracts.py。2026/12/20 追加)
+          if [ -f data/contracts.json ]; then git add data/contracts.json; fi
           if git diff --cached --quiet; then
             echo "変更なし"
             exit 0

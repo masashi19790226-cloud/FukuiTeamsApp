@@ -1,0 +1,47 @@
+{
+  "_説明": "来季の契約の手書き分。data/contracts.json に、自動で読んだ分と合わせて入る(同じ名前なら、ここに書いた分を使う)。status は renew(契約更新)・leave(退団。note に 移籍・引退・契約満了 など)・new(新加入)。until の日から Web は印を出さない。remove に書いた名前は自動の分から外す。",
+  "UNITED": {
+    "until": "2027-03-01",
+    "players": [
+      {
+        "name": "加納 大",
+        "status": "leave",
+        "note": "期限付き移籍満了",
+        "date": "2026-12-15",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7154"
+      },
+      {
+        "name": "山口 哲平",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "今道 恭",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "清水 雅仁",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "和田 俊星",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "廣岡 睦樹",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7174"
+      }
+    ],
+    "remove": []
+  }
+}

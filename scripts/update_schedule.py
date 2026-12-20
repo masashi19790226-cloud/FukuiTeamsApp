@@ -128,11 +128,20 @@ def season_start_year(start_month: int) -> int:
 # 一覧の1試合分の並び(タグを外してつないだ文字)。
 #   以前:「HOME レギュラーシーズン 福井 福井 12/19 (土) 15:05 location_on 会場 岐阜 岐阜」
 #   2026年10月ごろから:「HOME レギュラーシーズン 福井 12/19 (土) 15:05 location_on 会場 岐阜 sports_basketball 試合情報」
+#   2026年12月から:日付が「01/20」のように0付き(\d{1,2} で読める)。終わった試合・試合中は
+#   「HOME 12/20 (日) 12:05 レギュラーシーズン 福井 81 - 59 …」の並びで、この形には合わない(もう入っている試合なので読まなくてよい)
 # の両方に対応する(「福井」が1つでも2つでもよく、相手の名前の後は同じ名前か「sports_basketball」)
 BW_PATTERN = re.compile(
     r"(HOME|AWAY)\s+(\S+)\s+(?:福井\s+)+(\d{1,2})/(\d{1,2})\s*\(([月火水木金土日])\)\s*"
     r"(\S+)?\s*location_on\s+(.+?)\s+(\S+)\s+(?:\8(?=\s|$)|sports_basketball)"
 )
+
+
+def bw_list_year(y: int, m: int) -> int:
+    """公式の試合日程の一覧の year は、シーズンが始まった年(2026-27シーズンの 2027年1月 → year=2026)。
+    2026年12月ごろに公式サイトの作りが変わり、それまでの「その月の年」(year=2027&month=1)では
+    「スケジュールはありません」と出るようになった(1月以降の試合時間が入らなかった原因)。7月から翌6月までが1シーズン"""
+    return y if m >= 7 else y - 1
 
 
 def scrape_blowinds():
@@ -141,7 +150,12 @@ def scrape_blowinds():
     y, m = NOW.year, NOW.month
     pages_ok = 0
     for _ in range(9):  # 今月から9か月先まで
-        page = safe_fetch("BW", BLOWINDS_LIST_URL.format(year=y, month=m))
+        page = safe_fetch("BW", BLOWINDS_LIST_URL.format(year=bw_list_year(y, m), month=m))
+        if page and not BW_PATTERN.search(" ".join(html_to_lines(page))):
+            # 念のため、前の数え方(その月の年)でも見る
+            old = safe_fetch("BW", BLOWINDS_LIST_URL.format(year=y, month=m)) if bw_list_year(y, m) != y else ""
+            if old and BW_PATTERN.search(" ".join(html_to_lines(old))):
+                page = old
         if page:
             pages_ok += 1
             joined = " ".join(html_to_lines(page))
@@ -535,7 +549,11 @@ def merge(games, scraped, official=True):
         # ブローウィンズ・ブルーサンダー・ヴェルコスタは公式サイトの会場が正しいので、別の会場に変わったときも合わせる
         # (2026/12/1 追加。ブルーサンダー 12/16 がフレア→セーレン・ドリームアリーナに変わったのに直らなかったため)
         new_venue = s.get("venue") or ""
-        if new_venue and not any(w in new_venue for w in ["調整中", "未定"]) and new_venue != g.get("venue") \
+        # 公式の会場名が、今の名前に「（福井県営体育館）」などを足しただけのときは変えない
+        # (2026/12 の公式サイトの作り替えで「アオーレ長岡」→「シティホールプラザ アオーレ長岡」などと長くなったため)
+        old_venue = (g.get("venue") or "").replace(" ", "").replace("　", "")
+        same_place = bool(old_venue) and old_venue in new_venue.replace(" ", "").replace("　", "")
+        if new_venue and not same_place and not any(w in new_venue for w in ["調整中", "未定"]) and new_venue != g.get("venue") \
                 and (any(w in g.get("venue", "") for w in ["調整中", "未定"])
                      or (official and s["team"] in ("blowinds", "thunder", "vercosta"))):
             changes.append(f"会場 {g.get('venue', '')}→{new_venue}")
