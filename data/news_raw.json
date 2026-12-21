@@ -8,14 +8,6 @@
     "detected_at": "2026-11-06T14:41:07.252865+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:17679944926920491535",
-    "team": "BLOWINDS",
-    "title": "FUKUI CONNECTED SERIES 特別インタビュー｜福井ブローウィンズ - YouTube",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.youtube.com/watch%3Fv%3DWCcJG9Ali5Q&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0-AcDe_XpnE2B7BgcU0hIW",
-    "published": "2026-11-06T12:37:38Z",
-    "detected_at": "2026-11-06T15:41:07.351808+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:13331007621155936878",
     "team": "THUNDER",
     "title": "お知らせ #福井永平寺ブルーサンダー さんの試合オープニングに リミピンが出演させていただき ...",
@@ -30,14 +22,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://bangumi.org/tv_events/AmSJAQSoYAM%3Foverwrite_area%3D36&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw11bfgGaNVGwyQ8qp8Cidv2",
     "published": "2026-11-06T22:55:27Z",
     "detected_at": "2026-11-07T02:41:06.522500+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:9422582202278602073",
-    "team": "BLOWINDS",
-    "title": "先週のブローウィンズライブでは チョンディー・ブラウンジュニア選手の お茶目な一面を発見 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/FBC_PR/status/2118658972844773875/video/1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0wR-KT7_P16iAEgpGv9s1m",
-    "published": "2026-11-06T12:24:18Z",
-    "detected_at": "2026-11-07T05:41:07.404483+00:00"
   },
   {
     "id": "bing:https://news.yahoo.co.jp/articles/e88d44fcf5859ac5cd5b64f278616ced85512cdf",
@@ -9024,5 +9008,15 @@
     "source": "逗子葉山経済新聞",
     "image": "https://www.bing.com/th?id=ONUT.bWnrxdELVzNzRwGJ3EqNKg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T11:01:12.913049+00:00"
+  },
+  {
+    "id": "bing:https://fukui.keizai.biz/release/706942/",
+    "team": "BLOWINDS",
+    "title": "【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を ...",
+    "link": "https://fukui.keizai.biz/release/706942/",
+    "published": "2026-12-20T16:00:00+00:00",
+    "source": "福井経済新聞",
+    "image": "https://www.bing.com/th?id=ONUT.bWnrxdELVzNzRwGJ3EqNKg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T12:41:16.224016+00:00"
   }
 ]
