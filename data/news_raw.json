@@ -9062,5 +9062,15 @@
     "source": "dメニューニュース",
     "image": "https://www.bing.com/th?id=ONUT.lNnuZO_6HpL-ATexxduIqg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T15:41:07.966756+00:00"
+  },
+  {
+    "id": "bing:https://www.asahi.com/and/pressrelease/17151436",
+    "team": "BLOWINDS",
+    "title": "【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を ...",
+    "link": "https://www.asahi.com/and/pressrelease/17151436",
+    "published": "2026-12-20T23:59:00+00:00",
+    "source": "朝日新聞デジタル",
+    "image": "https://www.bing.com/th?id=ONUT.vW72X3qDBFx5zTKAPU6aew&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T16:01:08.146989+00:00"
   }
 ]
