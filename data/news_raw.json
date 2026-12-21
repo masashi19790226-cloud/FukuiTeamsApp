@@ -9098,5 +9098,13 @@
     "source": "RBB TODAY",
     "image": "https://www.bing.com/th?id=ONUT.vW72X3qDBFx5zTKAPU6aew&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T18:21:13.055478+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9604930114288464137",
+    "team": "BLOWINDS",
+    "title": "【画像】【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホーム ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_article/detail/33117236/image/58415154/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1bPyq5bufUlyd0q0AmVlhz",
+    "published": "2026-12-21T13:43:51Z",
+    "detected_at": "2026-12-21T18:41:06.735206+00:00"
   }
 ]
