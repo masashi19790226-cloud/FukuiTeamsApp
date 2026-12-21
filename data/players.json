@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-21T21:42:53.089420+00:00",
+    "updated_at": "2026-12-21T22:03:14.076658+00:00",
     "players": [
       {
         "number": "1",
@@ -463,7 +463,7 @@
       {
         "number": "10",
         "name": "ヒシグバータル オーギル",
-        "position": "C/PF",
+        "position": "PF/C",
         "games": "25",
         "min_pg": "14:35",
         "ppg": "6.4",
@@ -1966,7 +1966,7 @@
       {
         "number": "41",
         "name": "デヴィン・ウィリアムズ",
-        "position": "C/PF",
+        "position": "PF/C",
         "games": "27",
         "min_pg": "22:07",
         "ppg": "12.4",
@@ -4952,7 +4952,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=725&tab=1",
-    "updated_at": "2026-12-21T21:42:54.272471+00:00",
+    "updated_at": "2026-12-21T22:03:15.286310+00:00",
     "players": [
       {
         "number": "0",
@@ -6267,7 +6267,7 @@
       {
         "number": "31",
         "name": "ケビン・ラーセン",
-        "position": "C/PF",
+        "position": "PF/C",
         "games": "25",
         "min_pg": "32:32",
         "ppg": "16.5",
@@ -6528,7 +6528,7 @@
       {
         "number": "37",
         "name": "市川 真人",
-        "position": "C/PF",
+        "position": "PF/C",
         "games": "14",
         "min_pg": "7:31",
         "ppg": "1.6",
