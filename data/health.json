@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-21T03:03:46.115983+00:00",
+  "updated_at": "2026-12-21T03:23:06.728855+00:00",
   "streak_alert": 3,
   "problems": [
     {
       "key": "result_missing:th10",
       "label": "結果が入らない試合: th10",
-      "streak": 33,
+      "streak": 34,
       "note": "2026-12-20 vs 富山ドリームス の結果がまだ入っていません",
       "failing_since": "2026-12-20T15:10:04.999237+00:00"
     },
     {
       "key": "schedule:VERCOSTA",
       "label": "日程 / ヴェルコスタ",
-      "streak": 3,
-      "note": "https://hjl-hockey.tv/schedule/ の取得に失敗 <urlopen error [Errno -3] Temporary failure in name resolution> / 読み取り中にエラー ホッケージャパンリーグ公式の日程・結果のページを読めませんでした",
+      "streak": 4,
+      "note": "https://hjl-hockey.tv/schedule/ の取得に失敗 <urlopen error [Errno -5] No address associated with hostname> / 読み取り中にエラー ホッケージャパンリーグ公式の日程・結果のページを読めませんでした",
       "failing_since": "2026-12-21T02:23:20.767884+00:00"
     },
     {
       "key": "step:schedule",
       "label": "処理「日程」",
-      "streak": 3,
+      "streak": 4,
       "note": "処理が failure で終わりました",
       "failing_since": "2026-12-21T02:23:20.767884+00:00"
     },
     {
       "key": "vercosta_news:HJL",
       "label": "ヴェルコスタのニュース / ホッケージャパンリーグ公式",
-      "streak": 3,
+      "streak": 4,
       "note": "取得に失敗 URLError(gaierror(-3, 'Temporary failure in name resolution'))",
       "failing_since": "2026-12-21T02:23:20.767884+00:00"
     }
@@ -40,7 +40,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_invite:RAC": {
       "label": "無料招待(Googleアラート) / 丸岡RUCK",
@@ -49,7 +49,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_invite:THUNDER": {
       "label": "無料招待(Googleアラート) / ブルーサンダー",
@@ -58,7 +58,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_invite:UNITED": {
       "label": "無料招待(Googleアラート) / ユナイテッド",
@@ -67,7 +67,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_news:BLOWINDS": {
       "label": "ニュース(Googleアラート) / ブローウィンズ",
@@ -76,7 +76,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_news:RAC": {
       "label": "ニュース(Googleアラート) / 丸岡RUCK",
@@ -85,7 +85,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_news:THUNDER": {
       "label": "ニュース(Googleアラート) / ブルーサンダー",
@@ -94,7 +94,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "alert_news:UNITED": {
       "label": "ニュース(Googleアラート) / ユナイテッド",
@@ -103,25 +103,25 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "bing:BLOWINDS": {
       "label": "ニュース(Bing) / ブローウィンズ",
       "ok": true,
-      "count": 26,
+      "count": 29,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "bing:RAC": {
       "label": "ニュース(Bing) / 丸岡RUCK",
       "ok": true,
-      "count": 24,
+      "count": 25,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "bing:THUNDER": {
       "label": "ニュース(Bing) / ブルーサンダー",
@@ -130,16 +130,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "bing:UNITED": {
       "label": "ニュース(Bing) / ユナイテッド",
       "ok": true,
-      "count": 12,
+      "count": 10,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "fresh:BLOWINDS": {
       "label": "新しいニュースが来ない / ブローウィンズ",
@@ -148,7 +148,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "fresh:RAC": {
       "label": "新しいニュースが来ない / 丸岡RUCK",
@@ -157,7 +157,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "fresh:THUNDER": {
       "label": "新しいニュースが来ない / ブルーサンダー",
@@ -166,7 +166,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "fresh:UNITED": {
       "label": "新しいニュースが来ない / ユナイテッド",
@@ -175,7 +175,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "official:BLOWINDS": {
       "label": "公式サイト / ブローウィンズ",
@@ -184,7 +184,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "official:RAC": {
       "label": "公式サイト / 丸岡RUCK",
@@ -193,7 +193,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "official:THUNDER": {
       "label": "公式サイト / ブルーサンダー",
@@ -202,7 +202,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "official:UNITED": {
       "label": "公式サイト / ユナイテッド",
@@ -211,14 +211,14 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "result_missing:th10": {
       "label": "結果が入らない試合: th10",
       "ok": false,
       "count": null,
       "note": "2026-12-20 vs 富山ドリームス の結果がまだ入っていません",
-      "streak": 33,
+      "streak": 34,
       "failing_since": "2026-12-20T15:10:04.999237+00:00",
       "last_ok_at": null
     },
@@ -229,7 +229,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "schedule:MANUAL": {
       "label": "日程 / 手動の日程",
@@ -238,7 +238,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "schedule:RUCK": {
       "label": "日程 / 丸岡RUCK",
@@ -247,7 +247,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "schedule:THUNDER": {
       "label": "日程 / ブルーサンダー",
@@ -256,7 +256,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "schedule:UNITED": {
       "label": "日程 / ユナイテッド",
@@ -265,14 +265,14 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "schedule:VERCOSTA": {
       "label": "日程 / ヴェルコスタ",
       "ok": false,
       "count": null,
-      "note": "https://hjl-hockey.tv/schedule/ の取得に失敗 <urlopen error [Errno -3] Temporary failure in name resolution> / 読み取り中にエラー ホッケージャパンリーグ公式の日程・結果のページを読めませんでした",
-      "streak": 3,
+      "note": "https://hjl-hockey.tv/schedule/ の取得に失敗 <urlopen error [Errno -5] No address associated with hostname> / 読み取り中にエラー ホッケージャパンリーグ公式の日程・結果のページを読めませんでした",
+      "streak": 4,
       "failing_since": "2026-12-21T02:23:20.767884+00:00",
       "last_ok_at": "2026-12-21T02:08:33.578860+00:00"
     },
@@ -283,7 +283,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "step:gamelp": {
       "label": "処理「ブローウィンズ試合情報ページ」",
@@ -292,7 +292,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "step:official": {
       "label": "処理「公式サイトの招待」",
@@ -301,7 +301,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "step:previews": {
       "label": "処理「次の試合の展望」",
@@ -310,7 +310,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "step:results": {
       "label": "処理「結果」",
@@ -319,14 +319,14 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "step:schedule": {
       "label": "処理「日程」",
       "ok": false,
       "count": null,
       "note": "処理が failure で終わりました",
-      "streak": 3,
+      "streak": 4,
       "failing_since": "2026-12-21T02:23:20.767884+00:00",
       "last_ok_at": "2026-12-21T02:08:33.578860+00:00"
     },
@@ -337,16 +337,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "vercosta_news:GNEWS": {
       "label": "ヴェルコスタのニュース / Googleニュース",
       "ok": true,
-      "count": 35,
+      "count": 36,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "vercosta_news:GOOGLE": {
       "label": "ヴェルコスタのニュース / Googleアラート",
@@ -355,14 +355,14 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-21T03:03:46.115983+00:00"
+      "last_ok_at": "2026-12-21T03:23:06.728855+00:00"
     },
     "vercosta_news:HJL": {
       "label": "ヴェルコスタのニュース / ホッケージャパンリーグ公式",
       "ok": false,
       "count": null,
       "note": "取得に失敗 URLError(gaierror(-3, 'Temporary failure in name resolution'))",
-      "streak": 3,
+      "streak": 4,
       "failing_since": "2026-12-21T02:23:20.767884+00:00",
       "last_ok_at": "2026-12-21T02:08:33.578860+00:00"
     }
