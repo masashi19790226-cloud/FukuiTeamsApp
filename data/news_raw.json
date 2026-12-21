@@ -9010,5 +9010,31 @@
     "source": "福井経済新聞",
     "image": "https://www.bing.com/th?id=ONUT.bWnrxdELVzNzRwGJ3EqNKg&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T12:41:16.224016+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10813090129311202466",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズ連敗3で止める 岡本が起爆剤に 丸岡RUCKは首位西宮に惜敗 ブルー ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/n/fbc/category/society/fbc64c78342f7b4f98937e65432e7ce645&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3fwM73wRq7xjGQKX2JS74Q",
+    "published": "2026-12-21T10:28:36Z",
+    "detected_at": "2026-12-21T13:41:10.294778+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7570686581569886766",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズ連敗 3で止める 岡本が起爆剤に 丸岡 RUCKは首位西宮に惜敗 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403/images/000&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2Gsvz416rSDOxPUAw1haJS",
+    "published": "2026-12-21T10:08:57Z",
+    "detected_at": "2026-12-21T13:41:10.294813+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51990",
+    "team": "BLOWINDS",
+    "title": "【第20節・第21節】チケット販売販売概要のご案内",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51990",
+    "published": "2026-12-21T09:00:00+09:00",
+    "detected_at": "2026-12-21T13:41:29.447543+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_TICKET.jpg"
   }
 ]

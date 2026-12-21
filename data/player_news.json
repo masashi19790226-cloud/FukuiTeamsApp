@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T13:21:18.989039+00:00",
- "cursor": 144,
+ "updated_at": "2026-12-21T13:41:26.571657+00:00",
+ "cursor": 7,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -105,6 +105,13 @@
    }
   ],
   "BLOWINDS|ドゥシャンリスティッチ": [
+   {
+    "title": "【おじゃスポ】ブローウィンズ連敗3で止める 岡本が起爆剤に 丸岡 ...",
+    "link": "https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403",
+    "published": "2026-12-21T01:54:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-21T13:41:26.571657+00:00"
+   },
    {
     "title": "福井、連敗脱す 岐阜に81－59 意思統一、岡本が旗印 戦い方 認識 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2777360",
