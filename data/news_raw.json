@@ -8990,5 +8990,55 @@
     "source": "Yahoo!ニュース",
     "image": "https://www.bing.com/th?id=ONUT.RwuxJczBjWTzsqHL3HjAiw&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T10:21:09.362065+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10251103675243077781",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"               第15節 MIP賞❤️‍   （日本AMCさま ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134934580213989572/photo/2&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2-OmU5UmPskzeyDqfD1qMQ",
+    "published": "2026-12-21T09:08:20Z",
+    "detected_at": "2026-12-21T11:01:12.540042+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:8504975280314424766",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"               第15節 MIP賞❤️‍   （福井銀行さま ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134932570638827812/photo/5&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1StwceybOjDwa4tMYaxbvF",
+    "published": "2026-12-21T09:08:20Z",
+    "detected_at": "2026-12-21T11:01:12.540061+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5407178119655542249",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"               第15節 MIP賞❤️‍   （FBC福井放送さま ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134933686659473489/photo/3&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw0l3l8D0sSvv0Qdt4Uhncqk",
+    "published": "2026-12-21T09:08:20Z",
+    "detected_at": "2026-12-21T11:01:12.540077+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14352851941016820995",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 - X",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134658000766083544&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1w5S69f763pUPrri1fevf-",
+    "published": "2026-12-20T17:03:01Z",
+    "detected_at": "2026-12-21T11:01:12.540109+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15015658972868087641",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134579012186083626&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1tWf8ku3V_VLRuTdV5lulr",
+    "published": "2026-12-20T17:03:01Z",
+    "detected_at": "2026-12-21T11:01:12.540117+00:00"
+  },
+  {
+    "id": "bing:https://zushi-hayama.keizai.biz/release/706942/",
+    "team": "BLOWINDS",
+    "title": "【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を ...",
+    "link": "https://zushi-hayama.keizai.biz/release/706942/",
+    "published": "2026-12-20T16:00:00+00:00",
+    "source": "逗子葉山経済新聞",
+    "image": "https://www.bing.com/th?id=ONUT.bWnrxdELVzNzRwGJ3EqNKg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T11:01:12.913049+00:00"
   }
 ]
