@@ -1785,7 +1785,7 @@
         }
       }
     },
-    "updated_at": "2026-12-21T03:22:56.894249+00:00"
+    "updated_at": "2026-12-21T03:43:23.346223+00:00"
   },
   "UNITED": {
     "league": "北信越リーグ1部",
@@ -3527,7 +3527,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-21T03:22:56.894249+00:00"
+    "updated_at": "2026-12-21T03:43:23.346223+00:00"
   },
   "BIRTHDAYS": {
     "date": "2026-12-21",
@@ -9775,7 +9775,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-21T03:22:56.894249+00:00"
+    "updated_at": "2026-12-21T03:43:23.346223+00:00"
   },
   "THUNDER": {
     "league": "リーグH(男子)",
@@ -9912,20 +9912,35 @@
         },
         {
           "rank": 10,
-          "team": "富山ドリームス",
-          "slug": "dreams",
+          "team": "福井永平寺ブルーサンダー",
+          "slug": "bluethunder",
           "points": 6,
-          "played": 9,
+          "played": 10,
           "win": 3,
           "draw": 0,
-          "lose": 6,
-          "gf": 237,
-          "ga": 274,
-          "gd": -37,
-          "record": "3勝6敗"
+          "lose": 7,
+          "gf": 286,
+          "ga": 309,
+          "gd": -23,
+          "record": "3勝7敗",
+          "form": "○○●●○"
         },
         {
           "rank": 11,
+          "team": "富山ドリームス",
+          "slug": "dreams",
+          "points": 6,
+          "played": 10,
+          "win": 3,
+          "draw": 0,
+          "lose": 7,
+          "gf": 264,
+          "ga": 303,
+          "gd": -39,
+          "record": "3勝7敗"
+        },
+        {
+          "rank": 12,
           "team": "ゴールデンウルヴス福岡",
           "slug": "goldenwolves",
           "points": 6,
@@ -9939,7 +9954,7 @@
           "record": "3勝8敗"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "琉球コラソン",
           "slug": "corazon",
           "points": 5,
@@ -9953,7 +9968,7 @@
           "record": "2勝8敗1分"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "堺リエゾン",
           "slug": "liaison",
           "points": 5,
@@ -9965,21 +9980,6 @@
           "ga": 335,
           "gd": -65,
           "record": "2勝7敗1分"
-        },
-        {
-          "rank": 14,
-          "team": "福井永平寺ブルーサンダー",
-          "slug": "bluethunder",
-          "points": 4,
-          "played": 9,
-          "win": 2,
-          "draw": 0,
-          "lose": 7,
-          "gf": 257,
-          "ga": 282,
-          "gd": -25,
-          "record": "2勝7敗",
-          "form": "●○○●●"
         },
         {
           "rank": 15,
@@ -11637,42 +11637,236 @@
           }
         ],
         "url": "https://leagueh.jp/schedule/511M67/"
+      },
+      "511M71": {
+        "date": "2026-12-20",
+        "time": "13:00",
+        "venue": "富山県西部体育センター",
+        "is_home": false,
+        "opponent": "富山ドリームス",
+        "my": 29,
+        "opp": 27,
+        "periods": [
+          {
+            "label": "前半",
+            "my": 15,
+            "opp": 11
+          },
+          {
+            "label": "後半",
+            "my": 14,
+            "opp": 16
+          }
+        ],
+        "players": [
+          {
+            "name": "熊谷 友也",
+            "number": "2",
+            "position": "RW",
+            "goals": 0,
+            "shots": 1,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31390"
+          },
+          {
+            "name": "朝野 翔一朗",
+            "number": "4",
+            "position": "PV",
+            "goals": 3,
+            "shots": 3,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31172"
+          },
+          {
+            "name": "玉井 康仁",
+            "number": "5",
+            "position": "LB",
+            "goals": 0,
+            "shots": 1,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31509"
+          },
+          {
+            "name": "エファディ アグバグロ",
+            "number": "8",
+            "position": "LB",
+            "goals": 1,
+            "shots": 1,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31943"
+          },
+          {
+            "name": "笹本 穣太郎",
+            "number": "12",
+            "position": "GK",
+            "goals": 0,
+            "shots": 0,
+            "saves": 5,
+            "save_total": 12,
+            "pid": "31392"
+          },
+          {
+            "name": "伊藤 博諒",
+            "number": "14",
+            "position": "PV",
+            "goals": 0,
+            "shots": 0,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31882"
+          },
+          {
+            "name": "松本 大昌",
+            "number": "15",
+            "position": "LB",
+            "goals": 3,
+            "shots": 6,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31508"
+          },
+          {
+            "name": "髙橋 友朗",
+            "number": "17",
+            "position": "RB",
+            "goals": 7,
+            "shots": 10,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31129"
+          },
+          {
+            "name": "新井 駿佑",
+            "number": "19",
+            "position": "CB",
+            "goals": 0,
+            "shots": 2,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31767"
+          },
+          {
+            "name": "安川 大地",
+            "number": "25",
+            "position": "LW",
+            "goals": 1,
+            "shots": 4,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31729"
+          },
+          {
+            "name": "平野 凌斗",
+            "number": "26",
+            "position": "CB",
+            "goals": 3,
+            "shots": 5,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31853"
+          },
+          {
+            "name": "家田 幹太",
+            "number": "29",
+            "position": "GK",
+            "goals": 0,
+            "shots": 0,
+            "saves": 0,
+            "save_total": 1,
+            "pid": "30761"
+          },
+          {
+            "name": "重藤 駿介",
+            "number": "31",
+            "position": "LB",
+            "goals": 4,
+            "shots": 4,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "30964"
+          },
+          {
+            "name": "境 駿太",
+            "number": "33",
+            "position": "GK",
+            "goals": 0,
+            "shots": 0,
+            "saves": 11,
+            "save_total": 30,
+            "pid": "31501"
+          },
+          {
+            "name": "田代 健流",
+            "number": "38",
+            "position": "RW",
+            "goals": 7,
+            "shots": 9,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31265"
+          },
+          {
+            "name": "フノール ヘルマン",
+            "number": "88",
+            "position": "LB",
+            "goals": 0,
+            "shots": 0,
+            "saves": 0,
+            "save_total": 0,
+            "pid": "31944"
+          }
+        ],
+        "url": "https://leagueh.jp/schedule/511M71/"
       }
     },
     "scorers": {
       "label": "今季の得点",
-      "note": "リーグH公式の試合ごとの記録(9試合)から数えた数字です。得点・シュートは7mスローを含みます。",
+      "note": "リーグH公式の試合ごとの記録(10試合)から数えた数字です。得点・シュートは7mスローを含みます。",
       "source_url": "https://leagueh.jp/rankings/matrix/",
       "rows": [
         {
           "name": "田代 健流",
           "team": "福井永平寺ブルーサンダー",
-          "goals": 57,
-          "shots": 73,
-          "games": 9,
+          "goals": 64,
+          "shots": 82,
+          "games": 10,
           "number": "38",
           "position": "RW",
           "rank": 1
         },
         {
+          "name": "松本 大昌",
+          "team": "福井永平寺ブルーサンダー",
+          "goals": 25,
+          "shots": 45,
+          "games": 10,
+          "number": "15",
+          "position": "LB",
+          "rank": 2
+        },
+        {
           "name": "安川 大地",
           "team": "福井永平寺ブルーサンダー",
-          "goals": 24,
-          "shots": 39,
-          "games": 9,
+          "goals": 25,
+          "shots": 43,
+          "games": 10,
           "number": "25",
           "position": "LW",
           "rank": 2
         },
         {
-          "name": "松本 大昌",
+          "name": "朝野 翔一朗",
           "team": "福井永平寺ブルーサンダー",
           "goals": 22,
-          "shots": 39,
-          "games": 9,
-          "number": "15",
-          "position": "LB",
-          "rank": 3
+          "shots": 25,
+          "games": 10,
+          "number": "4",
+          "position": "PV",
+          "rank": 4
         },
         {
           "name": "谷前 知優",
@@ -11682,17 +11876,17 @@
           "games": 7,
           "number": "27",
           "position": "RB",
-          "rank": 4
+          "rank": 5
         },
         {
-          "name": "朝野 翔一朗",
+          "name": "平野 凌斗",
           "team": "福井永平寺ブルーサンダー",
-          "goals": 19,
-          "shots": 22,
-          "games": 9,
-          "number": "4",
-          "position": "PV",
-          "rank": 5
+          "goals": 18,
+          "shots": 37,
+          "games": 10,
+          "number": "26",
+          "position": "CB",
+          "rank": 6
         },
         {
           "name": "中村 権一",
@@ -11708,61 +11902,61 @@
           "name": "玉井 康仁",
           "team": "福井永平寺ブルーサンダー",
           "goals": 17,
-          "shots": 32,
-          "games": 6,
+          "shots": 33,
+          "games": 7,
           "number": "5",
           "position": "LB",
-          "rank": 7
-        },
-        {
-          "name": "平野 凌斗",
-          "team": "福井永平寺ブルーサンダー",
-          "goals": 15,
-          "shots": 32,
-          "games": 9,
-          "number": "26",
-          "position": "CB",
           "rank": 8
         },
         {
           "name": "熊谷 友也",
           "team": "福井永平寺ブルーサンダー",
           "goals": 14,
-          "shots": 32,
-          "games": 8,
+          "shots": 33,
+          "games": 9,
           "number": "2",
           "position": "RW",
           "rank": 9
+        },
+        {
+          "name": "髙橋 友朗",
+          "team": "福井永平寺ブルーサンダー",
+          "goals": 13,
+          "shots": 28,
+          "games": 7,
+          "number": "17",
+          "position": "RB",
+          "rank": 10
+        },
+        {
+          "name": "重藤 駿介",
+          "team": "福井永平寺ブルーサンダー",
+          "goals": 12,
+          "shots": 20,
+          "games": 8,
+          "number": "31",
+          "position": "LB",
+          "rank": 11
         },
         {
           "name": "伊藤 博諒",
           "team": "福井永平寺ブルーサンダー",
           "goals": 10,
           "shots": 14,
-          "games": 8,
+          "games": 9,
           "number": "14",
           "position": "PV",
-          "rank": 10
-        },
-        {
-          "name": "重藤 駿介",
-          "team": "福井永平寺ブルーサンダー",
-          "goals": 8,
-          "shots": 16,
-          "games": 7,
-          "number": "31",
-          "position": "LB",
-          "rank": 11
+          "rank": 12
         },
         {
           "name": "フノール ヘルマン",
           "team": "福井永平寺ブルーサンダー",
           "goals": 8,
           "shots": 15,
-          "games": 8,
+          "games": 9,
           "number": "88",
           "position": "LB",
-          "rank": 11
+          "rank": 13
         },
         {
           "name": "フェリシアーノ ヌネス コヴェイロ",
@@ -11772,17 +11966,17 @@
           "games": 3,
           "number": "22",
           "position": "RB",
-          "rank": 13
+          "rank": 14
         },
         {
-          "name": "髙橋 友朗",
+          "name": "新井 駿佑",
           "team": "福井永平寺ブルーサンダー",
-          "goals": 6,
-          "shots": 18,
-          "games": 6,
-          "number": "17",
-          "position": "RB",
-          "rank": 14
+          "goals": 4,
+          "shots": 11,
+          "games": 3,
+          "number": "19",
+          "position": "CB",
+          "rank": 15
         },
         {
           "name": "下倉 佑真",
@@ -11795,21 +11989,11 @@
           "rank": 15
         },
         {
-          "name": "新井 駿佑",
-          "team": "福井永平寺ブルーサンダー",
-          "goals": 4,
-          "shots": 9,
-          "games": 2,
-          "number": "19",
-          "position": "CB",
-          "rank": 15
-        },
-        {
           "name": "エファディ アグバグロ",
           "team": "福井永平寺ブルーサンダー",
-          "goals": 2,
-          "shots": 2,
-          "games": 9,
+          "goals": 3,
+          "shots": 3,
+          "games": 10,
           "number": "8",
           "position": "LB",
           "rank": 17
@@ -11819,10 +12003,10 @@
           "team": "福井永平寺ブルーサンダー",
           "goals": 2,
           "shots": 2,
-          "games": 9,
+          "games": 10,
           "number": "33",
           "position": "GK",
-          "rank": 17
+          "rank": 18
         },
         {
           "name": "清水 大地",
@@ -11839,7 +12023,7 @@
           "team": "福井永平寺ブルーサンダー",
           "goals": 0,
           "shots": 1,
-          "games": 7,
+          "games": 8,
           "number": "29",
           "position": "GK",
           "rank": 19
@@ -11849,7 +12033,7 @@
           "team": "福井永平寺ブルーサンダー",
           "goals": 0,
           "shots": 0,
-          "games": 3,
+          "games": 4,
           "number": "12",
           "position": "GK",
           "rank": 19
@@ -13740,7 +13924,7 @@
         }
       }
     },
-    "updated_at": "2026-12-21T03:22:56.894249+00:00"
+    "updated_at": "2026-12-21T03:43:23.346223+00:00"
   },
   "ALUMNI": {
     "date": "2026-12-21",

@@ -1661,5 +1661,23 @@
     "opponent_score": 1,
     "checked_at": "2026-12-20T10:01:58.718045",
     "source_url": "https://w-fleague.jp/club/maruoka/schedule.html"
+  },
+  "th10": {
+    "my_score": 29,
+    "opponent_score": 27,
+    "checked_at": "2026-12-21T03:42:08.469998",
+    "source_url": "https://leagueh.jp/schedule/511M71/",
+    "periods": [
+      {
+        "label": "前半",
+        "my": 15,
+        "opp": 11
+      },
+      {
+        "label": "後半",
+        "my": 14,
+        "opp": 16
+      }
+    ]
   }
 }
