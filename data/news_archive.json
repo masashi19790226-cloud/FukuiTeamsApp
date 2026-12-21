@@ -1,5 +1,15 @@
 [
   {
+    "id": "bing:https://news.ksb.co.jp/article/17031108",
+    "team": "BLOWINDS",
+    "title": "【速報】バスケB.ONE・トライフープ岡山 福井ブローウィンズに勝利 7日",
+    "link": "https://news.ksb.co.jp/article/17031108",
+    "published": "2026-11-06T19:31:00+00:00",
+    "source": "KSBニュース",
+    "image": "https://www.bing.com/th?id=ONUT.J8VrnylHnbZUR-_ZJA-5qQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-07T10:21:07.952719+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:13331007621155936878",
     "team": "THUNDER",
     "title": "お知らせ #福井永平寺ブルーサンダー さんの試合オープニングに リミピンが出演させていただき ...",

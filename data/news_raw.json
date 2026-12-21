@@ -60,16 +60,6 @@
     "detected_at": "2026-11-07T10:21:07.237640+00:00"
   },
   {
-    "id": "bing:https://news.ksb.co.jp/article/17031108",
-    "team": "BLOWINDS",
-    "title": "【速報】バスケB.ONE・トライフープ岡山 福井ブローウィンズに勝利 7日",
-    "link": "https://news.ksb.co.jp/article/17031108",
-    "published": "2026-11-06T19:31:00+00:00",
-    "source": "KSBニュース",
-    "image": "https://www.bing.com/th?id=ONUT.J8VrnylHnbZUR-_ZJA-5qQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-07T10:21:07.952719+00:00"
-  },
-  {
     "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2741573",
     "team": "BLOWINDS",
     "title": "第4Qに追い上げも福井ブローウィンズ連勝ストップ Bリーグワン第9 ...",
@@ -9114,5 +9104,21 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2777791&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1lfnzYw_Tsam3Rby7Uj4r2",
     "published": "2026-12-21T18:16:03Z",
     "detected_at": "2026-12-21T19:21:13.661399+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17586455288013950428",
+    "team": "BLOWINDS",
+    "title": "【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_topics/detail/33117236/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw37MF-GZSbr60CcL6I-ZaIf",
+    "published": "2026-12-21T18:49:09Z",
+    "detected_at": "2026-12-21T19:41:13.482974+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:1750859015464974531",
+    "team": "RAC",
+    "title": "福井丸岡RUCK【公式】 on X: \"                       MATCH DAY REPO ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2134960658794033625&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw15qSGhIDKWC3lWxS4La9GX",
+    "published": "2026-12-21T17:12:31Z",
+    "detected_at": "2026-12-21T19:41:13.593146+00:00"
   }
 ]
