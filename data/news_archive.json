@@ -1,5 +1,15 @@
 [
   {
+    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261107de72205",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ 岡山に負け4連勝ならず",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261107de72205",
+    "published": "2026-11-06T20:50:00+00:00",
+    "source": "news.web",
+    "image": "",
+    "detected_at": "2026-11-07T10:41:10.175028+00:00"
+  },
+  {
     "id": "bing:https://news.ksb.co.jp/article/17031108",
     "team": "BLOWINDS",
     "title": "【速報】バスケB.ONE・トライフープ岡山 福井ブローウィンズに勝利 7日",
