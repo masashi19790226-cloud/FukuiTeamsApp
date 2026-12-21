@@ -8918,5 +8918,15 @@
     "source": "毎日新聞デジタル",
     "image": "https://www.bing.com/th?id=ONUT.V--rk_S7NLcGhS8sT0ORCA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T08:41:07.164526+00:00"
+  },
+  {
+    "id": "bing:https://japan.cnet.com/release/31234860/",
+    "team": "BLOWINDS",
+    "title": "【㈱アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を ...",
+    "link": "https://japan.cnet.com/release/31234860/",
+    "published": "2026-12-20T16:00:00+00:00",
+    "source": "CNET Japan",
+    "image": "https://www.bing.com/th?id=ONUT.O8NFgUTtTzFrgfHvS98P0g&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T09:01:14.254306+00:00"
   }
 ]
