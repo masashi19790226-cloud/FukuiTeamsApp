@@ -8,14 +8,6 @@
     "detected_at": "2026-11-06T14:41:07.252865+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:3129806045468916768",
-    "team": "THUNDER",
-    "title": "福井永平寺ブルーサンダー【公式】 on X: \"【明日開催‼️】 明日はいよいよブルサンカフェ開催日 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://twitter.com/fu_ei_bluethun/status/2118619251775029303&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw24Vc1TZvaKGax6bYq8SsZ4",
-    "published": "2026-11-06T10:05:58Z",
-    "detected_at": "2026-11-06T15:01:09.461553+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:17679944926920491535",
     "team": "BLOWINDS",
     "title": "FUKUI CONNECTED SERIES 特別インタビュー｜福井ブローウィンズ - YouTube",
@@ -8972,5 +8964,31 @@
     "detected_at": "2026-12-21T09:41:22.357202+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/%E3%82%A2%E3%83%88%E3%83%A0%E3%81%95%E3%81%BE%E3%82%A4%E3%83%B3%E3%83%92%E3%82%99%E5%91%8A%E7%9F%A5.jpg"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7003017392659369751",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズ連敗3で止める 岡本が起爆剤に 丸岡RUCKは首位西宮に惜敗 ブルー ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1tXQa_F_0cCMER7zDj2chY",
+    "published": "2026-12-21T09:57:38Z",
+    "detected_at": "2026-12-21T10:21:08.947373+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6695774912285413780",
+    "team": "BLOWINDS",
+    "title": "3連敗のあとの快勝に感じたこと #Bリーグ #バスケットボール #福井ブローウィンズ - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/ePVllT5PXCw&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0oK4byXjWR15aNvHxvkcr0",
+    "published": "2026-12-21T03:28:54Z",
+    "detected_at": "2026-12-21T10:21:08.947449+00:00"
+  },
+  {
+    "id": "bing:https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403",
+    "team": "BLOWINDS",
+    "title": "【おじゃスポ】ブローウィンズ連敗3で止める 岡本が起爆剤に 丸岡 ...",
+    "link": "https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403",
+    "published": "2026-12-21T01:54:00+00:00",
+    "source": "Yahoo!ニュース",
+    "image": "https://www.bing.com/th?id=ONUT.RwuxJczBjWTzsqHL3HjAiw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T10:21:09.362065+00:00"
   }
 ]
