@@ -8,14 +8,6 @@
     "detected_at": "2026-11-06T10:01:08.023395+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:18302568197415593828",
-    "team": "BLOWINDS",
-    "title": "今週末はFUKUI CONNECTED SIRIES🌪️ ＼ #JA福井県 様とともに、「BLOWINDSマルシェ」の ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/FUKUI_BLOWINDS/status/2118614879276044497&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2K-i8jByUkZqpAKPBcPwpi",
-    "published": "2026-11-06T08:21:15Z",
-    "detected_at": "2026-11-06T11:41:07.758971+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:14269979162159033552",
     "team": "RAC",
     "title": "福井丸岡RUCK【公式】 on X: \"投票ありがとうございました。 選手への質問 「寒くなる季節",
@@ -8916,5 +8908,15 @@
     "source": "デジタルPRプラットフォーム",
     "image": "https://www.bing.com/th?id=ONUT.O8NFgUTtTzFrgfHvS98P0g&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T08:21:09.832262+00:00"
+  },
+  {
+    "id": "bing:https://mainichi.jp/articles/20261221/pls/00m/020/303000c",
+    "team": "BLOWINDS",
+    "title": "[㈱アトム×福井ブローウィンズコラボ企画]抽選で100組200名様を熱狂 ...",
+    "link": "https://mainichi.jp/articles/20261221/pls/00m/020/303000c",
+    "published": "2026-12-20T23:59:00+00:00",
+    "source": "毎日新聞デジタル",
+    "image": "https://www.bing.com/th?id=ONUT.V--rk_S7NLcGhS8sT0ORCA&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-21T08:41:07.164526+00:00"
   }
 ]
