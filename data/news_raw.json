@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:14600200033452613572",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"    地域貢献活動     福井県人権啓発ネットワーク協議会様と連携し",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2118637014597976114&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1pz7v82-bvTcxBunZmqbwP",
-    "published": "2026-11-06T09:36:22Z",
-    "detected_at": "2026-11-06T10:01:08.023395+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:14269979162159033552",
     "team": "RAC",
     "title": "福井丸岡RUCK【公式】 on X: \"投票ありがとうございました。 選手への質問 「寒くなる季節",
@@ -22,14 +14,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2118556441967776107&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw26tef58c_WbfzcfF34sE-H",
     "published": "2026-11-06T09:48:33Z",
     "detected_at": "2026-11-06T14:41:07.252909+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:17386882874966220644",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの新ヘッドコーチに中堀純希氏が就任、語った率直な思い バスケ Bリーグワン ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/27ce71beb31942189fde48a3b09ea7ff4efbe8a6/images/000&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0b8EaRiBF9ugxmNBxKOYUw",
-    "published": "2026-11-06T09:37:58Z",
-    "detected_at": "2026-11-06T15:01:09.177460+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:3129806045468916768",
@@ -8938,5 +8922,63 @@
     "source": "朝日新聞デジタル",
     "image": "https://www.bing.com/th?id=ONUT.O8NFgUTtTzFrgfHvS98P0g&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T09:21:07.605910+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6260889343543546859",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.afpbb.com/articles/-/3668445%3Fcx_part%3Dtop_category%26cx_position%3D2&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2sfRe44SNdDpbHXi4_mfOG",
+    "published": "2026-12-21T09:04:54Z",
+    "detected_at": "2026-12-21T09:41:06.530903+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:58800026544851062",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_topics/detail/33116495/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw35gTJDj6QSXdKZ8DMX7PXd",
+    "published": "2026-12-21T09:03:24Z",
+    "detected_at": "2026-12-21T09:41:06.530918+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:3295542605195461842",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://kahoku.news/bizlabo/release-contents/dpr151363/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0iwX8VeDz9EIuEO-ko98xG",
+    "published": "2026-12-21T09:01:41Z",
+    "detected_at": "2026-12-21T09:41:06.530929+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12173842630015796712",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1993536&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3XLYmOGRJ_IwL9N5peX_yd",
+    "published": "2026-12-21T08:16:21Z",
+    "detected_at": "2026-12-21T09:41:06.530939+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2245505072527958728",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://prtimes.com/main/html/rd/p/000000820.000043111.html&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3zxHeWpZ8jz8cNTYTrwzQD",
+    "published": "2026-12-21T08:05:52Z",
+    "detected_at": "2026-12-21T09:41:06.530956+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7054463929468734238",
+    "team": "BLOWINDS",
+    "title": "【イベント情報】福井ブローウィンズ × 株式会社アトム お食事で試合へご招待キャンペーン開始！",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51951&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2AevT9B5uWd3A4NjHAHKhU",
+    "published": "2026-12-21T08:00:37Z",
+    "detected_at": "2026-12-21T09:41:06.530966+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51951",
+    "team": "BLOWINDS",
+    "title": "【イベント情報】福井ブローウィンズ × 株式会社アトム お食事で試合へご招待キャンペーン開始！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51951",
+    "published": "2026-12-21T09:00:00+09:00",
+    "detected_at": "2026-12-21T09:41:22.357202+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%A2%E3%83%88%E3%83%A0%E3%81%95%E3%81%BE%E3%82%A4%E3%83%B3%E3%83%92%E3%82%99%E5%91%8A%E7%9F%A5.jpg"
   }
 ]
