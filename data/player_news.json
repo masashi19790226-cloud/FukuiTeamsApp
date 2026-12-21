@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T17:01:27.162218+00:00",
- "cursor": 107,
+ "updated_at": "2026-12-21T17:21:20.782638+00:00",
+ "cursor": 117,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1934,6 +1934,13 @@
    }
   ],
   "VERCOSTA|古川海人": [
+   {
+    "title": "【おじゃスポ】ブローウィンズ連敗3で止める 岡本が起爆剤に 丸岡 ...",
+    "link": "https://news.yahoo.co.jp/articles/d864af323df44780ed14fb09724e049b7d094403",
+    "published": "2026-12-21T01:54:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-21T17:21:20.782638+00:00"
+   },
    {
     "title": "最上位リーグの矜持見せつけた！ ホッケー日本リーグ・ヴェル ...",
     "link": "https://www.chunichi.co.jp/article/1356176",
