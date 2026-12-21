@@ -9072,5 +9072,21 @@
     "source": "朝日新聞デジタル",
     "image": "https://www.bing.com/th?id=ONUT.vW72X3qDBFx5zTKAPU6aew&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-21T16:01:08.146989+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14807637378087463056",
+    "team": "THUNDER",
+    "title": "【2026-27 LEAGUE H】BK刈谷第9戦 vs福井永平寺ブルーサンダー 試合ハイライト - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DTb0DqXNGzYA&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw1Fbi6NyE8OWRBg2aywOh4N",
+    "published": "2026-12-21T10:03:53Z",
+    "detected_at": "2026-12-21T16:21:07.922015+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15157914857939599330",
+    "team": "THUNDER",
+    "title": "2026-27 リーグH 豊田合成ブルーファルコン名古屋 vs 福井永平寺ブルーサンダー",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ensei.navitime.co.jp/ja/event/league-h-toyoda-gosei-blue-falcon-nagoya-vs-fukui-eiheiji-blue-thunder-2027&ct=ga&cd=CAIyGjBmMWI2NGY4ZGE4ZjBlOTI6Y29tOmphOlVT&usg=AOvVaw0yWuL_I2po14nYBNrxsgQ8",
+    "published": "2026-12-21T07:58:38Z",
+    "detected_at": "2026-12-21T16:21:07.922033+00:00"
   }
 ]
