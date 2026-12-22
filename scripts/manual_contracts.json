@@ -1,5 +1,5 @@
 {
-  "_説明": "来季の契約の手書き分。data/contracts.json に、自動で読んだ分と合わせて入る(同じ名前なら、ここに書いた分を使う)。status は renew(契約更新)・leave(退団。note に 移籍・引退・契約満了 など)・new(新加入)。until の日から Web は印を出さない。remove に書いた名前は自動の分から外す。",
+  "_説明": "来季の契約の手書き分。data/contracts.json に、自動で読んだ分と合わせて入る(同じ名前なら、ここに書いた分を使う。ただし date より後に公式の発表が出たら、新しい発表を使う)。status は renew(契約更新)・leave(退団。note に 移籍・引退・契約満了 など)・new(新加入)。until の日から Web は印を出さない。remove に書いた名前は自動の分から外す。",
   "UNITED": {
     "until": "2027-03-01",
     "players": [
@@ -40,6 +40,44 @@
         "note": "移籍",
         "date": "2026-12-19",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7174"
+      },
+      {
+        "name": "杉本 大雅",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "立山 大祐",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "和泉 颯",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "眞古 大輔",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7177"
+      },
+      {
+        "name": "野村 魁",
+        "status": "renew",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7179"
+      },
+      {
+        "name": "若月 尋",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7180"
       }
     ],
     "remove": []

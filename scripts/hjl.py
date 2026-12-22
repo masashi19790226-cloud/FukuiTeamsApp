@@ -20,10 +20,15 @@ check_alerts.py(ニュース)から使う。読み込み(fetch)は呼ぶ側の�
 """
 
 import html as htmllib
+import json
 import re
+import socket
+import time
+import urllib.request
 from datetime import datetime
 
 HJL = "https://hjl-hockey.tv"
+HJL_HOST = "hjl-hockey.tv"
 SCHEDULE_URL = HJL + "/schedule/"
 RANKING_URL = HJL + "/ranking/"
 NEWS_URL = HJL + "/news/"
@@ -79,6 +84,55 @@ VENUES = {
     "三成公園": "三成公園ホッケー場",
     "広島広域": "広島広域公園第二球技場",
 }
+
+
+# ---------- サイトの住所(IPアドレス)が引けないときの備え(2026/12/22 追加) ----------
+# GitHub Actions から hjl-hockey.tv の住所が引けない(Temporary failure in name resolution)ことが、
+# 2026/12/20 ごろから3回に1回ほどある。サイトは動いているので、少し待って引き直し、
+# それでもだめなら公開のDNS(Cloudflare・Google)に聞く。このサイトだけに効き、ほかのサイトの読み込みは変えない。
+# hjl を import した処理(日程・結果・順位表・ニュース)の全部に効く。HTTPS の証明書の確認はいつもどおり行われる
+DNS_WAITS = (2, 5)  # 引き直す前に待つ秒数
+PUBLIC_DNS = ("https://1.1.1.1/dns-query?name={}&type=A", "https://8.8.8.8/resolve?name={}&type=A")
+_system_getaddrinfo = socket.getaddrinfo
+_public_ip = {}  # この実行のあいだ覚えておく
+
+
+def _ask_public_dns(host: str) -> str:
+    """公開のDNSで host の IPv4 アドレスを調べる。分からなければ空"""
+    for url in PUBLIC_DNS:
+        try:
+            req = urllib.request.Request(url.format(host), headers={"Accept": "application/dns-json"})
+            with urllib.request.urlopen(req, timeout=10) as res:
+                data = json.loads(res.read().decode("utf-8"))
+            for a in data.get("Answer", []):
+                if a.get("type") == 1:
+                    return a["data"]
+        except Exception as e:
+            print(f"[WARN] HJL: 公開のDNSに聞けませんでした {e!r}")
+    return ""
+
+
+def _getaddrinfo(host, *args, **kwargs):
+    if host != HJL_HOST:
+        return _system_getaddrinfo(host, *args, **kwargs)
+    if host in _public_ip:
+        return _system_getaddrinfo(_public_ip[host], *args, **kwargs)
+    for wait in (*DNS_WAITS, None):
+        try:
+            return _system_getaddrinfo(host, *args, **kwargs)
+        except socket.gaierror as e:
+            if wait is None:
+                ip = _ask_public_dns(host)
+                if not ip:
+                    raise
+                print(f"[INFO] HJL: {host} の住所が引けないので、公開のDNSの答え({ip})を使います({e})")
+                _public_ip[host] = ip
+                return _system_getaddrinfo(ip, *args, **kwargs)
+            time.sleep(wait)
+
+
+socket.getaddrinfo = _getaddrinfo
+
 
 # タブの名前(日程のページの <div id="…">)→ リーグの名前
 DIVISIONS = {"women": "さくらリーグ", "h1": "サムライリーグD1", "h2": "サムライリーグD2"}

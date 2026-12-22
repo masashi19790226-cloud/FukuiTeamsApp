@@ -256,7 +256,9 @@ def scrape_vercosta():
     ホーム・アウェイ・中立は会場で決める(hjl.home_away)。例外は manual_schedule.json の home_away_overrides"""
     page = safe_fetch("VERCOSTA", hjl.SCHEDULE_URL)
     if not page:
-        raise RuntimeError("ホッケージャパンリーグ公式の日程・結果のページを読めませんでした")
+        # つながらないだけのときは、ほかのチームと同じく今の日程のままにする(「日程」全体を失敗にしない)。
+        # 失敗したことは safe_fetch が data/health.json に残し、続けて3回失敗すると Issue で知らせる
+        return []
     overrides = home_away_overrides()
     games = []
     for r in hjl.schedule(page):
