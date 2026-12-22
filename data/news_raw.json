@@ -9260,5 +9260,25 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.nicovideo.jp/watch/nw20159253%3Fnews_ref%3D20_20&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2_1CmnkGmEM-15Rg3h5lqM",
     "published": "2026-12-21T17:52:38Z",
     "detected_at": "2026-12-22T09:41:08.947907+00:00"
+  },
+  {
+    "id": "bing:https://www.oricon.co.jp/pressrelease/3144822/",
+    "team": "BLOWINDS",
+    "title": "【(株)アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を ...",
+    "link": "https://www.oricon.co.jp/pressrelease/3144822/",
+    "published": "2026-12-21T09:47:00+00:00",
+    "source": "ORICON NEWS",
+    "image": "https://www.bing.com/th?id=ONUT.vW72X3qDBFx5zTKAPU6aew&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-22T11:41:08.067382+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2779060",
+    "team": "UNITED",
+    "title": "福井ユナイテッドがFW野村魁と契約更新 MF若月尋は移籍 サッカー ...",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2779060",
+    "published": "2026-12-22T03:30:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.baEsCbgwcXCYR0CNzmf6eg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-22T11:41:09.520246+00:00"
   }
 ]
