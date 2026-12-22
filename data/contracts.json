@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-20T23:03:33+09:00",
+    "updated_at": "2026-12-22T21:43:33+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -42,9 +42,137 @@
         "status": "renew",
         "date": "2026-12-19",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "和泉 颯",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "杉本 大雅",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "眞古 大輔",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7177"
+      },
+      {
+        "name": "立山 大祐",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "若月 尋",
+        "status": "leave",
+        "note": "移籍",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7180"
+      },
+      {
+        "name": "野村 魁",
+        "status": "renew",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7179"
       }
     ],
-    "last_news_id": 7139,
-    "auto": []
+    "last_news_id": 7180,
+    "seen_ids": [
+      7172,
+      7173,
+      7174,
+      7175,
+      7176,
+      7177,
+      7178,
+      7179,
+      7180
+    ],
+    "scan_version": 2,
+    "last_error": "",
+    "auto": [
+      {
+        "name": "加納 大",
+        "status": "leave",
+        "date": "2026-12-15",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7154",
+        "note": "期限付き移籍満了"
+      },
+      {
+        "name": "今道 恭",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "山口 哲平",
+        "status": "renew",
+        "date": "2026-12-18",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7172"
+      },
+      {
+        "name": "和田 俊星",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "廣岡 睦樹",
+        "status": "leave",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7174",
+        "note": "移籍"
+      },
+      {
+        "name": "清水 雅仁",
+        "status": "renew",
+        "date": "2026-12-19",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7173"
+      },
+      {
+        "name": "和泉 颯",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "杉本 大雅",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "眞古 大輔",
+        "status": "leave",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7177",
+        "note": "移籍"
+      },
+      {
+        "name": "立山 大祐",
+        "status": "renew",
+        "date": "2026-12-21",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7175"
+      },
+      {
+        "name": "若月 尋",
+        "status": "leave",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7180",
+        "note": "移籍"
+      },
+      {
+        "name": "野村 魁",
+        "status": "renew",
+        "date": "2026-12-22",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7179"
+      }
+    ]
   }
 }
