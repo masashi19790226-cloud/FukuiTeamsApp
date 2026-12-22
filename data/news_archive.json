@@ -1,5 +1,35 @@
 [
   {
+    "id": "bing:https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1336811",
+    "team": "THUNDER",
+    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
+    "link": "https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1336811",
+    "published": "2026-11-07T12:05:00+00:00",
+    "source": "dメニューニュース",
+    "image": "https://www.bing.com/th?id=ONUT.rFCbNgzh4kxDJE91nMIQQQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-09T08:21:11.171957+00:00"
+  },
+  {
+    "id": "bing:https://www.chunichi.co.jp/article/1336811?rct=fukui",
+    "team": "THUNDER",
+    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
+    "link": "https://www.chunichi.co.jp/article/1336811?rct=fukui",
+    "published": "2026-11-07T12:05:00+00:00",
+    "source": "中日新聞",
+    "image": "",
+    "detected_at": "2026-11-23T09:01:11.072984+00:00"
+  },
+  {
+    "id": "bing:https://www.chunichi.co.jp/article/1336811",
+    "team": "THUNDER",
+    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
+    "link": "https://www.chunichi.co.jp/article/1336811",
+    "published": "2026-11-07T12:05:00+00:00",
+    "source": "中日新聞",
+    "image": "",
+    "detected_at": "2026-11-23T13:21:10.732380+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:4968804410760223195",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ追い上げ実らず連勝ストップ バスケBリーグワン、ホームでトライフープ岡山戦",

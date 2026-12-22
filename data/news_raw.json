@@ -238,16 +238,6 @@
     "image": "https://www.fukuieiheijihand.co.jp/wp-content/themes/blue_thunder/img/common/page.png"
   },
   {
-    "id": "bing:https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1336811",
-    "team": "THUNDER",
-    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
-    "link": "https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1336811",
-    "published": "2026-11-07T12:05:00+00:00",
-    "source": "dメニューニュース",
-    "image": "https://www.bing.com/th?id=ONUT.rFCbNgzh4kxDJE91nMIQQQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-09T08:21:11.171957+00:00"
-  },
-  {
     "id": "bing:https://news.ntv.co.jp/n/fbc/category/society/fb8ba8e73e672e49b5bbac542beafa9d19",
     "team": "BLOWINDS",
     "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手 ...",
@@ -3437,16 +3427,6 @@
     "detected_at": "2026-11-22T21:41:07.370796+00:00"
   },
   {
-    "id": "bing:https://www.chunichi.co.jp/article/1336811?rct=fukui",
-    "team": "THUNDER",
-    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
-    "link": "https://www.chunichi.co.jp/article/1336811?rct=fukui",
-    "published": "2026-11-07T12:05:00+00:00",
-    "source": "中日新聞",
-    "image": "",
-    "detected_at": "2026-11-23T09:01:11.072984+00:00"
-  },
-  {
     "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2754160",
     "team": "THUNDER",
     "title": "福井永平寺ブルーサンダーが今シーズン初勝利 ハンドボールのリーグH",
@@ -3507,16 +3487,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://tver.jp/episodes/epn6fk12gy&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1vLliUklUuzkg5iguOeHuD",
     "published": "2026-11-23T11:41:34Z",
     "detected_at": "2026-11-23T12:41:06.662516+00:00"
-  },
-  {
-    "id": "bing:https://www.chunichi.co.jp/article/1336811",
-    "team": "THUNDER",
-    "title": "ハンドボール・ブルーサンダーの選手がファンをおもてなし 永平寺 ...",
-    "link": "https://www.chunichi.co.jp/article/1336811",
-    "published": "2026-11-07T12:05:00+00:00",
-    "source": "中日新聞",
-    "image": "",
-    "detected_at": "2026-11-23T13:21:10.732380+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:7102211908203997332",
