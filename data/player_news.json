@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T12:01:28.846457+00:00",
- "cursor": 144,
+ "updated_at": "2026-12-23T12:21:17.803964+00:00",
+ "cursor": 7,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1271,6 +1271,13 @@
    },
    {
     "title": "【横浜エクセレンス】「#1 トレイ・ボイドIII」「りそなグループ B ...",
+    "link": "https://www.sankei.com/pressrelease/prtimes/K6MU5UMGVZOHHHYNRXRIG754CY/",
+    "published": "2026-04-26T15:00:00+00:00",
+    "source": "産経新聞",
+    "detected_at": "2026-12-23T12:21:17.803964+00:00"
+   },
+   {
+    "title": "【横浜エクセレンス】「#1 トレイ・ボイドIII」「りそなグループ B ...",
     "link": "https://sports.yahoo.co.jp/official/detail/2026042300029-spnaviow",
     "published": "2026-04-26T02:00:00+00:00",
     "source": "スポーツナビ",
@@ -1904,6 +1911,13 @@
     "published": "2026-12-08T08:27:00+00:00",
     "source": "Yahoo!ニュース",
     "detected_at": "2026-12-14T00:21:16.680209+00:00"
+   },
+   {
+    "title": "【香川ファイブアローズ】サルダール・カルフーン選手 契約解除の ...",
+    "link": "https://www.excite.co.jp/news/article/Prtimes_2026-12-08-60406-757/",
+    "published": "2026-12-07T23:45:00+00:00",
+    "source": "Excite エキサイト",
+    "detected_at": "2026-12-23T12:21:17.803964+00:00"
    },
    {
     "title": "【香川ファイブアローズ】サルダール・カルフーン選手 契約解除の ...",
