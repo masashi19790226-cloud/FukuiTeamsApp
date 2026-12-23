@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-22T21:43:33+09:00",
+    "updated_at": "2026-12-23T12:03:36+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -80,9 +80,15 @@
         "status": "renew",
         "date": "2026-12-22",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7179"
+      },
+      {
+        "name": "中島 修斗",
+        "status": "renew",
+        "date": "2026-12-23",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7181"
       }
     ],
-    "last_news_id": 7180,
+    "last_news_id": 7181,
     "seen_ids": [
       7172,
       7173,
@@ -92,7 +98,8 @@
       7177,
       7178,
       7179,
-      7180
+      7180,
+      7181
     ],
     "scan_version": 2,
     "last_error": "",
@@ -172,6 +179,12 @@
         "status": "renew",
         "date": "2026-12-22",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7179"
+      },
+      {
+        "name": "中島 修斗",
+        "status": "renew",
+        "date": "2026-12-23",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7181"
       }
     ]
   }
