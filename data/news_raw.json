@@ -9170,5 +9170,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51986&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0iyWk0oOMGR4Kg_LvQDEuK",
     "published": "2026-12-23T01:48:03Z",
     "detected_at": "2026-12-23T02:41:10.783974+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51982",
+    "team": "BLOWINDS",
+    "title": "【U18】第2回トライアウト開催について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51982",
+    "published": "2026-12-23T09:00:00+09:00",
+    "detected_at": "2026-12-23T04:21:20.779677+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/U18%20%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88130.jpg"
   }
 ]
