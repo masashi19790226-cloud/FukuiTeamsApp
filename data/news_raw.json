@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:10299939680884675582",
-    "team": "BLOWINDS",
-    "title": "第4Qに追い上げも福井ブローウィンズ連勝ストップ Bリーグワン第9節、トライフープ岡山と対戦",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://kumin.news/fukui/articles/1302277&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0LTIrsQ5Cf7dtITDQAaFKn",
-    "published": "2026-11-08T02:09:20Z",
-    "detected_at": "2026-11-08T05:01:07.058932+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:15156472405866108965",
     "team": "UNITED",
     "title": "万年社会人リーグ福井ユナイテッドw｜爆サイ.com北陸版",
@@ -9208,5 +9200,15 @@
     "detected_at": "2026-12-23T02:01:20.107600+00:00",
     "source": "ブローウィンズ公式",
     "image": "https://www.fukuiblowinds.com/files/user/GU15%20%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88.jpg"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/category/news-fukui/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84?page=2",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズ、今季香川でプレーした新外国人選手を獲得 ...",
+    "link": "https://www.fukuishimbun.co.jp/category/news-fukui/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84?page=2",
+    "published": "2026-12-22T16:01:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.SyxHWjb47k7Q2QpuhWwxmQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-23T02:21:09.071305+00:00"
   }
 ]
