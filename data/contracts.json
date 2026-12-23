@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-23T12:03:36+09:00",
+    "updated_at": "2026-12-23T17:03:12+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -86,9 +86,16 @@
         "status": "renew",
         "date": "2026-12-23",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7181"
+      },
+      {
+        "name": "鬼京 大翔",
+        "status": "leave",
+        "date": "2026-12-23",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7182",
+        "note": "移籍"
       }
     ],
-    "last_news_id": 7181,
+    "last_news_id": 7182,
     "seen_ids": [
       7172,
       7173,
@@ -99,7 +106,8 @@
       7178,
       7179,
       7180,
-      7181
+      7181,
+      7182
     ],
     "scan_version": 2,
     "last_error": "",
@@ -185,6 +193,13 @@
         "status": "renew",
         "date": "2026-12-23",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7181"
+      },
+      {
+        "name": "鬼京 大翔",
+        "status": "leave",
+        "date": "2026-12-23",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7182",
+        "note": "移籍"
       }
     ]
   }
