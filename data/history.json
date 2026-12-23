@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "v": 5,
  "pending": false,
  "photo_rule": 2,
  "log_rule": 2,
  "reading_rule": 1,
- "updated_at": "2026-12-22T15:13:15.570700+00:00",
+ "updated_at": "2026-12-23T15:08:32.638527+00:00",
  "teams": {
   "UNITED": {
    "source": "ユナイテッド公式サイトの試合情報",
@@ -48157,11 +48157,11 @@
      "pid": "30954",
      "now_team": "大同フェニックス東海",
      "now_checked": "2026-12-23",
+     "photo": "https://leagueh.jp/files/2026/player/daido/p30954.jpg",
      "birthday": "1997-11-28",
      "hometown": "富山県",
      "bd_checked": true,
-     "hm_checked": true,
-     "photo": "https://leagueh.jp/files/2026/player/daido/p30954.jpg"
+     "hm_checked": true
     },
     {
      "name": "ビルケフェルト サイモン",
@@ -50369,11 +50369,11 @@
      "pid": "31643",
      "now_team": "豊田合成ブルーファルコン名古屋",
      "now_checked": "2026-12-23",
+     "photo": "https://leagueh.jp/files/2026/player/toyodagosei/p31643.jpg",
      "birthday": "2003-10-14",
      "hometown": "愛知県",
      "bd_checked": true,
-     "hm_checked": true,
-     "photo": "https://leagueh.jp/files/2026/player/toyodagosei/p31643.jpg"
+     "hm_checked": true
     },
     {
      "name": "ビルケフェルト シモン",
@@ -67491,7 +67491,7 @@
        6
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "横山 夢花",
@@ -68401,7 +68401,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "荒井 一花",
@@ -70096,7 +70096,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "now_team": "バルドラール浦安ラス・ボニータス",
      "birthday": "2001-10-12",
      "hometown": "福井県",
@@ -74307,7 +74307,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "平田 梨豊",
@@ -75398,7 +75398,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "横川 四葉",
@@ -76459,7 +76459,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "others": {
       "apps": 11,
       "starts": 6,
@@ -76935,7 +76935,7 @@
        10
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "now_team": "SWHレディース西宮",
      "birthday": "1999-03-13",
      "hometown": "福井県",
@@ -78715,7 +78715,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "now_team": "アルコ神戸",
      "birthday": "2002-01-11",
      "hometown": "福井県",
@@ -78969,7 +78969,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "加藤 鈴菜",
@@ -79177,7 +79177,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "now_team": "SWHレディース西宮",
      "birthday": "2007-12-01",
      "hometown": "広島県",
@@ -79355,7 +79355,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "西端 円麻",
@@ -79634,7 +79634,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "長谷川 詩花",
@@ -79905,7 +79905,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "田中 悠香",
@@ -80029,7 +80029,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "鵜飼 真也子",
@@ -80137,7 +80137,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "五十嵐 愛海",
@@ -80231,7 +80231,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "佐藤 希穂",
@@ -80511,7 +80511,7 @@
        4
       ]
      ],
-     "now_checked": "2026-12-23",
+     "now_checked": "2026-12-24",
      "others": {
       "apps": 23,
       "starts": 17,
@@ -80635,7 +80635,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "山口 陽愛",
@@ -80760,7 +80760,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "今村 結里",
@@ -80833,7 +80833,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     },
     {
      "name": "福田 真悠",
@@ -80865,7 +80865,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-23"
+     "now_checked": "2026-12-24"
     }
    ],
    "players_from": "lineup",
@@ -157597,14 +157597,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 27,
       "pts": 108,
       "reb": 52,
       "ast": 80,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -171835,14 +171835,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 147,
       "reb": 19,
       "ast": 34,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -176977,14 +176977,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 24,
       "pts": 21,
       "reb": 51,
       "ast": 34,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -179428,14 +179428,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 145,
       "reb": 53,
       "ast": 81,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -181703,14 +181703,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 27,
       "pts": 228,
       "reb": 203,
       "ast": 45,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -183822,14 +183822,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 6,
       "pts": 3,
       "reb": 3,
       "ast": 0,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -190556,14 +190556,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 28,
       "pts": 521,
       "reb": 232,
       "ast": 74,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -192021,14 +192021,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 24,
       "pts": 112,
       "reb": 22,
       "ast": 16,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -194853,14 +194853,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 24,
       "pts": 79,
       "reb": 68,
       "ast": 15,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -197401,14 +197401,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 27,
       "pts": 866,
       "reb": 121,
       "ast": 124,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
@@ -204121,14 +204121,14 @@
        }
       ]
      },
-     "career_date": "2026-12-23",
+     "career_date": "2026-12-24",
      "now_stats": {
       "season": "2026-27",
       "g": 21,
       "pts": 60,
       "reb": 23,
       "ast": 6,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
      }
     },
     {
