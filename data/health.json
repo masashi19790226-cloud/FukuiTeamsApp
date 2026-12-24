@@ -1,109 +1,67 @@
 {
-  "updated_at": "2026-12-24T05:44:24.703480+00:00",
+  "updated_at": "2026-12-24T06:04:56.250238+00:00",
   "streak_alert": 3,
   "problems": [
     {
       "key": "missing:bw21",
       "label": "公式サイトから消えた試合: bw21",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-01-20 vs 鹿児島 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw22",
       "label": "公式サイトから消えた試合: bw22",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-01-23 vs 新潟 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw23",
       "label": "公式サイトから消えた試合: bw23",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-01-24 vs 新潟 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
-      "key": "missing:bw27",
-      "label": "公式サイトから消えた試合: bw27",
-      "streak": 4,
-      "note": "2027-02-06 vs 金沢 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
-      "key": "missing:bw28",
-      "label": "公式サイトから消えた試合: bw28",
-      "streak": 4,
-      "note": "2027-02-07 vs 金沢 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
-      "key": "missing:bw29",
-      "label": "公式サイトから消えた試合: bw29",
-      "streak": 4,
-      "note": "2027-02-13 vs 東京Z が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
-      "key": "missing:bw30",
-      "label": "公式サイトから消えた試合: bw30",
-      "streak": 4,
-      "note": "2027-02-14 vs 東京Z が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
-      "key": "missing:bw34",
-      "label": "公式サイトから消えた試合: bw34",
-      "streak": 4,
-      "note": "2027-02-27 vs FE名古屋 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
-      "key": "missing:bw35",
-      "label": "公式サイトから消えた試合: bw35",
-      "streak": 4,
-      "note": "2027-02-28 vs FE名古屋 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "failing_since": "2026-12-24T04:43:51.784917+00:00"
-    },
-    {
       "key": "missing:bw36",
       "label": "公式サイトから消えた試合: bw36",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-03 vs 八王子 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw39",
       "label": "公式サイトから消えた試合: bw39",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-13 vs 青森 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw40",
       "label": "公式サイトから消えた試合: bw40",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-14 vs 青森 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw41",
       "label": "公式サイトから消えた試合: bw41",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-17 vs 熊本 が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw44",
       "label": "公式サイトから消えた試合: bw44",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-27 vs 横浜EX が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     },
     {
       "key": "missing:bw45",
       "label": "公式サイトから消えた試合: bw45",
-      "streak": 7,
+      "streak": 8,
       "note": "2027-03-28 vs 横浜EX が公式サイトの日程にありません(延期・日程変更の可能性)",
       "failing_since": "2026-12-24T03:43:26.820291+00:00"
     }
@@ -117,7 +75,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_invite:RAC": {
       "label": "無料招待(Googleアラート) / 丸岡RUCK",
@@ -126,7 +84,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_invite:THUNDER": {
       "label": "無料招待(Googleアラート) / ブルーサンダー",
@@ -135,7 +93,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_invite:UNITED": {
       "label": "無料招待(Googleアラート) / ユナイテッド",
@@ -144,7 +102,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_news:BLOWINDS": {
       "label": "ニュース(Googleアラート) / ブローウィンズ",
@@ -153,7 +111,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_news:RAC": {
       "label": "ニュース(Googleアラート) / 丸岡RUCK",
@@ -162,7 +120,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_news:THUNDER": {
       "label": "ニュース(Googleアラート) / ブルーサンダー",
@@ -171,7 +129,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "alert_news:UNITED": {
       "label": "ニュース(Googleアラート) / ユナイテッド",
@@ -180,16 +138,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "bing:BLOWINDS": {
       "label": "ニュース(Bing) / ブローウィンズ",
       "ok": true,
-      "count": 25,
+      "count": 14,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "bing:RAC": {
       "label": "ニュース(Bing) / 丸岡RUCK",
@@ -198,7 +156,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "bing:THUNDER": {
       "label": "ニュース(Bing) / ブルーサンダー",
@@ -207,7 +165,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "bing:UNITED": {
       "label": "ニュース(Bing) / ユナイテッド",
@@ -216,7 +174,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
+    },
+    "contracts:UNITED": {
+      "label": "contracts / ユナイテッド",
+      "ok": true,
+      "count": 15,
+      "note": "",
+      "streak": 0,
+      "failing_since": null,
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "fresh:BLOWINDS": {
       "label": "新しいニュースが来ない / ブローウィンズ",
@@ -225,7 +192,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "fresh:RAC": {
       "label": "新しいニュースが来ない / 丸岡RUCK",
@@ -234,7 +201,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "fresh:THUNDER": {
       "label": "新しいニュースが来ない / ブルーサンダー",
@@ -243,7 +210,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "fresh:UNITED": {
       "label": "新しいニュースが来ない / ユナイテッド",
@@ -252,14 +219,14 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "missing:bw21": {
       "label": "公式サイトから消えた試合: bw21",
       "ok": false,
       "count": null,
       "note": "2027-01-20 vs 鹿児島 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -268,7 +235,7 @@
       "ok": false,
       "count": null,
       "note": "2027-01-23 vs 新潟 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -277,62 +244,8 @@
       "ok": false,
       "count": null,
       "note": "2027-01-24 vs 新潟 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw27": {
-      "label": "公式サイトから消えた試合: bw27",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-06 vs 金沢 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw28": {
-      "label": "公式サイトから消えた試合: bw28",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-07 vs 金沢 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw29": {
-      "label": "公式サイトから消えた試合: bw29",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-13 vs 東京Z が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw30": {
-      "label": "公式サイトから消えた試合: bw30",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-14 vs 東京Z が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw34": {
-      "label": "公式サイトから消えた試合: bw34",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-27 vs FE名古屋 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
-      "last_ok_at": null
-    },
-    "missing:bw35": {
-      "label": "公式サイトから消えた試合: bw35",
-      "ok": false,
-      "count": null,
-      "note": "2027-02-28 vs FE名古屋 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 4,
-      "failing_since": "2026-12-24T04:43:51.784917+00:00",
       "last_ok_at": null
     },
     "missing:bw36": {
@@ -340,7 +253,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-03 vs 八王子 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -349,7 +262,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-13 vs 青森 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -358,7 +271,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-14 vs 青森 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -367,7 +280,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-17 vs 熊本 が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -376,7 +289,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-27 vs 横浜EX が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -385,7 +298,7 @@
       "ok": false,
       "count": null,
       "note": "2027-03-28 vs 横浜EX が公式サイトの日程にありません(延期・日程変更の可能性)",
-      "streak": 7,
+      "streak": 8,
       "failing_since": "2026-12-24T03:43:26.820291+00:00",
       "last_ok_at": null
     },
@@ -396,7 +309,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "official:RAC": {
       "label": "公式サイト / 丸岡RUCK",
@@ -405,7 +318,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "official:THUNDER": {
       "label": "公式サイト / ブルーサンダー",
@@ -414,7 +327,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "official:UNITED": {
       "label": "公式サイト / ユナイテッド",
@@ -423,16 +336,16 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:BW": {
       "label": "日程 / ブローウィンズ",
       "ok": true,
-      "count": 16,
+      "count": 22,
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:MANUAL": {
       "label": "日程 / 手動の日程",
@@ -441,7 +354,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:RUCK": {
       "label": "日程 / 丸岡RUCK",
@@ -450,7 +363,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:THUNDER": {
       "label": "日程 / ブルーサンダー",
@@ -459,7 +372,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:UNITED": {
       "label": "日程 / ユナイテッド",
@@ -468,7 +381,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "schedule:VERCOSTA": {
       "label": "日程 / ヴェルコスタ",
@@ -477,7 +390,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:alerts": {
       "label": "処理「ニュース・招待」",
@@ -486,7 +399,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:gamelp": {
       "label": "処理「ブローウィンズ試合情報ページ」",
@@ -495,7 +408,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:official": {
       "label": "処理「公式サイトの招待」",
@@ -504,7 +417,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:previews": {
       "label": "処理「次の試合の展望」",
@@ -513,7 +426,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:results": {
       "label": "処理「結果」",
@@ -522,7 +435,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "step:schedule": {
       "label": "処理「日程」",
@@ -531,7 +444,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "vercosta_news:BING": {
       "label": "ヴェルコスタのニュース / Bing",
@@ -540,7 +453,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "vercosta_news:GNEWS": {
       "label": "ヴェルコスタのニュース / Googleニュース",
@@ -549,7 +462,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "vercosta_news:GOOGLE": {
       "label": "ヴェルコスタのニュース / Googleアラート",
@@ -558,7 +471,7 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     },
     "vercosta_news:HJL": {
       "label": "ヴェルコスタのニュース / ホッケージャパンリーグ公式",
@@ -567,19 +480,13 @@
       "note": "",
       "streak": 0,
       "failing_since": null,
-      "last_ok_at": "2026-12-24T05:44:24.703480+00:00"
+      "last_ok_at": "2026-12-24T06:04:56.250238+00:00"
     }
   },
   "issue_keys": [
     "missing:bw21",
     "missing:bw22",
     "missing:bw23",
-    "missing:bw27",
-    "missing:bw28",
-    "missing:bw29",
-    "missing:bw30",
-    "missing:bw34",
-    "missing:bw35",
     "missing:bw36",
     "missing:bw39",
     "missing:bw40",
