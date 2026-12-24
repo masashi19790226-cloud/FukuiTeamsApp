@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:12882573628485082480",
-    "team": "BLOWINDS",
-    "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手に14スティール与える 中堀 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/efd1c0c011d49ed7432581f1bbcee43372753049&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0OrWtsy2Q3VUju5ujjkxWG",
-    "published": "2026-11-09T10:33:25Z",
-    "detected_at": "2026-11-09T14:41:07.850650+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:4087017817773633601",
     "team": "BLOWINDS",
     "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手に14スティール与える 中堀 ...",
@@ -9140,5 +9132,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/kaisenatom/status/2135531038801899793&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0Rr6a60uMXVjxm27U_J_TW",
     "published": "2026-12-23T12:44:48Z",
     "detected_at": "2026-12-24T07:21:07.031501+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51999",
+    "team": "BLOWINDS",
+    "title": "12/25(金)より「福井ブローウィンズ×ハローキティ」コラボグッズ第1弾 受注販売のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51999",
+    "published": "2026-12-24T09:00:00+09:00",
+    "detected_at": "2026-12-24T10:41:29.841087+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E4%BF%AE%E6%AD%A3_%E3%82%B3%E3%83%A9%E3%83%9B%E3%82%99%E3%82%AF%E3%82%99%E3%83%83%E3%82%B9%E3%82%99KV_%E7%AC%AC1%E5%BC%BE.jpg"
   }
 ]
