@@ -487,6 +487,32 @@ def fill_periods(games, results, now):
     return changed
 
 
+# ---------- 手動の結果(scripts/manual_schedule.json の slot の行) ----------
+
+def apply_manual_results(games, results):
+    """公式サイトの日程表に載らない大会の結果。manual_schedule.json の slot 付きの行に
+    "result": [自分の点, 相手の点] があれば記録する(あとで直したときも合わせる)。記録・修正した件数を返す"""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual_schedule.json")
+    changed = 0
+    for r in load_json(path, {}).get("games", []):
+        res = r.get("result")
+        if not r.get("slot") or r.get("cancel") or not (
+                isinstance(res, list) and len(res) == 2 and all(type(x) is int for x in res)):
+            continue
+        game = next((g for g in games if g.get("team") == r["team"] and g.get("date") == r["date"]
+                     and g.get("slot") == r["slot"]), None)
+        if not game:
+            continue
+        old = results.get(game["id"]) or {}
+        if [old.get("my_score"), old.get("opponent_score")] == res:
+            continue
+        results[game["id"]] = {"my_score": res[0], "opponent_score": res[1],
+                               "checked_at": "manual: manual_schedule.json", "source_url": RUCK_URL}
+        changed += 1
+        print(f"[INFO] 手動の結果: {game['id']} {game['date']} vs {game['opponent']} {res[0]} - {res[1]} を記録")
+    return changed
+
+
 # ---------- メイン ----------
 
 def safe_fetch(name, url):
@@ -503,6 +529,13 @@ def safe_fetch(name, url):
 def main():
     games = load_json(GAMES_PATH, [])
     results = load_json(RESULTS_PATH, {})
+
+    try:
+        # ほかの結果が見つからず途中で終わっても残るように、先に保存する
+        if apply_manual_results(games, results):
+            save_json(RESULTS_PATH, results)
+    except Exception as e:
+        print(f"[WARN] 手動の結果の記録中にエラー {e!r}")
 
     # UTCで動くので日本時間に変換。試合開始から2時間たったものだけ確認する
     now = datetime.utcnow() + timedelta(hours=9)

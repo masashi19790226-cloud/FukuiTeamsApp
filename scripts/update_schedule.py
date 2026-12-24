@@ -297,7 +297,11 @@ def scrape_manual():
         # category:トップチーム以外(U-20・サテライトなど)の試合。同じ日に何試合あってもよい
         # neutral:中立の会場での試合(ヴェルコスタのセントラル開催など。Web版で「中立」と出す)
         extra = {"placeholder_until": r.get("placeholder_until"), "placeholder_from": r.get("placeholder_from"),
-                 "category": r.get("category"), "neutral": bool(r.get("neutral")) and not r.get("is_home")}
+                 "category": r.get("category"), "neutral": bool(r.get("neutral")) and not r.get("is_home"),
+                 # slot:大会などで、トップチームが同じ日に何試合もするときの順番(1, 2, …)
+                 "slot": r.get("slot"),
+                 # cancel:勝ち進めずに無くなった試合。games.json から消す
+                 "cancel": bool(r.get("cancel"))}
         games.append(make_game(r["team"], y, m, d, r.get("time", ""), r["opponent"], r.get("venue", ""),
                                bool(r.get("is_home")), **extra))
     print(f"[INFO] 手動の日程: {len(games)} 件を確認")
@@ -458,7 +462,7 @@ def check_missing(games, scraped_by_name):
     自動では消さない(消すのは手で確認してから)。
     - そのチームのページがすべて読めて、1試合以上読み取れたときだけ判定する
     - サイトに載っている最後の日より先の試合は比べない(まだ載っていない時期のため)
-    - トップチーム以外の試合(category)・仮の行・相手が「未定」の試合(大会の枠だけの行)は比べない
+    - トップチーム以外の試合(category)・大会の試合(slot)・仮の行・相手が「未定」の試合(大会の枠だけの行)は比べない
     - 手動の日程(ポスターなどから入れた試合)も比べる。公式サイトで日付が変わったのに手動の行が残る、を見つけるため"""
     tomorrow = (NOW + timedelta(days=1)).strftime("%Y-%m-%d")
     found = 0
@@ -469,7 +473,7 @@ def check_missing(games, scraped_by_name):
         dates = {g["date"] for g in scraped}
         last = max(dates)
         for g in games:
-            if g.get("team") != team or g.get("category") or g.get("placeholder_until") or "未定" in g.get("opponent", ""):
+            if g.get("team") != team or g.get("category") or g.get("slot") or g.get("placeholder_until") or "未定" in g.get("opponent", ""):
                 continue
             d = g.get("date", "")
             if d < tomorrow or d > last or d in dates:
@@ -497,10 +501,50 @@ def next_id(games, team):
     return f"{prefix}{(max(nums) + 1 if nums else 1):02d}"
 
 
+def merge_slot(games, s):
+    """slot 付きの手動の行(大会などで同じ日に何試合もあるとき)を反映する。"added" / "updated" / None を返す。
+    - 同じ日・同じ slot の試合があれば、手動の行の内容(時刻・相手・会場)に合わせる(相手が決まったら行を書き直せばよい)
+    - 無ければ、その日の「相手は未定」の試合を1つ、この試合の内容に置き換える(id は変えない。登録済みの記録が切れないように)
+    - それも無ければ、新しい試合として足す"""
+    day = [g for g in games if g.get("team") == s["team"] and g.get("date") == s["date"] and not g.get("category")]
+    g = next((x for x in day if x.get("slot") == s["slot"]), None) \
+        or next((x for x in day if not x.get("slot") and "未定" in x.get("opponent", "")), None)
+    if s.get("cancel"):
+        if g is None or g.get("slot") != s["slot"]:
+            return None
+        games.remove(g)
+        print(f"[INFO] 無くなった試合を削除: {g['id']} {g['date']} {g['opponent']}")
+        return "updated"
+    if g is None:
+        new = {"id": next_id(games, s["team"]), **s, "ticket_status": "情報なし", "ticket_sale_start": "-"}
+        new["sort_key"] = sort_key_of(new)
+        games.append(new)
+        print(f"[INFO] 追加: {new['id']} {new['date']} {new['time']} vs {new['opponent']} @{new['venue']}")
+        return "added"
+    changes = [k for k in ["time", "opponent", "venue", "is_home", "slot"] if g.get(k) != s.get(k)]
+    if bool(g.get("neutral")) != bool(s.get("neutral")):
+        changes.append("neutral")
+    if not changes:
+        return None
+    for k in changes:
+        if k == "neutral" and not s.get("neutral"):
+            g.pop("neutral", None)
+        else:
+            g[k] = s[k]
+    g["sort_key"] = sort_key_of(g)
+    print(f"[INFO] 更新: {g['id']} {g['date']} {g['time']} vs {g['opponent']}({', '.join(changes)})")
+    return "updated"
+
+
 def merge(games, scraped, official=True):
     """official=False は手動の日程(manual_schedule.json)。手動の行で公式の会場を上書きしないために使う"""
     added, updated = 0, 0
     for s in scraped:
+        if s.get("slot"):
+            what = merge_slot(games, s)
+            added += what == "added"
+            updated += what == "updated"
+            continue
         until = s.get("placeholder_until")
         # 仮の行は、その期間にもう本当の試合があれば入れない
         start = s.get("placeholder_from") or s["date"]

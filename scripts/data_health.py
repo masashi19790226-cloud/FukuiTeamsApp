@@ -171,7 +171,8 @@ def check_games(new, old):
         if re.fullmatch(r"\d{1,2}:\d{2}", t) and not (0 <= int(t.split(":")[0]) <= 23 and 0 <= int(t.split(":")[1]) <= 59):
             return f"{gid}: 開始時刻の形が違います({t})"
         if not g.get("category") and not g.get("placeholder_until"):
-            k = (g["team"], g["date"])
+            # slot:大会で同じ日に何試合もするときの順番(1, 2, …)。番号が違えば別の試合
+            k = (g["team"], g["date"], g.get("slot"))
             if k in keys:
                 return f"{gid}: 同じチーム・同じ日の試合が2つあります({g['date']})"
             keys.add(k)
