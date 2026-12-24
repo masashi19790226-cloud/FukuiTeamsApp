@@ -8,16 +8,6 @@
     "detected_at": "2026-11-09T20:41:09.069697+00:00"
   },
   {
-    "id": "bing:https://www.fukuishimbun.co.jp/articles/reader/2742856",
-    "team": "BLOWINDS",
-    "title": "福井、攻めあぐね連敗 岡山に69―85 Bワン 福井ブローウィンズ",
-    "link": "https://www.fukuishimbun.co.jp/articles/reader/2742856",
-    "published": "2026-11-09T13:33:00+00:00",
-    "source": "福井新聞ONLINE",
-    "image": "https://www.bing.com/th?id=ONUT.U2TGQVUh2LESzrbQMYq6WQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-09T21:33:18.723039+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11828094067407545001",
     "team": "THUNDER",
     "title": "【選手インタビュー動画】#11 田代 健流（福井永平寺ブルーサンダー） | リーグＨ TV",
@@ -9142,5 +9132,21 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://open.spotify.com/episode/2qVlytj6cp8sCjoEVNwI0z%3Fsi%3DgWAkREHGS6ab4N1Tq1OmDw&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw3oB4g1Ook8DlfzUs204fs8",
     "published": "2026-12-24T10:10:41Z",
     "detected_at": "2026-12-24T11:21:11.133777+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10839849789578074228",
+    "team": "BLOWINDS",
+    "title": "12/25(金)より「福井ブローウィンズ×ハローキティ」コラボグッズ第1弾 受注販売のお知らせ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51999&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0KKhmXb6syvIiMwwAl4pqE",
+    "published": "2026-12-24T10:10:15Z",
+    "detected_at": "2026-12-24T13:41:07.195786+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:6035761879395987135",
+    "team": "BLOWINDS",
+    "title": "【  アトム×福井ブローウィンズコラボ企画】抽選で100組200名様を熱狂のホームゲームに無料ご ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hokkaido-np.co.jp/article_photo/list/%3Farticle_id%3D1430851%26pid%3D16026637&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1fvN04hxCiLMTqW2wNHHE0",
+    "published": "2026-12-24T09:41:05Z",
+    "detected_at": "2026-12-24T13:41:07.195815+00:00"
   }
 ]
