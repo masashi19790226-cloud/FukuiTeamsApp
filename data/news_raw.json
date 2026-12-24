@@ -1,15 +1,5 @@
 [
   {
-    "id": "bing:https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026110909836916",
-    "team": "BLOWINDS",
-    "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手 ...",
-    "link": "https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026110909836916",
-    "published": "2026-11-09T01:54:00+00:00",
-    "source": "dメニューニュース",
-    "image": "https://www.bing.com/th?id=ONUT.GrPxKi7ihNZcLjZaOS8lDg&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-09T13:01:08.440172+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:12882573628485082480",
     "team": "BLOWINDS",
     "title": "【おじゃスポ】ブローウィンズ ホームで岡山に痛い連敗 GAME1は相手に14スティール与える 中堀 ...",
@@ -9172,5 +9162,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/7dGO0c4aAY&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2x6OPpIQXfMyw7D4xLrpXh",
     "published": "2026-12-22T21:35:17Z",
     "detected_at": "2026-12-23T23:21:05.935249+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9198156237363580328",
+    "team": "BLOWINDS",
+    "title": "美山で福井ブローウィンズを応援しよう   パブリックビューイング開催決定‼️ 美山在住の方なら ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhSObDpS9D2/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw13OZij2i6beKB8pJXlzUZq",
+    "published": "2026-12-23T10:50:50Z",
+    "detected_at": "2026-12-24T02:01:07.142609+00:00"
   }
 ]
