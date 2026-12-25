@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-23T18:02:59+09:00",
+    "updated_at": "2026-12-25T12:03:17+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -100,9 +100,15 @@
         "date": "2026-12-23",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7182",
         "note": "移籍"
+      },
+      {
+        "name": "北脇 健慈",
+        "status": "renew",
+        "date": "2026-12-25",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7184"
       }
     ],
-    "last_news_id": 7183,
+    "last_news_id": 7184,
     "seen_ids": [
       7172,
       7173,
@@ -115,7 +121,8 @@
       7180,
       7181,
       7182,
-      7183
+      7183,
+      7184
     ],
     "scan_version": 2,
     "last_error": "",
@@ -215,6 +222,12 @@
         "date": "2026-12-23",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7182",
         "note": "移籍"
+      },
+      {
+        "name": "北脇 健慈",
+        "status": "renew",
+        "date": "2026-12-25",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7184"
       }
     ]
   }
