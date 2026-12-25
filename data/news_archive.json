@@ -1,5 +1,36 @@
 [
   {
+    "id": "official-news:https://www.city.fukui.lg.jp/kyoiku/sports/sports/p073523.html",
+    "team": "UNITED",
+    "title": "2026年11月10日  スポーツ   -->  【大注目企画⚽✨】11/25（水）福井市×福井ユナイテッドFC サッカークリニック＆パブリックビューイングinハピテラスを開催します！",
+    "link": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p073523.html",
+    "published": "2026-11-10T09:00:00+09:00",
+    "detected_at": "2026-11-10T05:41:09.300252+00:00",
+    "source": "福井市",
+    "snippet": "【大注目企画⚽✨】11/25（水）福井市×福井ユナイテッドFC サッカークリニック＆パブリックビューイングinハピテラスを開催します！ --> ＞ ＞ ＞ ＞ 【大注目企画⚽✨】11/25（水）福井市×福井ユナイテッドFC サッカークリニック＆パブリックビューイングinハピテラスを開催します！ 最終更新日：2026年11月10日",
+    "image": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p073523_d/img/001.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51861",
+    "team": "BLOWINDS",
+    "title": "【2027-28シーズン】B.LEAGUE ONE 地区分け決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51861",
+    "published": "2026-11-10T09:00:00+09:00",
+    "detected_at": "2026-11-10T08:41:11.469883+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/B.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51862",
+    "team": "BLOWINDS",
+    "title": "【12/19（土、20（日）福井ブローウィンズ観戦者限定】12/20（日）福井丸岡ラックの試合にご招待",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51862",
+    "published": "2026-11-10T09:00:00+09:00",
+    "detected_at": "2026-11-10T11:41:10.356463+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/12.19_yoko_2.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:240470939583859750",
     "team": "RAC",
     "title": "上位Ｌ初戦飾れるか 福井丸岡ＲＵＣＫ 試合情報 ワンチーム！ふくい | スポーツ",
