@@ -9091,5 +9091,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhTpxEzI0rU/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0pCCYmHB5Nmms6BtDZM7ji",
     "published": "2026-12-24T04:08:38Z",
     "detected_at": "2026-12-24T21:21:10.392476+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=52000",
+    "team": "BLOWINDS",
+    "title": "【U15】2027年度 トライアウト開催のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52000",
+    "published": "2026-12-25T09:00:00+09:00",
+    "detected_at": "2026-12-25T05:21:17.758400+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/U15%20%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88.jpg"
   }
 ]
