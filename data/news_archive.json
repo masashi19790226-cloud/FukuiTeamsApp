@@ -1,5 +1,25 @@
 [
   {
+    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7079",
+    "team": "UNITED",
+    "title": "「全国地域サッカーチャンピオンズリーグ2026」1次ラウンド 試合観戦について",
+    "link": "https://fukuiunited.co.jp/news/detail.php?id=7079",
+    "published": "2026-11-11T09:00:00+09:00",
+    "detected_at": "2026-11-11T03:21:10.271472+00:00",
+    "source": "ユナイテッド公式",
+    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51866",
+    "team": "BLOWINDS",
+    "title": "【第16節 岐阜戦】チケット販売スケジュール決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51866",
+    "published": "2026-11-11T09:00:00+09:00",
+    "detected_at": "2026-11-11T09:01:10.008741+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_TICKET.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:16142081482060641051",
     "team": "THUNDER",
     "title": "ジークスター東京 vs 福井永平寺ブルーサンダー 2027/03/29(月) 19:00のチケット一覧",
