@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-26T09:42:35.410719+00:00",
+    "updated_at": "2026-12-26T10:02:36.291033+00:00",
     "players": [
       {
         "number": "1",
@@ -4952,7 +4952,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=725&tab=1",
-    "updated_at": "2026-12-26T09:42:36.607466+00:00",
+    "updated_at": "2026-12-26T10:02:37.589659+00:00",
     "players": [
       {
         "number": "0",
@@ -6662,60 +6662,60 @@
         "key": "PPG",
         "label": "平均得点数",
         "rank": 7,
-        "value": "84.7",
+        "value": "84.1",
         "unit": "点"
       },
       {
         "key": "FG%",
         "label": "フィールドゴール成功率",
-        "rank": 20,
-        "value": "41.9",
+        "rank": 21,
+        "value": "41.7",
         "unit": "%"
       },
       {
         "key": "3FG%",
         "label": "3ポイント成功率",
-        "rank": 11,
-        "value": "31.7",
+        "rank": 10,
+        "value": "31.8",
         "unit": "%"
       },
       {
         "key": "FT%",
         "label": "フリースロー成功率",
         "rank": 8,
-        "value": "71.6",
+        "value": "71.5",
         "unit": "%"
       },
       {
         "key": "RPG",
         "label": "平均リバウンド数",
-        "rank": 17,
-        "value": "38.7",
+        "rank": 16,
+        "value": "39.0",
         "unit": "本"
       },
       {
         "key": "APG",
         "label": "平均アシスト数",
         "rank": 16,
-        "value": "20.1",
+        "value": "20.0",
         "unit": "本"
       },
       {
         "key": "BPG",
         "label": "平均ブロック数",
         "rank": 24,
-        "value": "1.96",
+        "value": "2",
         "unit": "本"
       },
       {
         "key": "SPG",
         "label": "平均スティール数",
         "rank": 8,
-        "value": "7.69",
+        "value": "7.67",
         "unit": "本"
       }
     ],
-    "team_stats_updated": "2026年12月25日22:08",
+    "team_stats_updated": "2026年12月26日18:45",
     "league": "B.ONE",
     "league_teams": 25,
     "shot_cache": {
