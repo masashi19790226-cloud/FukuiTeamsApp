@@ -1,5 +1,25 @@
 [
   {
+    "id": "bing:https://www.47news.jp/15217423.html",
+    "team": "UNITED",
+    "title": "JFL昇格懸けて福井ユナイテッド、全国地域CL挑む 強敵ぞろいの1次 ...",
+    "link": "https://www.47news.jp/15217423.html",
+    "published": "2026-11-11T16:00:00+00:00",
+    "source": "47NEWS",
+    "image": "https://www.bing.com/th?id=ONUT.6-yUa1ieFKkm9SO31b22aw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-12T03:41:07.267786+00:00"
+  },
+  {
+    "id": "bing:https://www.chunichi.co.jp/article/1338116",
+    "team": "UNITED",
+    "title": "福井ユナイテッドFCが悲願のJFLへ一戦必勝 サッカー地域CL、11月13日 ...",
+    "link": "https://www.chunichi.co.jp/article/1338116",
+    "published": "2026-11-11T16:00:00+00:00",
+    "source": "中日新聞Web",
+    "image": "https://www.bing.com/th?id=ONUT.LCALZR-G3oz8sIB3Com0fg&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-12T06:41:13.231629+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:8458742936567304202",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ 満田選手 直筆サイン入り TシャツXXLサイズ 満田丈太郎 G71185958",
