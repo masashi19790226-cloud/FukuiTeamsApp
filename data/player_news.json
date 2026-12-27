@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T19:01:46.183493+00:00",
- "cursor": 80,
+ "updated_at": "2026-12-27T19:21:40.585326+00:00",
+ "cursor": 90,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -991,6 +991,13 @@
     "published": "2026-05-10T14:00:00+00:00",
     "source": "Fukui Shimbun",
     "detected_at": "2026-11-16T15:41:20.275617+00:00"
+   },
+   {
+    "title": "福井ユナイテッド、坂井に逆転勝ちし8連覇 天皇杯へ",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2596969?f=dkanranking-onlinearticle-under",
+    "published": "2026-05-09T16:59:00+00:00",
+    "source": "Fukui Shimbun",
+    "detected_at": "2026-12-27T19:21:40.585326+00:00"
    }
   ],
   "UNITED|廣岡睦樹": [
