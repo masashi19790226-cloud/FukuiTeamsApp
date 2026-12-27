@@ -1,5 +1,55 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51864",
+    "team": "BLOWINDS",
+    "title": "【スクール】11月入会キャンペーンについて",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51864",
+    "published": "2026-11-12T09:00:00+09:00",
+    "detected_at": "2026-11-12T04:41:21.429139+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E4%BF%AE%E6%AD%A3%E7%89%88.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51828",
+    "team": "BLOWINDS",
+    "title": "【お知らせ】新企画「VOICES」および「月間コーポレートレポート」配信をスタート！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51828",
+    "published": "2026-11-12T09:00:00+09:00",
+    "detected_at": "2026-11-12T07:01:20.069612+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51873",
+    "team": "BLOWINDS",
+    "title": "【福井県児童科学館 エンゼルランドふくい】BOOZ CAFEがオープン！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51873",
+    "published": "2026-11-12T09:00:00+09:00",
+    "detected_at": "2026-11-12T10:01:23.641983+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/boozcafe_1920_1080.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51860",
+    "team": "BLOWINDS",
+    "title": "【第16節】12/19（土）、12/20（日）vs岐阜スゥープス 冠パートナーおよび来場者プレゼント決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51860",
+    "published": "2026-11-12T09:00:00+09:00",
+    "detected_at": "2026-11-12T10:01:23.641983+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/12.19-20_1920_1080_BWZRSDAY%E3%81%AA%E3%81%97.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51874",
+    "team": "BLOWINDS",
+    "title": "【キャンペーン 第2弾】LINE公式アカウントとB.LEAGUE IDの連携でホームゲーム招待券をプレゼント！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51874",
+    "published": "2026-11-12T09:00:00+09:00",
+    "detected_at": "2026-11-12T13:01:27.614076+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:17450021044875237693",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【 #Uniteファンディング 】 〈11/11現在〉 支援口数：153口 ...",
