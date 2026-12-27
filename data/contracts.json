@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-25T12:03:17+09:00",
+    "updated_at": "2026-12-27T12:03:20+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -106,9 +106,15 @@
         "status": "renew",
         "date": "2026-12-25",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7184"
+      },
+      {
+        "name": "杉本 拓也",
+        "status": "renew",
+        "date": "2026-12-27",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
       }
     ],
-    "last_news_id": 7184,
+    "last_news_id": 7185,
     "seen_ids": [
       7172,
       7173,
@@ -122,7 +128,8 @@
       7181,
       7182,
       7183,
-      7184
+      7184,
+      7185
     ],
     "scan_version": 2,
     "last_error": "",
@@ -228,6 +235,12 @@
         "status": "renew",
         "date": "2026-12-25",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7184"
+      },
+      {
+        "name": "杉本 拓也",
+        "status": "renew",
+        "date": "2026-12-27",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
       }
     ]
   }
