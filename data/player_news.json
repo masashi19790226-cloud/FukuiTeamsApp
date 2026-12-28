@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T21:01:49.328918+00:00",
- "cursor": 18,
+ "updated_at": "2026-12-28T21:21:47.156960+00:00",
+ "cursor": 28,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1604,6 +1604,13 @@
     "published": "2026-06-19T08:58:00+00:00",
     "source": "Nishinippon Shimbun",
     "detected_at": "2026-11-25T13:41:20.551291+00:00"
+   },
+   {
+    "title": "【熊本ヴォルターズ】藤澤尚之選手 新規契約(複数年)",
+    "link": "https://www.oricon.co.jp/pressrelease/2865041/",
+    "published": "2026-06-19T08:46:00+00:00",
+    "source": "ORICON NEWS",
+    "detected_at": "2026-12-28T21:21:47.156960+00:00"
    },
    {
     "title": "【熊本ヴォルターズ】藤澤尚之選手 新規契約(複数年)",
