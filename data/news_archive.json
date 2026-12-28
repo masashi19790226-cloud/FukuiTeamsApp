@@ -1,5 +1,23 @@
 [
   {
+    "id": "bing:https://note.com/basketballnews/n/ndd55f4781bd8",
+    "team": "BLOWINDS",
+    "title": "【福井ブローウィンズ】経済波及効果43.9億円！前年比27.2％増 ...",
+    "link": "https://note.com/basketballnews/n/ndd55f4781bd8",
+    "published": "2026-11-13T10:30:00+00:00",
+    "source": "note",
+    "image": "https://www.bing.com/th?id=ONUT.UpmlArHgKUABOGOr8BgFWw&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-14T08:54:30.730535+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5405753203964454460",
+    "team": "UNITED",
+    "title": "【 11/13 HYOGO戦 】試合後 監督・選手コメント | お知らせ - 福井ユナイテッドFC",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fukuiunited.co.jp/news/detail.php%3Fid%3D7081&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1FXuhN7AlCLODe7fKy2r87",
+    "published": "2026-11-13T10:23:49Z",
+    "detected_at": "2026-11-13T18:21:07.265546+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:12546112347195854154",
     "team": "UNITED",
     "title": "２０２６シーズン - 福井ユナイテッドＦＣ オフィシャルフォトサイト",
