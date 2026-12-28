@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:1671085656098455114",
-    "team": "UNITED",
-    "title": "JFL昇格へ 福井ユナイテッドFCが好発進 関西代表チームに1対0 貴重な勝ち点3を獲得 全国地域 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/f4b81626d4e5157a3990d55f835f2131d56902a5&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2vHAevj-iwE5gnOe-HAsMs",
-    "published": "2026-11-13T10:49:12Z",
-    "detected_at": "2026-11-13T14:21:08.866378+00:00"
-  },
-  {
     "id": "official-news:https://ruck-fukui.com/archives/6483",
     "team": "RAC",
     "title": "【第12節】メットライフ生命日本女子Fリーグ2026-27 福井開催のお知らせ【詳細】",
@@ -66,14 +58,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/f4b81626d4e5157a3990d55f835f2131d56902a5/images/001&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1jaNHA2E_qmsjelQN9ntFg",
     "published": "2026-11-13T16:25:35Z",
     "detected_at": "2026-11-13T21:42:59.909308+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:17599913749916214624",
-    "team": "UNITED",
-    "title": "JFL昇格へ 福井ユナイテッドFCが好発進 関西代表チームに1対0 貴重な勝ち点3を獲得 全国地域 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/amp/article/fbc/region/fbc-2026111309513553&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw33QN35FUTRnjlx0_cw-vu7",
-    "published": "2026-11-13T10:47:19Z",
-    "detected_at": "2026-11-13T21:42:59.909355+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:16311282876713703936",
@@ -8481,5 +8465,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/Dhei9_sR1bM/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0hj1BCIhLmZfmMz52jhCtW",
     "published": "2026-12-28T04:07:09Z",
     "detected_at": "2026-12-28T05:21:05.932453+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:17415398880059992424",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズの選手をお迎えし、トークイベント＆プレゼントお渡し会を開催しました ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel6/reel/DhfNUstpzKo/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw30FC38gYSKUUXllSwzMmDo",
+    "published": "2026-12-28T09:52:44Z",
+    "detected_at": "2026-12-28T11:01:08.092780+00:00"
   }
 ]
