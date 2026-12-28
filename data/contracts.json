@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-27T12:03:20+09:00",
+    "updated_at": "2026-12-28T13:02:59+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -112,9 +112,16 @@
         "status": "renew",
         "date": "2026-12-27",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
+      },
+      {
+        "name": "辻岡 招真",
+        "status": "leave",
+        "date": "2026-12-28",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7187",
+        "note": "移籍"
       }
     ],
-    "last_news_id": 7185,
+    "last_news_id": 7187,
     "seen_ids": [
       7172,
       7173,
@@ -129,7 +136,8 @@
       7182,
       7183,
       7184,
-      7185
+      7185,
+      7187
     ],
     "scan_version": 2,
     "last_error": "",
@@ -241,6 +249,13 @@
         "status": "renew",
         "date": "2026-12-27",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
+      },
+      {
+        "name": "辻岡 招真",
+        "status": "leave",
+        "date": "2026-12-28",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7187",
+        "note": "移籍"
       }
     ]
   }
