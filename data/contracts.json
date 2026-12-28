@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-28T13:02:59+09:00",
+    "updated_at": "2026-12-28T16:03:20+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -114,6 +114,13 @@
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
       },
       {
+        "name": "前田 稜太",
+        "status": "leave",
+        "date": "2026-12-28",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7188",
+        "note": "移籍"
+      },
+      {
         "name": "辻岡 招真",
         "status": "leave",
         "date": "2026-12-28",
@@ -121,9 +128,8 @@
         "note": "移籍"
       }
     ],
-    "last_news_id": 7187,
+    "last_news_id": 7188,
     "seen_ids": [
-      7172,
       7173,
       7174,
       7175,
@@ -137,7 +143,8 @@
       7183,
       7184,
       7185,
-      7187
+      7187,
+      7188
     ],
     "scan_version": 2,
     "last_error": "",
@@ -249,6 +256,13 @@
         "status": "renew",
         "date": "2026-12-27",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7185"
+      },
+      {
+        "name": "前田 稜太",
+        "status": "leave",
+        "date": "2026-12-28",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7188",
+        "note": "移籍"
       },
       {
         "name": "辻岡 招真",
