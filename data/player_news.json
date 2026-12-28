@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T12:01:53.937859+00:00",
- "cursor": 32,
+ "updated_at": "2026-12-28T12:21:23.733061+00:00",
+ "cursor": 42,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -2018,6 +2018,13 @@
     "published": "2026-12-14T01:54:00+00:00",
     "source": "Yahoo!ニュース",
     "detected_at": "2026-12-14T15:41:21.594025+00:00"
+   },
+   {
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェル ...",
+    "link": "https://news.ntv.co.jp/n/fbc/category/society/fb52c6df5d5251443ebbc78a36fc6551bc",
+    "published": "2026-12-13T17:53:00+00:00",
+    "source": "日テレNEWS NNN",
+    "detected_at": "2026-12-28T12:21:23.733061+00:00"
    }
   ],
   "RAC|小林望月": [
