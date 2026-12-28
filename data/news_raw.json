@@ -8473,5 +8473,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/reel6/reel/DhfNUstpzKo/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw30FC38gYSKUUXllSwzMmDo",
     "published": "2026-12-28T09:52:44Z",
     "detected_at": "2026-12-28T11:01:08.092780+00:00"
+  },
+  {
+    "id": "bing:https://www.chunichi.co.jp/article/1359217",
+    "team": "UNITED",
+    "title": "GK杉本 契約更新福井ユナイテッド",
+    "link": "https://www.chunichi.co.jp/article/1359217",
+    "published": "2026-12-27T12:05:00+00:00",
+    "source": "中日新聞",
+    "image": "",
+    "detected_at": "2026-12-28T14:01:09.697673+00:00"
   }
 ]

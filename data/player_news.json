@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T13:41:17.036430+00:00",
- "cursor": 82,
+ "updated_at": "2026-12-28T14:01:22.815225+00:00",
+ "cursor": 92,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1038,6 +1038,13 @@
    }
   ],
   "UNITED|杉本拓也": [
+   {
+    "title": "GK杉本 契約更新福井ユナイテッド",
+    "link": "https://www.chunichi.co.jp/article/1359217",
+    "published": "2026-12-27T12:05:00+00:00",
+    "source": "中日新聞",
+    "detected_at": "2026-12-28T14:01:22.815225+00:00"
+   },
    {
     "title": "12日にアウェー戦開幕 2連勝目指す",
     "link": "https://www.chunichi.co.jp/article/1235502",
