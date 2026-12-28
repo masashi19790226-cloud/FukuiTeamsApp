@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T08:41:25.600664+00:00",
- "cursor": 79,
+ "updated_at": "2026-12-28T09:01:34.518309+00:00",
+ "cursor": 89,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1855,6 +1855,13 @@
    }
   ],
   "UNITED|前田稜太": [
+   {
+    "title": "「これまでの人生で1番濃い時間を過ごせている気がします」北九州 ...",
+    "link": "https://news.livedoor.com/article/detail/33175189/",
+    "published": "2026-12-27T23:51:00+00:00",
+    "source": "ライブドアニュース",
+    "detected_at": "2026-12-28T09:01:34.518309+00:00"
+   },
    {
     "title": "J3ギラヴァンツ北九州、DF前田稜太のロングシュートで追いついたが ...",
     "link": "https://www.yomiuri.co.jp/local/kyushu/news/20260407-GYS1T00029/",
