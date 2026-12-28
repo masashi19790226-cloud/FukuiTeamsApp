@@ -50,6 +50,34 @@
     "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
   },
   {
+    "id": "tag:google.com,2013:googlealerts/feed:8312822243664055670",
+    "team": "BLOWINDS",
+    "title": "「ブローウィンズ 駐車場」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%2520%25E9%25A7%2590%25E8%25BB%258A%25E5%25A0%25B4%26md%3Dh%26rkf%3D1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1BX7NYLGIF9NFiyIqXPmAX",
+    "published": "2026-11-13T02:58:55Z",
+    "detected_at": "2026-11-14T14:01:07.884009+00:00"
+  },
+  {
+    "id": "bing:https://news.yahoo.co.jp/articles/f4b81626d4e5157a3990d55f835f2131d56902a5",
+    "team": "UNITED",
+    "title": "JFL昇格へ 福井ユナイテッドFCが好発進 関西代表チームに1対0 貴重な ...",
+    "link": "https://news.yahoo.co.jp/articles/f4b81626d4e5157a3990d55f835f2131d56902a5",
+    "published": "2026-11-13T02:43:00+00:00",
+    "source": "Yahoo!ニュース",
+    "image": "https://www.bing.com/th?id=ONUT.mOZQqLdwRt1QSga9ciOjkQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-11-13T11:01:16.552324+00:00"
+  },
+  {
+    "id": "bing:https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026111309513553",
+    "team": "UNITED",
+    "title": "JFL昇格へ 福井ユナイテッドFCが好発進 関西代表チームに1対0 貴重な ...",
+    "link": "https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026111309513553",
+    "published": "2026-11-13T02:43:00+00:00",
+    "source": "dメニューニュース",
+    "image": "",
+    "detected_at": "2026-11-27T11:41:08.026102+00:00"
+  },
+  {
     "id": "bing:https://www.msn.com/ja-jp/news/other/jfl%E6%98%87%E6%A0%BC%E3%81%8B%E3%81%916%E5%BA%A6%E7%9B%AE%E3%81%AE%E6%8C%91%E6%88%A6-%E6%96%B0%E7%94%9F-%E7%A6%8F%E4%BA%95%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E3%81%8C%E6%8C%91%E3%82%80%E3%83%97%E3%83%AC%E3%83%BC%E3%82%AA%E3%83%95-%E8%8B%A5%E3%81%8D%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A7-%E8%B5%B0%E3%82%8A%E5%8B%9D%E3%81%A4%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC-%E3%82%92%E5%AE%9F%E8%B7%B5/ar-AA2hmrn9",
     "team": "UNITED",
     "title": "JFL昇格かけ6度目の挑戦 “新生”福井ユナイテッドが挑むプレー ...",
