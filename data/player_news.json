@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T09:21:24.488223+00:00",
- "cursor": 99,
+ "updated_at": "2026-12-28T09:41:21.810797+00:00",
+ "cursor": 109,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1118,6 +1118,13 @@
    }
   ],
   "UNITED|辻岡招真": [
+   {
+    "title": "讃岐DF辻岡招真が地域リーグへの期限付き移籍を延長「目の前の ...",
+    "link": "https://news.livedoor.com/article/detail/33174671/",
+    "published": "2026-12-27T16:00:00+00:00",
+    "source": "ライブドアニュース",
+    "detected_at": "2026-12-28T09:41:21.810797+00:00"
+   },
    {
     "title": "選手考案メニュー販売 越前そばの里",
     "link": "https://www.chunichi.co.jp/article/1319487",
