@@ -8,14 +8,6 @@
     "detected_at": "2026-11-13T21:42:59.802248+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:16311282876713703936",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"【 11/13 HYOGO戦 】 試合後の選手・監督コメントを福井 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2121180380908929189&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2xpnr0Fp4oxnxUDwBcC8rL",
-    "published": "2026-11-13T18:59:05Z",
-    "detected_at": "2026-11-13T22:21:14.544585+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:12702647974012085442",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【 TODAY'S MATCH 】 ⚽️全国地域サッカーチャンピオンズ ...",
@@ -8421,5 +8413,13 @@
     "source": "中日新聞",
     "image": "",
     "detected_at": "2026-12-28T14:01:09.697673+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12234566175438654901",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【トップチーム】 ギラヴァンツ北九州(J3)より期限付き移籍にて ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2137443435711783222&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3FxuR3pKj5YDwE9Sx9YBUa",
+    "published": "2026-12-28T09:03:57Z",
+    "detected_at": "2026-12-28T19:01:15.622267+00:00"
   }
 ]
