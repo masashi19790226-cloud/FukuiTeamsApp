@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T21:41:16.705107+00:00",
- "cursor": 38,
+ "updated_at": "2026-12-28T22:01:21.878893+00:00",
+ "cursor": 48,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -790,6 +790,13 @@
     "published": "2026-12-14T01:54:00+00:00",
     "source": "Yahoo!ニュース",
     "detected_at": "2026-12-14T11:21:18.263906+00:00"
+   },
+   {
+    "title": "【おじゃスポ】丸岡RUCK先制も逆転許し惜敗 アルコ神戸に2-3 ヴェル ...",
+    "link": "https://news.ntv.co.jp/n/fbc/category/society/fb52c6df5d5251443ebbc78a36fc6551bc",
+    "published": "2026-12-13T17:53:00+00:00",
+    "source": "日テレNEWS NNN",
+    "detected_at": "2026-12-28T22:01:21.878893+00:00"
    },
    {
     "title": "丸岡RUCK2026-27日程、ホーム試合が4倍増 新主将に荒井一花【選手一覧】",
