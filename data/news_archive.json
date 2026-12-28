@@ -1,5 +1,55 @@
 [
   {
+    "id": "official-news:https://www.fukuieiheijihand.co.jp/topics/11-21%e3%83%bb23%e3%80%80%e3%83%9b%e3%83%bc%e3%83%a0%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%81%e3%82%b1%e3%83%83%e3%83%88%e8%b2%a9%e5%a3%b2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+    "team": "THUNDER",
+    "title": "11/21・23 ホームゲーム チケット販売について",
+    "link": "https://www.fukuieiheijihand.co.jp/topics/11-21%e3%83%bb23%e3%80%80%e3%83%9b%e3%83%bc%e3%83%a0%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%81%e3%82%b1%e3%83%83%e3%83%88%e8%b2%a9%e5%a3%b2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+    "published": "2026-11-13T09:00:00+09:00",
+    "detected_at": "2026-11-13T00:38:04.508806+00:00",
+    "source": "ブルーサンダー公式",
+    "image": "https://www.fukuieiheijihand.co.jp/wp-content/themes/blue_thunder/img/common/page.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51875",
+    "team": "BLOWINDS",
+    "title": "【第11節/新潟戦】試合会場アクセス情報のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51875",
+    "published": "2026-11-13T09:00:00+09:00",
+    "detected_at": "2026-11-13T01:41:24.323370+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_GAME.JPG"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51872",
+    "team": "BLOWINDS",
+    "title": "【スクール】12/19（土）、20（日）親子バスケットボールクリニック開催について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51872",
+    "published": "2026-11-13T09:00:00+09:00",
+    "detected_at": "2026-11-13T05:41:23.504475+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202026-11-11%2012.56.46.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51876",
+    "team": "BLOWINDS",
+    "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦（第18～31節）試合時間決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51876",
+    "published": "2026-11-13T09:00:00+09:00",
+    "detected_at": "2026-11-13T07:23:39.571993+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/B.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51885",
+    "team": "BLOWINDS",
+    "title": "2025-26シーズンの経済波及効果についてのご報告",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51885",
+    "published": "2026-11-13T09:00:00+09:00",
+    "detected_at": "2026-11-13T10:41:12.707221+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:8722106758885552514",
     "team": "UNITED",
     "title": "福井ユナイテッド【公式】 on X: \"【 TODAY'S MATCH 】 ⚽️全国地域サッカーチャンピオンズ ...",
