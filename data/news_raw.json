@@ -8361,5 +8361,25 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhhcNfEugi_/&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw27DNR6LkyWqo6baUvi_WKE",
     "published": "2026-12-29T06:43:00Z",
     "detected_at": "2026-12-29T07:41:11.931733+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=52001",
+    "team": "BLOWINDS",
+    "title": "【1/30（土）、31（日）vs 横浜エクセレンス戦】福井県の小学生以下のお子様全員無料ご招待！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52001",
+    "published": "2026-12-29T09:00:00+09:00",
+    "detected_at": "2026-12-29T10:01:13.918886+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%AD%E3%83%86%E3%82%A3%E3%81%A1%E3%82%83%E3%82%93%E3%80%80%E7%94%BB%E5%83%8FNEW.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=52003",
+    "team": "BLOWINDS",
+    "title": "専用練習場のバスケットゴール増設について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52003",
+    "published": "2026-12-29T09:00:00+09:00",
+    "detected_at": "2026-12-29T10:01:13.918886+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/DSC08265.jpeg"
   }
 ]
