@@ -350,5 +350,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://kensho-everyday.com/archives/298817&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw0anfnkwmaeEJpJQi3cslfW",
     "published": "2026-12-24T05:40:48Z",
     "detected_at": "2026-12-24T16:21:05.557954+00:00"
+  },
+  {
+    "id": "official:https://www.fukuiblowinds.com/news/detail/id=52004",
+    "team": "BLOWINDS",
+    "title": "【イベント情報】ソフトバンク主催イベント参加のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52004",
+    "published": "2026-12-29T09:00:00+09:00",
+    "detected_at": "2026-12-29T06:21:16.582854+00:00",
+    "snippet": "※特典チケットはご契約当日にお渡しいたします",
+    "source": "ブローウィンズ公式"
   }
 ]
