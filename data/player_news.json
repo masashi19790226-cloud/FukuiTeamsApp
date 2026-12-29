@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T11:21:37.990158+00:00",
- "cursor": 17,
+ "updated_at": "2026-12-29T11:42:20.231303+00:00",
+ "cursor": 27,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1533,6 +1533,27 @@
    }
   ],
   "BLOWINDS|細谷将司": [
+   {
+    "title": "細谷将司が4季ぶりトップカテゴリーへ…“3試合限定”でBワン ...",
+    "link": "https://basketballking.jp/news/japan/20261229/650743.html",
+    "published": "2026-12-29T02:35:00+00:00",
+    "source": "バスケットボールキング",
+    "detected_at": "2026-12-29T11:42:20.231303+00:00"
+   },
+   {
+    "title": "信州ブレイブウォリアーズにBリーグワン鹿児島の細谷が期限付き移籍",
+    "link": "https://www.shinmai.co.jp/news/article/gf01dcpn3c6pokgmr5rqq2ng",
+    "published": "2026-12-29T00:48:00+00:00",
+    "source": "信濃毎日新聞デジタル",
+    "detected_at": "2026-12-29T11:42:20.231303+00:00"
+   },
+   {
+    "title": "信州ブレイブウォリアーズに鹿児島の細谷将司が3試合限定で期限 ...",
+    "link": "https://news.yahoo.co.jp/articles/8fea7074ff576cddf5f93b15841e9d7e1b8e5c9f",
+    "published": "2026-12-28T22:52:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-29T11:42:20.231303+00:00"
+   },
    {
     "title": "Bワン鹿児島レブナイズ・新戦力 ガード細谷将司（36） 経験豊富 ...",
     "link": "https://373news.com/news/local/detail/238721/",
