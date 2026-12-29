@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T04:01:32.238844+00:00",
- "cursor": 91,
+ "updated_at": "2026-12-29T04:21:13.452087+00:00",
+ "cursor": 101,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -1132,6 +1132,13 @@
    }
   ],
   "UNITED|辻岡招真": [
+   {
+    "title": "カマタマだより＝DF辻岡の期限付き移籍期間延長",
+    "link": "https://www.shikoku-np.co.jp/sports/kamatamare/20261229000135",
+    "published": "2026-12-28T20:00:00+00:00",
+    "source": "四国新聞",
+    "detected_at": "2026-12-29T04:21:13.452087+00:00"
+   },
    {
     "title": "讃岐DF辻岡招真が地域リーグへの期限付き移籍を延長「目の前の ...",
     "link": "https://news.livedoor.com/article/detail/33174671/",
