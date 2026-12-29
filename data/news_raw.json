@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:16810509960996715334",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、後半に先制ゴールも引き分け 2026地域CL1次ラウンド第2節、福山シティ ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2746930&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2K7k6yEtaE4kkwY3L1Monu",
-    "published": "2026-11-14T18:46:57Z",
-    "detected_at": "2026-11-14T21:41:07.538031+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:6388207660266434609",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ マッチデーペナントキーホルダー #13 川島聖那 トライフープ岡山戦 グッズ ...",
@@ -94,16 +86,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/RUCK_PR/status/2121759216797151242&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw2tfmxwxCWt62DE5EMoUgPJ",
     "published": "2026-11-15T04:50:22Z",
     "detected_at": "2026-11-15T08:01:08.716181+00:00"
-  },
-  {
-    "id": "bing:https://news.web.nhk/newsweb/na/nd-20261115de76186",
-    "team": "BLOWINDS",
-    "title": "選手が車掌“ブローウィンズ列車” 公共交通で試合に 福井",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261115de76186",
-    "published": "2026-11-14T18:57:00+00:00",
-    "source": "news.web",
-    "image": "",
-    "detected_at": "2026-11-15T08:41:07.601514+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:16705185321185555093",
