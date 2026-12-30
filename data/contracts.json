@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-30T16:03:23+09:00",
+    "updated_at": "2026-12-30T17:04:33+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -134,10 +134,8 @@
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7189"
       }
     ],
-    "last_news_id": 7189,
+    "last_news_id": 7191,
     "seen_ids": [
-      7174,
-      7175,
       7176,
       7177,
       7178,
@@ -150,7 +148,8 @@
       7185,
       7187,
       7188,
-      7189
+      7189,
+      7191
     ],
     "scan_version": 2,
     "last_error": "",
