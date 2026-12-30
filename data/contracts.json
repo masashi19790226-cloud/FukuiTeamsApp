@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-30T17:04:33+09:00",
+    "updated_at": "2026-12-30T18:02:42+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -132,6 +132,13 @@
         "status": "leave",
         "date": "2026-12-30",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7189"
+      },
+      {
+        "name": "井出 龍志",
+        "status": "leave",
+        "date": "2026-12-30",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7190",
+        "note": "期限付き移籍満了"
       }
     ],
     "last_news_id": 7191,
@@ -149,6 +156,7 @@
       7187,
       7188,
       7189,
+      7190,
       7191
     ],
     "scan_version": 2,
@@ -281,6 +289,13 @@
         "status": "leave",
         "date": "2026-12-30",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7189"
+      },
+      {
+        "name": "井出 龍志",
+        "status": "leave",
+        "date": "2026-12-30",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7190",
+        "note": "期限付き移籍満了"
       }
     ]
   }
