@@ -8,22 +8,6 @@
     "detected_at": "2026-11-15T19:21:07.841635+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:15831359933892680476",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"【 全国地域SCL 】 1次ラウンド vs.エリース豊島FC 交代 後半43 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2121849909574066482&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3m7jodT4oarkRySJjoMDg4",
-    "published": "2026-11-15T14:48:14Z",
-    "detected_at": "2026-11-15T19:21:07.841688+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:16970360012245412971",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"【 全国地域SCL 】 1次ラウンド vs.エリース豊島FC 交代 後半27 ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2121845976902279346&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0CSDiuLs0A5qqtGblLDVEA",
-    "published": "2026-11-15T14:43:26Z",
-    "detected_at": "2026-11-15T19:21:07.841718+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11973990778139615795",
     "team": "BLOWINDS",
     "title": "ブローウィンズ満田、田渡選手 ハピライン車掌に - 中日新聞",
@@ -7989,5 +7973,29 @@
     "source": "dメニューニュース",
     "image": "",
     "detected_at": "2026-12-30T07:21:08.174442+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:2660944941842080924",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【トップチーム】 アスルクラロ沼津(JFL)より期限付き移籍にて ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2138198406623322586&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0VLB4D19XQ_3poxIYYhCxR",
+    "published": "2026-12-30T10:36:07Z",
+    "detected_at": "2026-12-30T15:01:10.410587+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12619654148057543233",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【メディア情報  】 1/1(金)放送のFM福井「Highlight Friday」に ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2138183311008968916&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0m6hPbS3MRQhZyPAS1kc6R",
+    "published": "2026-12-30T10:36:07Z",
+    "detected_at": "2026-12-30T15:01:10.410605+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:7682760164027101643",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"【トップチーム】 #中山和紀 選手が2026シーズンをもって退団 ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2138168216455352621&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0DLQll0cxM0b0sa6jSV9ia",
+    "published": "2026-12-30T10:21:01Z",
+    "detected_at": "2026-12-30T15:01:10.410619+00:00"
   }
 ]
