@@ -266,16 +266,6 @@
     "detected_at": "2026-11-15T20:21:15.052517+00:00"
   },
   {
-    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2747696",
-    "team": "RAC",
-    "title": "丸岡RUCK 初戦惜敗 フットサル 女子Fリーグ上位L GK小林が 攻守で奮闘",
-    "link": "https://www.fukuishimbun.co.jp/articles/-/2747696",
-    "published": "2026-11-15T01:59:00+00:00",
-    "source": "福井新聞ONLINE",
-    "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-15T20:41:08.202507+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:8735433231225836179",
     "team": "RAC",
     "title": "福井丸岡RUCK【公式】 on X: \"               試合速報   No.19 #小林愛心 ...",
@@ -322,26 +312,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/fukui/region/fukui-20261115190842221&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2pDOpbdffIPeLlFZpf6w0w",
     "published": "2026-11-15T15:13:23Z",
     "detected_at": "2026-11-15T21:41:14.152771+00:00"
-  },
-  {
-    "id": "bing:https://www.47news.jp/15235886.html",
-    "team": "BLOWINDS",
-    "title": "ブローウィンズ満田、田渡選手 ハピライン車掌に",
-    "link": "https://www.47news.jp/15235886.html",
-    "published": "2026-11-15T01:59:00+00:00",
-    "source": "47NEWS",
-    "image": "https://www.bing.com/th?id=ONUT.6-yUa1ieFKkm9SO31b22aw&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-15T22:01:15.538504+00:00"
-  },
-  {
-    "id": "bing:https://www.chunichi.co.jp/article/1339942",
-    "team": "BLOWINDS",
-    "title": "ブローウィンズ満田、田渡選手 ハピライン車掌に",
-    "link": "https://www.chunichi.co.jp/article/1339942",
-    "published": "2026-11-15T01:59:00+00:00",
-    "source": "中日新聞Web",
-    "image": "https://www.bing.com/th?id=ONUT.b_mvB08n5D7q3Tg4T2CJlg&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-15T22:41:08.206471+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:16462671697589412633",
@@ -458,16 +428,6 @@
     "source": "Yahoo!ニュース",
     "image": "https://www.bing.com/th?id=ONUT.J-6ccMXeLhallqLQqA3oCA&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-11-16T10:21:08.885441+00:00"
-  },
-  {
-    "id": "bing:https://news.yahoo.co.jp/articles/ed3e480ee690e2817a022c41cc4cbe26ab8828fa",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、JFL昇格ならず 無敗も決勝ラウンド進出逃す ...",
-    "link": "https://news.yahoo.co.jp/articles/ed3e480ee690e2817a022c41cc4cbe26ab8828fa",
-    "published": "2026-11-15T01:56:00+00:00",
-    "source": "Yahoo!ニュース",
-    "image": "",
-    "detected_at": "2026-11-16T10:21:09.487954+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:6507356843993371206",
