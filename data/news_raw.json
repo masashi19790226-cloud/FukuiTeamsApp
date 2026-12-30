@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:6575619120751283166",
-    "team": "UNITED",
-    "title": "福井ユナイテッド【公式】 on X: \"【 トップチーム 】 本日をもって、2026シーズン全ての公式戦が ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2121890959399297251&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw19p7ZBIUJJTKVoyTcY0JWu",
-    "published": "2026-11-15T15:42:42Z",
-    "detected_at": "2026-11-15T19:21:07.841635+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:11973990778139615795",
     "team": "BLOWINDS",
     "title": "ブローウィンズ満田、田渡選手 ハピライン車掌に - 中日新聞",
@@ -64,26 +56,6 @@
     "detected_at": "2026-11-15T23:21:06.474304+00:00"
   },
   {
-    "id": "bing:https://www.chunichi.co.jp/article/1340142",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、JFL昇格逃す 痛恨ドローで2次ラウンド進出ならず",
-    "link": "https://www.chunichi.co.jp/article/1340142",
-    "published": "2026-11-15T16:00:00+00:00",
-    "source": "中日新聞Web",
-    "image": "https://www.bing.com/th?id=ONUT.p52Wy2VT8c7YmKK1i1PzEQ&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-16T07:41:08.630725+00:00"
-  },
-  {
-    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2748151",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの経済効果43.9億円に拡大 バスケBリーグワン ...",
-    "link": "https://www.fukuishimbun.co.jp/articles/-/2748151",
-    "published": "2026-11-15T16:00:00+00:00",
-    "source": "福井新聞ONLINE",
-    "image": "",
-    "detected_at": "2026-11-16T08:01:07.540337+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:12625493394074016261",
     "team": "BLOWINDS",
     "title": "Photos by 福井ブローウィンズ (@fukui_blowinds) · November 16, 2026 - Instagram",
@@ -108,16 +80,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2748151&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0LewpEfMZMIulwhZ_ITBQO",
     "published": "2026-11-16T07:56:06Z",
     "detected_at": "2026-11-16T09:01:18.956552+00:00"
-  },
-  {
-    "id": "bing:https://www.fukuishimbun.co.jp/articles/reader/2747696",
-    "team": "RAC",
-    "title": "丸岡RUCK 初戦惜敗 フットサル 女子Fリーグ上位L GK小林が 攻守で奮闘",
-    "link": "https://www.fukuishimbun.co.jp/articles/reader/2747696",
-    "published": "2026-11-15T16:00:00+00:00",
-    "source": "福井新聞ONLINE",
-    "image": "https://www.bing.com/th?id=ONUT.VekTwm8XxMrRZO6i7gvd0Q&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-16T09:01:20.093646+00:00"
   },
   {
     "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7086",
