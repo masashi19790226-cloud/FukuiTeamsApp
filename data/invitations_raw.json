@@ -370,5 +370,37 @@
     "detected_at": "2026-12-29T10:01:13.918886+00:00",
     "snippet": "",
     "source": "ブローウィンズ公式"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:877622396945559183",
+    "team": "BLOWINDS",
+    "title": "【1/30（土）、31（日）限定】福井県在住の小学生以下のお子様全員無料ご招待！ | CREA",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://crea.bunshun.jp/ud/pressrelease/6b337a477079c8f02400000b&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw1jw6-aF6XbsNZDL7vKwI34",
+    "published": "2026-12-29T21:20:59Z",
+    "detected_at": "2026-12-30T08:41:13.542138+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:5189062826949169448",
+    "team": "BLOWINDS",
+    "title": "【1/30（土）、31（日）限定】福井県在住の小学生以下のお子様全員無料ご招待！ - 時事通信",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jiji.com/jc/article%3Fk%3D000000016.000110956%26g%3Dprt&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw046FdKqSwVndL-B4z4pBKS",
+    "published": "2026-12-29T21:09:30Z",
+    "detected_at": "2026-12-30T08:41:13.542154+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9276301775302453219",
+    "team": "BLOWINDS",
+    "title": "【1/30（土）、31（日）限定】福井県在住の小学生以下のお子様全員無料ご招待！ - 産経ニュース",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sankei.com/pressrelease/prtimes/6UNC2N6QA5KWFNMBONJLUXO55I/&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw0K83YK4nil-4bkkFOq2E8h",
+    "published": "2026-12-29T21:04:21Z",
+    "detected_at": "2026-12-30T08:41:13.542166+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15274493875465569147",
+    "team": "BLOWINDS",
+    "title": "【1/30（土）、31（日）限定】福井県在住の小学生以下のお子様全員無料ご招待！",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_topics/detail/33182674/&ct=ga&cd=CAIyGmQxOGI1ZDQ5YjkwYjMxNzM6Y29tOmphOlVT&usg=AOvVaw1HCiHiqS86-aqZndWRO-bN",
+    "published": "2026-12-29T10:15:10Z",
+    "detected_at": "2026-12-30T08:41:13.542182+00:00"
   }
 ]
