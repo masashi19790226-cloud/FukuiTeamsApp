@@ -2,7 +2,7 @@
   "UNITED": {
     "next_season": "2027",
     "until": "2027-03-01",
-    "updated_at": "2026-12-28T16:03:20+09:00",
+    "updated_at": "2026-12-30T16:03:23+09:00",
     "source_url": "https://fukuiunited.co.jp/news/",
     "players": [
       {
@@ -126,11 +126,16 @@
         "date": "2026-12-28",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7187",
         "note": "移籍"
+      },
+      {
+        "name": "中山 和紀",
+        "status": "leave",
+        "date": "2026-12-30",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7189"
       }
     ],
-    "last_news_id": 7188,
+    "last_news_id": 7189,
     "seen_ids": [
-      7173,
       7174,
       7175,
       7176,
@@ -144,7 +149,8 @@
       7184,
       7185,
       7187,
-      7188
+      7188,
+      7189
     ],
     "scan_version": 2,
     "last_error": "",
@@ -270,6 +276,12 @@
         "date": "2026-12-28",
         "url": "https://fukuiunited.co.jp/news/detail.php?id=7187",
         "note": "移籍"
+      },
+      {
+        "name": "中山 和紀",
+        "status": "leave",
+        "date": "2026-12-30",
+        "url": "https://fukuiunited.co.jp/news/detail.php?id=7189"
       }
     ]
   }
