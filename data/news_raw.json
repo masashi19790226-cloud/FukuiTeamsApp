@@ -16,14 +16,6 @@
     "detected_at": "2026-11-15T21:21:06.342917+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:14285246066985511175",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、JFL昇格ならず エリース豊島FCと引き分け 地域CL1次ラウンド最終節",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15233897.html&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0SwZGSpq_aEQdjmLoB78fx",
-    "published": "2026-11-15T18:50:01Z",
-    "detected_at": "2026-11-15T21:41:14.152705+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:16462671697589412633",
     "team": "RAC",
     "title": ". 丸岡RUCKさんにエールを   応援のダンス、チアダンスを体感すべく 地元福井の代表チーム ...",
@@ -7949,5 +7941,29 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/dkan-gallery/2771182&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2lzqdkoewCWQu6yO3s-NMT",
     "published": "2026-12-29T21:28:51Z",
     "detected_at": "2026-12-30T17:01:07.317469+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:16052319822945425192",
+    "team": "UNITED",
+    "title": "FM福井「Highlight Friday」出演情報 | お知らせ | 福井ユナイテッドFCオフィシャルサイト",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fukuiunited.co.jp/news/detail.php%3Fid%3D7191&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0bxoGtaX8YwChwBIpMCr9B",
+    "published": "2026-12-30T12:20:54Z",
+    "detected_at": "2026-12-30T19:01:08.786381+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9097239949285659538",
+    "team": "UNITED",
+    "title": "退団選手のお知らせ | お知らせ | 福井ユナイテッドFCオフィシャルサイト ｜ FUKUI UNITED FC",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fukuiunited.co.jp/news/detail.php%3Fid%3D7189&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1oXGkAhUb0Xa8Sswek1pdX",
+    "published": "2026-12-30T11:40:33Z",
+    "detected_at": "2026-12-30T19:01:08.786397+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:12832704932027694912",
+    "team": "UNITED",
+    "title": "井出龍志選手 期限付き移籍期間満了のお知らせ - 福井ユナイテッドFC",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fukuiunited.co.jp/news/detail.php%3Fid%3D7190&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2nFj1-2eBiVr9jibjuufmK",
+    "published": "2026-12-30T10:55:05Z",
+    "detected_at": "2026-12-30T19:01:08.786411+00:00"
   }
 ]
