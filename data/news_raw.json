@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:6608074636371781675",
-    "team": "UNITED",
-    "title": "「#fukuiunited」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%2523fukuiunited%26mtype%3Dimage&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw31RLrWxKs7BsMu9g2nT4e_",
-    "published": "2026-11-15T22:46:38Z",
-    "detected_at": "2026-11-15T23:21:06.474304+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:12625493394074016261",
     "team": "BLOWINDS",
     "title": "Photos by 福井ブローウィンズ (@fukui_blowinds) · November 16, 2026 - Instagram",
@@ -7923,5 +7915,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://fukuiunited.co.jp/news/detail.php%3Fid%3D7190&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2nFj1-2eBiVr9jibjuufmK",
     "published": "2026-12-30T10:55:05Z",
     "detected_at": "2026-12-30T19:01:08.786411+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:10366196392246050896",
+    "team": "UNITED",
+    "title": "【VOLT CAMP 】 1日目Cグループ vs福井ユナイテッド 6-0  (G荒井(若田)G市川(浦山)G ... - Instagram",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.instagram.com/p/DhjerN9Iyz_/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw0lMLG23h4H6rgH4iduf8ra",
+    "published": "2026-12-30T01:40:03Z",
+    "detected_at": "2026-12-30T23:01:05.824560+00:00"
   }
 ]
