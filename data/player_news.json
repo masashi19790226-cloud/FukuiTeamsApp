@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T10:01:41.726867+00:00",
- "cursor": 144,
+ "updated_at": "2026-12-31T10:21:44.353988+00:00",
+ "cursor": 7,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -68,6 +68,20 @@
    }
   ],
   "BLOWINDS|デヴィンウィリアムズ": [
+   {
+    "title": "横浜ビー・コルセアーズがアイザイア・リバースのインジュアリー ...",
+    "link": "https://news.yahoo.co.jp/articles/eef0190a932595424d949d34a5443f3887032b88",
+    "published": "2026-12-31T02:20:00+00:00",
+    "source": "Yahoo!ニュース",
+    "detected_at": "2026-12-31T10:21:44.353988+00:00"
+   },
+   {
+    "title": "横浜BC、福井のウィリアムズが新加入 インサイドで存在感を発揮",
+    "link": "https://www.kanaloco.jp/sports/basketball/bcorsairs/article-1333170.html",
+    "published": "2026-12-30T19:00:00+00:00",
+    "source": "カナロコ",
+    "detected_at": "2026-12-31T10:21:44.353988+00:00"
+   },
    {
     "title": "福井、連敗脱す 岐阜に81－59 意思統一、岡本が旗印 戦い方 認識 ...",
     "link": "https://www.fukuishimbun.co.jp/articles/-/2777360",
