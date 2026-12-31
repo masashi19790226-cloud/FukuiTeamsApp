@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T17:21:27.195393+00:00",
- "cursor": 80,
+ "updated_at": "2026-12-31T17:41:41.233766+00:00",
+ "cursor": 90,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -938,6 +938,13 @@
     "published": "2026-12-14T16:00:00+00:00",
     "source": "楽天Infoseek",
     "detected_at": "2026-12-30T04:01:26.009745+00:00"
+   },
+   {
+    "title": "加納大選手 復帰のお知らせ",
+    "link": "https://parceiro.co.jp/info/detail/S:Zbsfh1VwvCSJ2m8waui8CUwSLZdAdFTfqS_UNnniZQrfOcJM035beA1qk3q1Zb9-pDeqIHv2IAjMqwSmJZGyzS1sIZ3mcYSMfQnyKVxeMZE7ltT_jPciS2sxWEeBNeDDFXtRrC6PMqYgUBxjGJb9KIqe5tvuO5oKTWdmPQ==",
+    "published": "2026-12-14T16:00:00+00:00",
+    "source": "AC長野パルセイロ",
+    "detected_at": "2026-12-31T17:41:41.233766+00:00"
    },
    {
     "title": "長野、福井Uに期限付き移籍中FW加納大の制約条件解消を発表…両 ...",
