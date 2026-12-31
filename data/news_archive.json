@@ -1,5 +1,35 @@
 [
   {
+    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7086",
+    "team": "UNITED",
+    "title": "2026シーズン公式戦終了のご挨拶",
+    "link": "https://fukuiunited.co.jp/news/detail.php?id=7086",
+    "published": "2026-11-16T09:00:00+09:00",
+    "detected_at": "2026-11-16T09:01:23.652744+00:00",
+    "source": "ユナイテッド公式",
+    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51877",
+    "team": "BLOWINDS",
+    "title": "【第16節】12/19（土）、20（日）vs 岐阜スゥープス 戦 第一弾「選手コラボフード」販売決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51877",
+    "published": "2026-11-16T09:00:00+09:00",
+    "detected_at": "2026-11-16T12:21:29.240170+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%B3%E3%83%A9%E3%83%9B%E3%82%99%E3%83%95%E3%83%BC%E3%83%88%E3%82%99.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51887",
+    "team": "BLOWINDS",
+    "title": "～TOGETHER WE FIGHT～開催決定！",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51887",
+    "published": "2026-11-16T09:00:00+09:00",
+    "detected_at": "2026-11-16T13:42:01.119086+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_FANCLUB.jpg"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:6608074636371781675",
     "team": "UNITED",
     "title": "「#fukuiunited」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",

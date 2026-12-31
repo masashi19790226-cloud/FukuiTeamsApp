@@ -16,16 +16,6 @@
     "detected_at": "2026-11-16T09:01:18.956552+00:00"
   },
   {
-    "id": "official-news:https://fukuiunited.co.jp/news/detail.php?id=7086",
-    "team": "UNITED",
-    "title": "2026シーズン公式戦終了のご挨拶",
-    "link": "https://fukuiunited.co.jp/news/detail.php?id=7086",
-    "published": "2026-11-16T09:00:00+09:00",
-    "detected_at": "2026-11-16T09:01:23.652744+00:00",
-    "source": "ユナイテッド公式",
-    "image": "https://fukuiunited.co.jp/img/ogp.jpg"
-  },
-  {
     "id": "bing:https://news.yahoo.co.jp/articles/8ff29a11f8bc08bbd70edfdf9fafe2a700431292",
     "team": "RAC",
     "title": "【おじゃスポ】ユナイテッドJFL昇格ならず 1次ラウンド敗退 丸岡RUCK ...",
@@ -44,16 +34,6 @@
     "detected_at": "2026-11-16T12:21:10.809361+00:00"
   },
   {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51877",
-    "team": "BLOWINDS",
-    "title": "【第16節】12/19（土）、20（日）vs 岐阜スゥープス 戦 第一弾「選手コラボフード」販売決定のお知らせ",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51877",
-    "published": "2026-11-16T09:00:00+09:00",
-    "detected_at": "2026-11-16T12:21:29.240170+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/%E3%82%B3%E3%83%A9%E3%83%9B%E3%82%99%E3%83%95%E3%83%BC%E3%83%88%E3%82%99.jpg"
-  },
-  {
     "id": "official-news:https://ruck-fukui.com/archives/6510",
     "team": "RAC",
     "title": "【第12節】メットライフ生命日本女子Fリーグ2026-27 結果",
@@ -62,16 +42,6 @@
     "detected_at": "2026-11-16T13:21:19.993651+00:00",
     "source": "丸岡RUCK公式",
     "image": ""
-  },
-  {
-    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51887",
-    "team": "BLOWINDS",
-    "title": "～TOGETHER WE FIGHT～開催決定！",
-    "link": "https://www.fukuiblowinds.com/news/detail/id=51887",
-    "published": "2026-11-16T09:00:00+09:00",
-    "detected_at": "2026-11-16T13:42:01.119086+00:00",
-    "source": "ブローウィンズ公式",
-    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_FANCLUB.jpg"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:15462312586961658786",
