@@ -7771,5 +7771,23 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/search%3Fp%3D%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%2B%25E5%258F%258C%25E6%2596%25B9%25E5%2590%2588%25E6%2584%258F&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2jFfLdF4ncvs280oTUZKOP",
     "published": "2026-12-31T15:41:28Z",
     "detected_at": "2026-12-31T17:21:05.960286+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:9030071757732035738",
+    "team": "UNITED",
+    "title": "福井ユナイテッド【公式】 on X: \"新年あけましておめでとうございます     クラブミッションである ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2138651448384553341&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw06EnDUho6V5-To0P7eYgzA",
+    "published": "2026-12-31T18:52:13Z",
+    "detected_at": "2026-12-31T23:01:08.530397+00:00"
+  },
+  {
+    "id": "bing:https://www.fukuishimbun.co.jp/articles/-/2785636",
+    "team": "BLOWINDS",
+    "title": "ウィリアムズが退団 ブローウィンズ",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2785636",
+    "published": "2026-12-31T02:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "image": "https://www.bing.com/th?id=ONUT.flgF9BNpl_jgGqq6srF_DQ&pid=News&w=160&h=160&c=7",
+    "detected_at": "2026-12-31T23:01:08.972437+00:00"
   }
 ]
