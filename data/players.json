@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2026-12-31T23:23:27.509146+00:00",
+    "updated_at": "2026-12-31T23:44:10.298059+00:00",
     "players": [
       {
         "number": "1",
@@ -2113,7 +2113,7 @@
           ]
         },
         "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000668",
-        "photo": "https://www.fukuiblowinds.com/v=1790296847/files/user/common/41_WilliamsTawatari_2026-27_HP.jpg"
+        "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2026-27/51000668_03.png"
       },
       {
         "number": "73",
@@ -2580,10 +2580,6 @@
       "10844": [
         "https://www.fukuiblowinds.com/v=1790296812/files/user/common/21_Mitsuda_2026-27_HP.jpg",
         "満田 丈太郎"
-      ],
-      "51000668": [
-        "https://www.fukuiblowinds.com/v=1790296847/files/user/common/41_WilliamsTawatari_2026-27_HP.jpg",
-        "デヴィン・ウィリアムズ"
       ],
       "8571": [
         "https://www.fukuiblowinds.com/v=1790296882/files/user/common/73_Tawatari_2026-27_HP.jpg",
@@ -4952,7 +4948,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=725&tab=1",
-    "updated_at": "2026-12-31T23:23:28.792375+00:00",
+    "updated_at": "2026-12-31T23:44:12.931569+00:00",
     "players": [
       {
         "number": "0",

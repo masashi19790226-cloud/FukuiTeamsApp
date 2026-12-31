@@ -20,14 +20,6 @@
     "image": "https://www.fukuiblowinds.com/files/user/common/img/bg-game-header.png"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:6012069571307257462",
-    "team": "RAC",
-    "title": "「#福井丸岡RUCK」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%2523%25E7%25A6%258F%25E4%25BA%2595%25E4%25B8%25B8%25E5%25B2%25A1RUCK%26mtype%3Dimage&ct=ga&cd=CAIyGjliYmQ0ZDNmYTQ2MzZhNjg6Y29tOmphOlVT&usg=AOvVaw1CiOPdcuNDmv-HsCramddU",
-    "published": "2026-11-16T23:22:21Z",
-    "detected_at": "2026-11-17T01:41:14.989441+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:15529134577581592262",
     "team": "BLOWINDS",
     "title": "「福井ブローウィンズ 無料招待」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
@@ -7789,5 +7781,13 @@
     "source": "福井新聞ONLINE",
     "image": "https://www.bing.com/th?id=ONUT.flgF9BNpl_jgGqq6srF_DQ&pid=News&w=160&h=160&c=7",
     "detected_at": "2026-12-31T23:01:08.972437+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:18036824346458892100",
+    "team": "BLOWINDS",
+    "title": "2027年 新年のご挨拶 - 福井ブローウィンズ",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D52010&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2Exb4NxM1zIo-syb5dCP7e",
+    "published": "2026-12-31T23:21:08Z",
+    "detected_at": "2026-12-31T23:41:08.928821+00:00"
   }
 ]
