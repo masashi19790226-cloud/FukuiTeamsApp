@@ -485,14 +485,16 @@ def rankings(page: str, team_id: str = TEAM_ID):
                 "points": nums[0], "played": nums[1], "win": nums[2], "so_win": nums[3], "so_lose": nums[4],
                 "lose": nums[5], "gf": nums[6], "ga": nums[7], "gd": nums[8],
             })
-        return rows
+        # シーズンが終わると、上に「最終結果」の表(順位とチーム名だけ)が増える。勝点などが無い表はとばす(2027/01/01)
+        if rows:
+            return rows
     return []
 
 
 def standings_date(page: str, team_id: str = TEAM_ID) -> str:
     """福井が入っている順位表の「2026年10月25日時点」。読めなければ空"""
     for m in re.finditer(r"<table\b[^>]*class=[\"']standings[\"'][^>]*>(.*?)</table>", page, flags=re.S | re.I):
-        if re.search(rf"teamlogo/\d{{4}}/{team_id}\.png", m.group(1)):
+        if rankings(m.group(0), team_id):
             d = re.findall(r"class=[\"']standings-date[\"'][^>]*>(.*?)</p>", page[:m.start()], flags=re.S | re.I)
             return _text(d[-1]) if d else ""
     return ""
