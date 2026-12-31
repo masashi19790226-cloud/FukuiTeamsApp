@@ -1,13 +1,5 @@
 [
   {
-    "id": "tag:google.com,2013:googlealerts/feed:3011813986905858253",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの経済効果43.9億円に拡大 バスケBリーグワン、飲食店や交通にも波及効果",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuishimbun.co.jp/articles/-/2748151&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0LewpEfMZMIulwhZ_ITBQO",
-    "published": "2026-11-16T07:56:06Z",
-    "detected_at": "2026-11-16T09:01:18.956552+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:6507356843993371206",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズの経済効果43.9億円に拡大 バスケBリーグワン、飲食店や交通にも波及効果",
@@ -96,22 +88,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chunichi.co.jp/article/1340142&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2fWR4caV4nLzIhiuoFbb7M",
     "published": "2026-11-16T08:55:07Z",
     "detected_at": "2026-11-16T19:41:21.155209+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:4680566133920567732",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、JFL昇格逃す 痛恨ドローで2次ラウンド進出ならず",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1340142&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw2BnUKyYp2RaXX3kHwaOEcd",
-    "published": "2026-11-16T08:00:35Z",
-    "detected_at": "2026-11-16T19:41:21.155219+00:00"
-  },
-  {
-    "id": "tag:google.com,2013:googlealerts/feed:6271098792717512875",
-    "team": "UNITED",
-    "title": "福井ユナイテッドFC、JFL昇格逃す 痛恨ドローで2次ラウンド進出ならず - 47NEWS",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15239418.html&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3G_jOmfi4pjjLVyYqBxwpK",
-    "published": "2026-11-16T07:57:35Z",
-    "detected_at": "2026-11-16T19:41:21.155235+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:13177760575691235904",
@@ -7879,5 +7855,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://media.raxus.inc/news/ide-ryuji-azul-claro-leave/&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1wfwN2BSHf81PO4AnjwpJq",
     "published": "2026-12-30T10:23:25Z",
     "detected_at": "2026-12-31T07:21:06.593009+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=52009",
+    "team": "BLOWINDS",
+    "title": "デヴィン・ウィリアムズ 選手 退団のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52009",
+    "published": "2026-12-31T09:00:00+09:00",
+    "detected_at": "2026-12-31T08:01:16.881262+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_TOPTEAM.JPG"
   }
 ]
