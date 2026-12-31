@@ -1,11 +1,11 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "v": 5,
  "pending": false,
  "photo_rule": 2,
  "log_rule": 2,
  "reading_rule": 1,
- "updated_at": "2026-12-30T15:08:58.518413+00:00",
+ "updated_at": "2026-12-31T15:11:44.908369+00:00",
  "teams": {
   "UNITED": {
    "source": "ユナイテッド公式サイトの試合情報",
@@ -67491,7 +67491,7 @@
        6
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "横山 夢花",
@@ -68401,7 +68401,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "荒井 一花",
@@ -70096,7 +70096,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "now_team": "バルドラール浦安ラス・ボニータス",
      "birthday": "2001-10-12",
      "hometown": "福井県",
@@ -74307,7 +74307,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "平田 梨豊",
@@ -75398,7 +75398,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "横川 四葉",
@@ -76459,7 +76459,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "others": {
       "apps": 11,
       "starts": 6,
@@ -76935,7 +76935,7 @@
        10
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "now_team": "SWHレディース西宮",
      "birthday": "1999-03-13",
      "hometown": "福井県",
@@ -78715,7 +78715,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "now_team": "アルコ神戸",
      "birthday": "2002-01-11",
      "hometown": "福井県",
@@ -78969,7 +78969,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "加藤 鈴菜",
@@ -79177,7 +79177,7 @@
        3
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "now_team": "SWHレディース西宮",
      "birthday": "2007-12-01",
      "hometown": "広島県",
@@ -79355,7 +79355,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "西端 円麻",
@@ -79634,7 +79634,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "長谷川 詩花",
@@ -79905,7 +79905,7 @@
        2
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "田中 悠香",
@@ -80029,7 +80029,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "鵜飼 真也子",
@@ -80137,7 +80137,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "五十嵐 愛海",
@@ -80231,7 +80231,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "佐藤 希穂",
@@ -80511,7 +80511,7 @@
        4
       ]
      ],
-     "now_checked": "2026-12-31",
+     "now_checked": "2027-01-01",
      "others": {
       "apps": 23,
       "starts": 17,
@@ -80635,7 +80635,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "山口 陽愛",
@@ -80760,7 +80760,7 @@
        1
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "今村 結里",
@@ -80833,7 +80833,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     },
     {
      "name": "福田 真悠",
@@ -80865,7 +80865,7 @@
        0
       ]
      ],
-     "now_checked": "2026-12-31"
+     "now_checked": "2027-01-01"
     }
    ],
    "players_from": "lineup",
@@ -157545,7 +157545,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/724/2026-27/5100000019_03.png",
      "now_team": "熊本ヴォルターズ",
      "now_team_id": "724",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1998-06-19",
      "height": "172",
      "hometown": "京都府",
@@ -157597,14 +157597,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 29,
       "pts": 117,
       "reb": 55,
       "ast": 87,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -161426,7 +161426,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/22522_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1993-09-14",
      "height": "202",
      "hometown": "アメリカ合衆国",
@@ -171760,20 +171760,17 @@
       ]
      },
      "pid": "8712",
-     "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/725/2026-27/8712_03.png",
-     "now_team": "鹿児島レブナイズ",
-     "now_team_id": "725",
-     "now_checked": "2026-12-25",
+     "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/8712_03.png",
+     "now_team": "信州ブレイブウォリアーズ",
+     "now_team_id": "716",
+     "now_checked": "2027-01-01",
      "birthday": "1989-10-02",
      "height": "173",
-     "hometown": "神奈川県",
      "bd_checked": true,
      "hm_checked": true,
      "reading": "Masashi Hosoya",
      "rd_checked": true,
-     "photo_fukui": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/8712_03.png",
-     "photo_now": true,
-     "now_tab": "",
+     "now_tab": "1",
      "career": {
       "league": {
        "g": 480,
@@ -171839,14 +171836,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 26,
       "pts": 162,
       "reb": 20,
       "ast": 38,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -174350,7 +174347,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/18398_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1991-04-09",
      "height": "211",
      "hometown": "アメリカ合衆国",
@@ -176909,7 +176906,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/699/2026-27/9329_03.png",
      "now_team": "京都ハンナリーズ",
      "now_team_id": "699",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1994-08-24",
      "height": "189",
      "hometown": "沖縄県",
@@ -176981,14 +176978,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 27,
       "pts": 23,
       "reb": 58,
       "ast": 36,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -179360,7 +179357,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/695/2026-27/8577_03.png",
      "now_team": "新潟アルビレックスBB",
      "now_team_id": "695",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1990-11-09",
      "height": "183",
      "hometown": "島根県",
@@ -179432,14 +179429,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 25,
       "pts": 160,
       "reb": 59,
       "ast": 88,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -181635,7 +181632,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/714/2026-27/18442_03.png",
      "now_team": "横浜エクセレンス",
      "now_team_id": "714",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1995-06-12",
      "height": "216",
      "hometown": "イギリス",
@@ -181707,14 +181704,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 29,
       "pts": 241,
       "reb": 210,
       "ast": 49,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -183754,7 +183751,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/728/2026-27/9283_03.png",
      "now_team": "シーホース三河",
      "now_team_id": "728",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1992-02-22",
      "height": "198",
      "hometown": "大阪府",
@@ -183826,14 +183823,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 7,
       "pts": 3,
       "reb": 4,
       "ast": 0,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -189049,7 +189046,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/51000150_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2001-12-05",
      "height": "193",
      "hometown": "埼玉県",
@@ -190516,7 +190513,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2890/2026-27/51000272_03.png",
      "now_team": "徳島ガンバロウズ",
      "now_team_id": "2890",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1998-02-15",
      "height": "208",
      "hometown": "リトアニア",
@@ -190560,14 +190557,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 30,
       "pts": 563,
       "reb": 253,
       "ast": 77,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -191973,7 +191970,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/718/2026-27/5100000066_03.png",
      "now_team": "神戸ストークス",
      "now_team_id": "718",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2000-11-08",
      "height": "188",
      "hometown": "東京都",
@@ -192025,14 +192022,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 25,
       "pts": 112,
       "reb": 22,
       "ast": 16,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -193438,7 +193435,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2024-25/9456_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1984-08-07",
      "height": "206",
      "hometown": "アメリカ合衆国",
@@ -194805,7 +194802,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/716/2026-27/5100000087_03.png",
      "now_team": "信州ブレイブウォリアーズ",
      "now_team_id": "716",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2001-03-07",
      "height": "198",
      "hometown": "アメリカ合衆国",
@@ -194857,14 +194854,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 27,
       "pts": 95,
       "reb": 84,
       "ast": 16,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -197362,7 +197359,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/714/2026-27/43445_03.png",
      "now_team": "横浜エクセレンス",
      "now_team_id": "714",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1998-12-08",
      "height": "193",
      "hometown": "アメリカ合衆国",
@@ -197405,14 +197402,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 29,
       "pts": 916,
       "reb": 131,
       "ast": 140,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -198488,7 +198485,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2000-05-03",
      "height": "185",
      "hometown": "滋賀県",
@@ -199529,7 +199526,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1994-05-06",
      "height": "182",
      "hometown": "北海道",
@@ -203622,7 +203619,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1982-08-09",
      "height": "204",
      "hometown": "アメリカ",
@@ -204089,7 +204086,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/695/2026-27/51000556_03.png",
      "now_team": "新潟アルビレックスBB",
      "now_team_id": "695",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "1990-11-05",
      "height": "205",
      "hometown": "韓国",
@@ -204125,14 +204122,14 @@
        }
       ]
      },
-     "career_date": "2026-12-31",
+     "career_date": "2027-01-01",
      "now_stats": {
       "season": "2026-27",
       "g": 23,
       "pts": 60,
       "reb": 23,
       "ast": 7,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
      }
     },
     {
@@ -204734,7 +204731,7 @@
      "photo": "https://bleague.bl.kuroco-img.app/files/user/roster/2891/2025-26/51000580_03.png",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2004-05-17",
      "height": "184",
      "hometown": "石川県",
@@ -204847,7 +204844,7 @@
      "photo": "",
      "now_team": "",
      "now_team_id": "",
-     "now_checked": "2026-12-25",
+     "now_checked": "2027-01-01",
      "birthday": "2006-04-05",
      "height": "188",
      "hometown": "千葉県",
@@ -205027,7 +205024,8 @@
      "2026-09",
      "2026-10",
      "2026-11",
-     "2026-12"
+     "2026-12",
+     "2027-01"
     ]
    },
    "detail_progress": {
@@ -214509,7 +214507,257 @@
        "my": 0,
        "opp": 1
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13651",
+     "date": "2026-04-25",
+     "time": "15:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "立命館ホリーズ",
+     "venue": "立命館OICフィールド",
+     "ha": "A",
+     "my": 2,
+     "their": 3,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13651",
+     "visitors": 111,
+     "scorers": [
+      {
+       "name": "佐伯 郁海",
+       "goals": 1
+      },
+      {
+       "name": "齊藤 容",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       false
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       1,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       0,
+       "344",
+       true,
+       true
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "若槻 翔馬",
+       "14",
+       "FW",
+       0,
+       "926",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       1,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       0,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "吉田 登以",
+       "27",
+       "MF",
+       0,
+       "2295",
+       true,
+       false
+      ],
+      [
+       "北村 壮平",
+       "28",
+       "GK",
+       0,
+       "2304",
+       true,
+       false
+      ],
+      [
+       "太田 真斗良",
+       "30",
+       "FB",
+       0,
+       "2302",
+       true,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       false
+      ],
+      [
+       "矢田 佑斗",
+       "34",
+       "FB",
+       0,
+       "5119",
+       true,
+       false
+      ],
+      [
+       "伊藤 稜峨",
+       "39",
+       "MF",
+       0,
+       "5124",
+       true,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 1
+      },
+      {
+       "label": "3Q",
+       "my": 1,
+       "opp": 1
+      },
+      {
+       "label": "4Q",
+       "my": 0,
+       "opp": 1
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13667",
@@ -214744,7 +214992,244 @@
        "my": 1,
        "opp": 1
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13667",
+     "date": "2026-05-09",
+     "time": "14:30",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "LIEBE栃木",
+     "venue": "越前町営朝日総合運動場",
+     "ha": "H",
+     "my": 1,
+     "their": 4,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13667",
+     "visitors": 113,
+     "scorers": [
+      {
+       "name": "戸田 大貴",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       false
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       0,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       0,
+       "344",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       false,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       1,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       false
+      ],
+      [
+       "北村 壮平",
+       "28",
+       "GK",
+       0,
+       "2304",
+       true,
+       false
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       false
+      ],
+      [
+       "矢田 佑斗",
+       "34",
+       "FB",
+       0,
+       "5119",
+       true,
+       false
+      ],
+      [
+       "山田 皇駕",
+       "35",
+       "MF",
+       0,
+       "11695",
+       true,
+       false
+      ],
+      [
+       "伊藤 稜峨",
+       "39",
+       "MF",
+       0,
+       "5124",
+       true,
+       true
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 2
+      },
+      {
+       "label": "3Q",
+       "my": 0,
+       "opp": 1
+      },
+      {
+       "label": "4Q",
+       "my": 1,
+       "opp": 1
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13671",
@@ -214970,7 +215455,235 @@
        "my": 0,
        "opp": 2
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13671",
+     "date": "2026-05-10",
+     "time": "12:30",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "アルカディア奈良",
+     "venue": "越前町営朝日総合運動場",
+     "ha": "H",
+     "my": 2,
+     "their": 6,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13671",
+     "visitors": 136,
+     "scorers": [
+      {
+       "name": "佐伯 郁海",
+       "goals": 2
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       2,
+       "453",
+       true,
+       true
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       0,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       false,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       false
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       false,
+       false
+      ],
+      [
+       "矢田 佑斗",
+       "34",
+       "FB",
+       0,
+       "5119",
+       false,
+       false
+      ],
+      [
+       "山田 皇駕",
+       "35",
+       "MF",
+       0,
+       "11695",
+       true,
+       false
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       true,
+       false
+      ],
+      [
+       "伊藤 稜峨",
+       "39",
+       "MF",
+       0,
+       "5124",
+       true,
+       true
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 2
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 1
+      },
+      {
+       "label": "3Q",
+       "my": 2,
+       "opp": 1
+      },
+      {
+       "label": "4Q",
+       "my": 0,
+       "opp": 2
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13693",
@@ -215173,7 +215886,212 @@
        "my": 0,
        "opp": 2
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13693",
+     "date": "2026-05-24",
+     "time": "16:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "GIFU ASAHI BLUE DEVILS",
+     "venue": "川崎重工ホッケースタジアム",
+     "ha": "A",
+     "my": 0,
+     "their": 3,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13693",
+     "visitors": 111,
+     "scorers": [],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       false
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       0,
+       "453",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       false,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       0,
+       "8190",
+       true,
+       true
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "北村 壮平",
+       "28",
+       "GK",
+       0,
+       "2304",
+       true,
+       true
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "太田 真斗良",
+       "30",
+       "FB",
+       0,
+       "2302",
+       true,
+       true
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       false
+      ],
+      [
+       "山田 皇駕",
+       "35",
+       "MF",
+       0,
+       "11695",
+       true,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "3Q",
+       "my": 0,
+       "opp": 1
+      },
+      {
+       "label": "4Q",
+       "my": 0,
+       "opp": 2
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13696",
@@ -215412,7 +216330,248 @@
        "my": 0,
        "opp": 0
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13696",
+     "date": "2026-05-30",
+     "time": "12:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "BlueSticks SHIGA",
+     "venue": "三成公園ホッケー場",
+     "ha": "N",
+     "my": 2,
+     "their": 1,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13696",
+     "visitors": 31,
+     "scorers": [
+      {
+       "name": "爲國 龍次",
+       "goals": 1
+      },
+      {
+       "name": "戸田 大貴",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       1,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       0,
+       "453",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       false,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       1,
+       "8190",
+       true,
+       true
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       0,
+       "2293",
+       true,
+       false
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "太田 真斗良",
+       "30",
+       "FB",
+       0,
+       "2302",
+       true,
+       true
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       false
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       false
+      ],
+      [
+       "山田 皇駕",
+       "35",
+       "MF",
+       0,
+       "11695",
+       true,
+       false
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       false,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 1,
+       "opp": 1
+      },
+      {
+       "label": "3Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "4Q",
+       "my": 0,
+       "opp": 0
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13702",
@@ -215655,7 +216814,252 @@
        "my": 1,
        "opp": 0
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13702",
+     "date": "2026-05-31",
+     "time": "13:30",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "Selrio島根",
+     "venue": "三成公園ホッケー場",
+     "ha": "A",
+     "my": 3,
+     "their": 5,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13702",
+     "visitors": 353,
+     "scorers": [
+      {
+       "name": "佐伯 郁海",
+       "goals": 1
+      },
+      {
+       "name": "戸田 大貴",
+       "goals": 1
+      },
+      {
+       "name": "佐伯 昂大",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       1,
+       "453",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       true,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       1,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       1,
+       "2293",
+       true,
+       true
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "太田 真斗良",
+       "30",
+       "FB",
+       0,
+       "2302",
+       true,
+       true
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       false
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       false
+      ],
+      [
+       "山田 皇駕",
+       "35",
+       "MF",
+       0,
+       "11695",
+       true,
+       false
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       true,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 1
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 2
+      },
+      {
+       "label": "3Q",
+       "my": 2,
+       "opp": 2
+      },
+      {
+       "label": "4Q",
+       "my": 1,
+       "opp": 0
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13726",
@@ -215872,7 +217276,226 @@
        "my": 0,
        "opp": 1
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13726",
+     "date": "2026-10-18",
+     "time": "11:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026",
+     "opp": "山梨学院OCTOBER EAGLES",
+     "venue": "親里ホッケー場",
+     "ha": "N",
+     "my": 3,
+     "their": 2,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13726",
+     "visitors": 30,
+     "scorers": [
+      {
+       "name": "渡辺 晃大",
+       "goals": 3
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       true
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       true
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       0,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       3,
+       "344",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       false,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       0,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       0,
+       "2293",
+       true,
+       false
+      ],
+      [
+       "前田 陽太",
+       "25",
+       "MF",
+       0,
+       "444",
+       true,
+       false
+      ],
+      [
+       "渡辺 恵大",
+       "26",
+       "FB",
+       0,
+       "1056",
+       true,
+       false
+      ],
+      [
+       "吉田 登以",
+       "27",
+       "MF",
+       0,
+       "2295",
+       true,
+       false
+      ],
+      [
+       "北村 壮平",
+       "28",
+       "GK",
+       0,
+       "2304",
+       true,
+       false
+      ],
+      [
+       "太田 真斗良",
+       "30",
+       "FB",
+       0,
+       "2302",
+       true,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "谷澤 颯希",
+       "33",
+       "FB",
+       0,
+       "8014",
+       true,
+       true
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 2,
+       "opp": 1
+      },
+      {
+       "label": "3Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "4Q",
+       "my": 0,
+       "opp": 1
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13746",
@@ -216098,7 +217721,235 @@
        "my": 1,
        "opp": 0
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13746",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026 7位決定戦",
+     "opp": "BlueSticks SHIGA",
+     "venue": "大井ホッケー競技場",
+     "ha": "N",
+     "my": 2,
+     "their": 0,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13746",
+     "visitors": 400,
+     "scorers": [
+      {
+       "name": "渡辺 晃大",
+       "goals": 2
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       false
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       false
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       0,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       2,
+       "344",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       false,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       0,
+       "8015",
+       true,
+       true
+      ],
+      [
+       "若槻 翔馬",
+       "14",
+       "FW",
+       0,
+       "926",
+       false,
+       false
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       0,
+       "927",
+       true,
+       true
+      ],
+      [
+       "舘 亮佑",
+       "18",
+       "FB",
+       0,
+       "350",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       0,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       0,
+       "2293",
+       true,
+       true
+      ],
+      [
+       "渡辺 恵大",
+       "26",
+       "FB",
+       0,
+       "1056",
+       true,
+       false
+      ],
+      [
+       "吉田 登以",
+       "27",
+       "MF",
+       0,
+       "2295",
+       true,
+       true
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       false,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 0,
+       "opp": 0
+      },
+      {
+       "label": "3Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "4Q",
+       "my": 1,
+       "opp": 0
+      }
+     ],
+     "year_done": true
     },
     {
      "code": "13752",
@@ -216350,7 +218201,8 @@
        "my": 2,
        "opp": 1
       }
-     ]
+     ],
+     "year_done": true
     },
     {
      "code": "13752",
@@ -216602,10 +218454,1076 @@
        "my": 2,
        "opp": 1
       }
-     ]
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13752",
+     "date": "2026-12-19",
+     "time": "12:00",
+     "season": "2026",
+     "comp": "サムライリーグD1",
+     "title": "サムライリーグD1 2026 入替戦",
+     "opp": "小矢部RED OX",
+     "venue": "越前町営朝日総合運動場",
+     "ha": "H",
+     "my": 8,
+     "their": 1,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13752",
+     "visitors": 97,
+     "scorers": [
+      {
+       "name": "佐伯 郁海",
+       "goals": 2
+      },
+      {
+       "name": "渡辺 晃大",
+       "goals": 2
+      },
+      {
+       "name": "山田 星碧",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       false
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       false
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       2,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       2,
+       "344",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       true,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       1,
+       "8015",
+       true,
+       false
+      ],
+      [
+       "若槻 翔馬",
+       "14",
+       "FW",
+       0,
+       "926",
+       true,
+       false
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       1,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       1,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       1,
+       "2293",
+       true,
+       true
+      ],
+      [
+       "渡辺 恵大",
+       "26",
+       "FB",
+       0,
+       "1056",
+       true,
+       false
+      ],
+      [
+       "吉田 登以",
+       "27",
+       "MF",
+       0,
+       "2295",
+       true,
+       true
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       true,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 4,
+       "opp": 0
+      },
+      {
+       "label": "3Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "4Q",
+       "my": 2,
+       "opp": 1
+      }
+     ],
+     "year_done": true
+    },
+    {
+     "code": "13752",
+     "date": "2026-12-19",
+     "time": "12:00",
+     "season": "2026",
+     "comp": "サムライリーグD2",
+     "title": "サムライリーグD2 2026 入替戦",
+     "opp": "小矢部RED OX",
+     "venue": "越前町営朝日総合運動場",
+     "ha": "H",
+     "my": 8,
+     "their": 1,
+     "pk": "",
+     "url": "https://hjl-hockey.tv/match_detail/?matchID=13752",
+     "visitors": 97,
+     "scorers": [
+      {
+       "name": "佐伯 郁海",
+       "goals": 2
+      },
+      {
+       "name": "渡辺 晃大",
+       "goals": 2
+      },
+      {
+       "name": "山田 星碧",
+       "goals": 1
+      }
+     ],
+     "roster": [
+      [
+       "山内 大輝",
+       "1",
+       "GK",
+       0,
+       "1362",
+       true,
+       true
+      ],
+      [
+       "野村 健大郎",
+       "2",
+       "FB",
+       0,
+       "5133",
+       true,
+       true
+      ],
+      [
+       "近藤 辰徳",
+       "3",
+       "FW",
+       0,
+       "336",
+       true,
+       true
+      ],
+      [
+       "野村 将汰",
+       "4",
+       "MF",
+       0,
+       "1475",
+       true,
+       false
+      ],
+      [
+       "爲國 龍次",
+       "5",
+       "FW",
+       0,
+       "300",
+       true,
+       false
+      ],
+      [
+       "佐伯 郁海",
+       "9",
+       "MF",
+       2,
+       "453",
+       true,
+       true
+      ],
+      [
+       "渡辺 晃大",
+       "11",
+       "FW",
+       2,
+       "344",
+       true,
+       true
+      ],
+      [
+       "藤井 陽月",
+       "12",
+       "FW",
+       0,
+       "1364",
+       true,
+       false
+      ],
+      [
+       "山田 星碧",
+       "13",
+       "FW",
+       1,
+       "8015",
+       true,
+       false
+      ],
+      [
+       "若槻 翔馬",
+       "14",
+       "FW",
+       0,
+       "926",
+       true,
+       false
+      ],
+      [
+       "渡辺 龍生",
+       "15",
+       "FW",
+       0,
+       "1057",
+       true,
+       false
+      ],
+      [
+       "齊藤 容",
+       "16",
+       "FB",
+       0,
+       "924",
+       true,
+       true
+      ],
+      [
+       "古川 海人",
+       "17",
+       "FB",
+       1,
+       "927",
+       true,
+       true
+      ],
+      [
+       "戸田 大貴",
+       "19",
+       "FW",
+       1,
+       "8190",
+       true,
+       false
+      ],
+      [
+       "山中 惇生",
+       "20",
+       "MF",
+       0,
+       "2294",
+       true,
+       true
+      ],
+      [
+       "髙島 一将",
+       "21",
+       "MF",
+       0,
+       "7999",
+       true,
+       false
+      ],
+      [
+       "佐伯 昂大",
+       "23",
+       "FW",
+       1,
+       "2293",
+       true,
+       true
+      ],
+      [
+       "渡辺 恵大",
+       "26",
+       "FB",
+       0,
+       "1056",
+       true,
+       false
+      ],
+      [
+       "吉田 登以",
+       "27",
+       "MF",
+       0,
+       "2295",
+       true,
+       true
+      ],
+      [
+       "戸田 貴仁",
+       "29",
+       "FB",
+       0,
+       "1476",
+       true,
+       false
+      ],
+      [
+       "中西 和輝",
+       "31",
+       "FB",
+       0,
+       "8189",
+       true,
+       true
+      ],
+      [
+       "永宮 幸樹",
+       "38",
+       "GK",
+       0,
+       "8017",
+       true,
+       false
+      ]
+     ],
+     "periods": [
+      {
+       "label": "1Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "2Q",
+       "my": 4,
+       "opp": 0
+      },
+      {
+       "label": "3Q",
+       "my": 1,
+       "opp": 0
+      },
+      {
+       "label": "4Q",
+       "my": 2,
+       "opp": 1
+      }
+     ],
+     "year_done": true
     }
    ],
    "players": [
+    {
+     "name": "山内 大輝",
+     "number": "1",
+     "position": "GK",
+     "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "apps": 59,
+     "starts": 54,
+     "goals": 0,
+     "first": "2022-04-23",
+     "last": "2026-12-19",
+     "numbers": {
+      "2022": "15",
+      "2023": "1",
+      "2024": "1",
+      "2025": "1",
+      "2026": "1"
+     },
+     "log": [
+      [
+       "2022-04-23",
+       "Selrio島根",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-05-21",
+       "小矢部RED OX",
+       "N",
+       6,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-06-25",
+       "BlueSticks SHIGA",
+       "H",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2022-07-09",
+       "東京農業大学",
+       "A",
+       3,
+       1,
+       true,
+       0
+      ],
+      [
+       "2022-09-10",
+       "フリークス東京",
+       "N",
+       10,
+       1,
+       false,
+       0
+      ],
+      [
+       "2022-12-11",
+       "BlueSticks SHIGA",
+       "N",
+       3,
+       3,
+       false,
+       0
+      ],
+      [
+       "2023-04-22",
+       "法政大学",
+       "A",
+       11,
+       0,
+       true,
+       0
+      ],
+      [
+       "2023-05-13",
+       "駿河台大学",
+       "H",
+       3,
+       0,
+       true,
+       0
+      ],
+      [
+       "2023-05-14",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-05-27",
+       "フリークス東京",
+       "N",
+       5,
+       3,
+       true,
+       0
+      ],
+      [
+       "2023-05-28",
+       "Selrio島根",
+       "A",
+       0,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-06-24",
+       "小矢部RED OX",
+       "N",
+       3,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-09-02",
+       "東京農業大学",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-09-09",
+       "小矢部RED OX",
+       "N",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2023-09-10",
+       "BlueSticks SHIGA",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2024-05-18",
+       "福井工業大学",
+       "H",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2024-05-19",
+       "立命館ホリーズ",
+       "H",
+       1,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-06-22",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-06-23",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2024-07-06",
+       "LIEBE栃木",
+       "N",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-07-20",
+       "ALDER飯能",
+       "N",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2024-10-13",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-01",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-14",
+       "立命館ホリーズ",
+       "N",
+       0,
+       8,
+       true,
+       0
+      ],
+      [
+       "2024-12-15",
+       "福井工業大学",
+       "N",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-05",
+       "立命館ホリーズ",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-20",
+       "立命館ホリーズ",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-10-18",
+       "福井工業大学",
+       "H",
+       5,
+       5,
+       true,
+       0
+      ],
+      [
+       "2025-10-25",
+       "ALDER飯能",
+       "A",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-11-16",
+       "LIEBE栃木",
+       "H",
+       4,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "1362"
+    },
     {
      "name": "渡辺 晃大",
      "number": "11",
@@ -216617,9 +219535,9 @@
       "2025",
       "2026"
      ],
-     "apps": 49,
-     "starts": 48,
-     "goals": 39,
+     "apps": 55,
+     "starts": 54,
+     "goals": 48,
      "first": "2022-04-23",
      "last": "2026-12-19",
      "numbers": {
@@ -217027,6 +219945,15 @@
        0
       ],
       [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
        "2026-05-09",
        "LIEBE栃木",
        "H",
@@ -217034,6 +219961,24 @@
        4,
        true,
        0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       3
       ],
       [
        "2026-10-18",
@@ -217054,473 +219999,13 @@
        2
       ],
       [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       2
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       2
-      ]
-     ],
-     "now": true,
-     "pid": "344"
-    },
-    {
-     "name": "山内 大輝",
-     "number": "1",
-     "position": "GK",
-     "seasons": [
-      "2022",
-      "2023",
-      "2024",
-      "2025",
-      "2026"
-     ],
-     "apps": 49,
-     "starts": 45,
-     "goals": 0,
-     "first": "2022-04-23",
-     "last": "2026-12-19",
-     "numbers": {
-      "2022": "15",
-      "2023": "1",
-      "2024": "1",
-      "2025": "1",
-      "2026": "1"
-     },
-     "log": [
-      [
-       "2022-04-23",
-       "Selrio島根",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-05-21",
-       "小矢部RED OX",
-       "N",
-       6,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-06-25",
-       "BlueSticks SHIGA",
-       "H",
-       3,
-       2,
-       false,
-       0
-      ],
-      [
-       "2022-07-09",
-       "東京農業大学",
-       "A",
-       3,
-       1,
-       true,
-       0
-      ],
-      [
-       "2022-09-10",
-       "フリークス東京",
-       "N",
-       10,
-       1,
-       false,
-       0
-      ],
-      [
-       "2022-12-11",
-       "BlueSticks SHIGA",
-       "N",
-       3,
-       3,
-       false,
-       0
-      ],
-      [
-       "2023-04-22",
-       "法政大学",
-       "A",
-       11,
-       0,
-       true,
-       0
-      ],
-      [
-       "2023-05-13",
-       "駿河台大学",
-       "H",
-       3,
-       0,
-       true,
-       0
-      ],
-      [
-       "2023-05-14",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-05-27",
-       "フリークス東京",
-       "N",
-       5,
-       3,
-       true,
-       0
-      ],
-      [
-       "2023-05-28",
-       "Selrio島根",
-       "A",
-       0,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-06-24",
-       "小矢部RED OX",
-       "N",
-       3,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-09-02",
-       "東京農業大学",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-09-09",
-       "小矢部RED OX",
-       "N",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2023-09-10",
-       "BlueSticks SHIGA",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2024-05-18",
-       "福井工業大学",
-       "H",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2024-05-19",
-       "立命館ホリーズ",
-       "H",
-       1,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-06-22",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-06-23",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2024-07-06",
-       "LIEBE栃木",
-       "N",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-07-20",
-       "ALDER飯能",
-       "N",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2024-10-13",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-01",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-14",
-       "立命館ホリーズ",
-       "N",
-       0,
-       8,
-       true,
-       0
-      ],
-      [
-       "2024-12-15",
-       "福井工業大学",
-       "N",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       6,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       true,
-       0
-      ],
-      [
-       "2025-07-05",
-       "立命館ホリーズ",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-20",
-       "立命館ホリーズ",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-10-18",
-       "福井工業大学",
-       "H",
-       5,
-       5,
-       true,
-       0
-      ],
-      [
-       "2025-10-25",
-       "ALDER飯能",
-       "A",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
-       "LIEBE栃木",
-       "H",
-       4,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
        "2026-12-12",
        "BlueSticks SHIGA",
        "N",
        2,
        0,
        true,
-       0
+       2
       ],
       [
        "2026-12-19",
@@ -217529,7 +220014,7 @@
        8,
        1,
        true,
-       0
+       2
       ],
       [
        "2026-12-19",
@@ -217538,11 +220023,29 @@
        8,
        1,
        true,
-       0
+       2
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
       ]
      ],
-     "now": true,
-     "pid": "1362"
+     "now": null,
+     "pid": "344"
     },
     {
      "name": "渡辺 龍生",
@@ -217555,7 +220058,7 @@
       "2025",
       "2026"
      ],
-     "apps": 45,
+     "apps": 52,
      "starts": 12,
      "goals": 4,
      "first": "2022-04-23",
@@ -217920,6 +220423,24 @@
        0
       ],
       [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
        "2026-05-10",
        "アルカディア奈良",
        "H",
@@ -217938,11 +220459,38 @@
        0
       ],
       [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
        "2026-05-31",
        "Selrio島根",
        "A",
        3,
        5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
        false,
        0
       ],
@@ -217972,9 +220520,27 @@
        1,
        false,
        0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "1057"
     },
     {
@@ -217988,8 +220554,8 @@
       "2025",
       "2026"
      ],
-     "apps": 41,
-     "starts": 33,
+     "apps": 47,
+     "starts": 38,
      "goals": 9,
      "first": "2022-04-23",
      "last": "2026-12-19",
@@ -218326,6 +220892,24 @@
        0
       ],
       [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
        "2026-05-09",
        "LIEBE栃木",
        "H",
@@ -218340,6 +220924,24 @@
        "H",
        2,
        6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
        true,
        0
       ],
@@ -218369,10 +220971,854 @@
        1,
        true,
        0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "336"
+    },
+    {
+     "name": "佐伯 郁海",
+     "number": "9",
+     "position": "MF",
+     "seasons": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "apps": 44,
+     "starts": 43,
+     "goals": 27,
+     "first": "2024-05-18",
+     "last": "2026-12-19",
+     "numbers": {
+      "2024": "9",
+      "2025": "9",
+      "2026": "9"
+     },
+     "log": [
+      [
+       "2024-05-18",
+       "福井工業大学",
+       "H",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2024-05-19",
+       "立命館ホリーズ",
+       "H",
+       1,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-06-22",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-06-23",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2024-07-06",
+       "LIEBE栃木",
+       "N",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-07-20",
+       "ALDER飯能",
+       "N",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2024-10-13",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-01",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-14",
+       "立命館ホリーズ",
+       "N",
+       0,
+       8,
+       true,
+       0
+      ],
+      [
+       "2024-12-15",
+       "福井工業大学",
+       "N",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-05",
+       "立命館ホリーズ",
+       "H",
+       2,
+       4,
+       false,
+       1
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       1
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       1
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       true,
+       1
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       true,
+       1
+      ],
+      [
+       "2025-09-20",
+       "立命館ホリーズ",
+       "A",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       1
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-10-18",
+       "福井工業大学",
+       "H",
+       5,
+       5,
+       true,
+       2
+      ],
+      [
+       "2025-10-25",
+       "ALDER飯能",
+       "A",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-11-16",
+       "LIEBE栃木",
+       "H",
+       4,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       1
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       1
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       2
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       2
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       1
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       1
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       2
+      ]
+     ],
+     "now": null,
+     "pid": "453"
+    },
+    {
+     "name": "渡辺 恵大",
+     "number": "26",
+     "position": "FB",
+     "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "apps": 42,
+     "starts": 33,
+     "goals": 11,
+     "first": "2022-04-23",
+     "last": "2026-12-19",
+     "numbers": {
+      "2022": "26",
+      "2023": "26",
+      "2024": "26",
+      "2025": "26",
+      "2026": "26"
+     },
+     "log": [
+      [
+       "2022-04-23",
+       "Selrio島根",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-04-24",
+       "法政大学",
+       "N",
+       9,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-05-21",
+       "小矢部RED OX",
+       "N",
+       6,
+       2,
+       true,
+       1
+      ],
+      [
+       "2022-05-22",
+       "表示灯フラーテルホッケーチーム",
+       "N",
+       3,
+       1,
+       true,
+       2
+      ],
+      [
+       "2022-06-25",
+       "BlueSticks SHIGA",
+       "H",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-06-26",
+       "福井工業大学",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2022-07-09",
+       "東京農業大学",
+       "A",
+       3,
+       1,
+       true,
+       0
+      ],
+      [
+       "2022-09-10",
+       "フリークス東京",
+       "N",
+       10,
+       1,
+       true,
+       0
+      ],
+      [
+       "2022-11-27",
+       "表示灯フラーテルホッケーチーム",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2022-12-11",
+       "BlueSticks SHIGA",
+       "N",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2023-04-22",
+       "法政大学",
+       "A",
+       11,
+       0,
+       true,
+       1
+      ],
+      [
+       "2023-05-13",
+       "駿河台大学",
+       "H",
+       3,
+       0,
+       true,
+       0
+      ],
+      [
+       "2023-05-14",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-05-27",
+       "フリークス東京",
+       "N",
+       5,
+       3,
+       true,
+       0
+      ],
+      [
+       "2023-05-28",
+       "Selrio島根",
+       "A",
+       0,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-06-24",
+       "小矢部RED OX",
+       "N",
+       3,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-09-02",
+       "東京農業大学",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2023-09-09",
+       "小矢部RED OX",
+       "N",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2023-09-10",
+       "BlueSticks SHIGA",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2024-05-18",
+       "福井工業大学",
+       "H",
+       2,
+       0,
+       true,
+       1
+      ],
+      [
+       "2024-05-19",
+       "立命館ホリーズ",
+       "H",
+       1,
+       1,
+       true,
+       1
+      ],
+      [
+       "2024-06-22",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       3,
+       true,
+       1
+      ],
+      [
+       "2024-06-23",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2024-07-06",
+       "LIEBE栃木",
+       "N",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-07-20",
+       "ALDER飯能",
+       "N",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2024-12-01",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-05",
+       "立命館ホリーズ",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       2
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-11-16",
+       "LIEBE栃木",
+       "H",
+       4,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "1056"
     },
     {
      "name": "松山 隼也",
@@ -218748,378 +222194,8 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "353"
-    },
-    {
-     "name": "渡辺 恵大",
-     "number": "26",
-     "position": "FB",
-     "seasons": [
-      "2022",
-      "2023",
-      "2024",
-      "2025",
-      "2026"
-     ],
-     "apps": 38,
-     "starts": 33,
-     "goals": 11,
-     "first": "2022-04-23",
-     "last": "2026-12-19",
-     "numbers": {
-      "2022": "26",
-      "2023": "26",
-      "2024": "26",
-      "2025": "26",
-      "2026": "26"
-     },
-     "log": [
-      [
-       "2022-04-23",
-       "Selrio島根",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-04-24",
-       "法政大学",
-       "N",
-       9,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-05-21",
-       "小矢部RED OX",
-       "N",
-       6,
-       2,
-       true,
-       1
-      ],
-      [
-       "2022-05-22",
-       "表示灯フラーテルホッケーチーム",
-       "N",
-       3,
-       1,
-       true,
-       2
-      ],
-      [
-       "2022-06-25",
-       "BlueSticks SHIGA",
-       "H",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-06-26",
-       "福井工業大学",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2022-07-09",
-       "東京農業大学",
-       "A",
-       3,
-       1,
-       true,
-       0
-      ],
-      [
-       "2022-09-10",
-       "フリークス東京",
-       "N",
-       10,
-       1,
-       true,
-       0
-      ],
-      [
-       "2022-11-27",
-       "表示灯フラーテルホッケーチーム",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2022-12-11",
-       "BlueSticks SHIGA",
-       "N",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2023-04-22",
-       "法政大学",
-       "A",
-       11,
-       0,
-       true,
-       1
-      ],
-      [
-       "2023-05-13",
-       "駿河台大学",
-       "H",
-       3,
-       0,
-       true,
-       0
-      ],
-      [
-       "2023-05-14",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-05-27",
-       "フリークス東京",
-       "N",
-       5,
-       3,
-       true,
-       0
-      ],
-      [
-       "2023-05-28",
-       "Selrio島根",
-       "A",
-       0,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-06-24",
-       "小矢部RED OX",
-       "N",
-       3,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-09-02",
-       "東京農業大学",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-09-09",
-       "小矢部RED OX",
-       "N",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2023-09-10",
-       "BlueSticks SHIGA",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2024-05-18",
-       "福井工業大学",
-       "H",
-       2,
-       0,
-       true,
-       1
-      ],
-      [
-       "2024-05-19",
-       "立命館ホリーズ",
-       "H",
-       1,
-       1,
-       true,
-       1
-      ],
-      [
-       "2024-06-22",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       3,
-       true,
-       1
-      ],
-      [
-       "2024-06-23",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       2,
-       2,
-       true,
-       1
-      ],
-      [
-       "2024-07-06",
-       "LIEBE栃木",
-       "N",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-07-20",
-       "ALDER飯能",
-       "N",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2024-12-01",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       6,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       true,
-       1
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       true,
-       0
-      ],
-      [
-       "2025-07-05",
-       "立命館ホリーズ",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       true,
-       2
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
-       "LIEBE栃木",
-       "H",
-       4,
-       2,
-       false,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "1056"
     },
     {
      "name": "舘 亮佑",
@@ -219132,8 +222208,8 @@
       "2025",
       "2026"
      ],
-     "apps": 37,
-     "starts": 37,
+     "apps": 38,
+     "starts": 38,
      "goals": 3,
      "first": "2022-04-23",
      "last": "2026-12-12",
@@ -219477,117 +222553,101 @@
        0,
        true,
        0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "350"
     },
     {
-     "name": "佐伯 郁海",
-     "number": "9",
-     "position": "MF",
+     "name": "爲國 龍次",
+     "number": "5",
+     "position": "FW",
      "seasons": [
+      "2023",
       "2024",
       "2025",
       "2026"
      ],
-     "apps": 34,
-     "starts": 33,
-     "goals": 19,
-     "first": "2024-05-18",
+     "apps": 36,
+     "starts": 27,
+     "goals": 7,
+     "first": "2023-04-22",
      "last": "2026-12-19",
      "numbers": {
-      "2024": "9",
-      "2025": "9",
-      "2026": "9"
+      "2023": "5",
+      "2024": "5",
+      "2025": "5",
+      "2026": "5"
      },
      "log": [
       [
-       "2024-05-18",
-       "福井工業大学",
+       "2023-04-22",
+       "法政大学",
+       "A",
+       11,
+       0,
+       false,
+       1
+      ],
+      [
+       "2023-05-13",
+       "駿河台大学",
        "H",
-       2,
+       3,
        0,
        true,
        0
       ],
       [
-       "2024-05-19",
-       "立命館ホリーズ",
-       "H",
-       1,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-06-22",
+       "2023-05-14",
        "BlueSticks SHIGA",
        "H",
        1,
-       3,
+       1,
        true,
        0
       ],
       [
-       "2024-06-23",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
+       "2023-06-24",
+       "小矢部RED OX",
+       "N",
+       3,
+       1,
+       false,
+       1
+      ],
+      [
+       "2023-09-02",
+       "東京農業大学",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2023-09-09",
+       "小矢部RED OX",
+       "N",
        2,
        2,
        true,
        1
       ],
       [
-       "2024-07-06",
-       "LIEBE栃木",
-       "N",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-07-20",
-       "ALDER飯能",
+       "2023-09-10",
+       "BlueSticks SHIGA",
        "N",
        3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2024-10-13",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-01",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-14",
-       "立命館ホリーズ",
-       "N",
-       0,
-       8,
-       true,
-       0
-      ],
-      [
-       "2024-12-15",
-       "福井工業大学",
-       "N",
-       2,
        2,
        true,
        0
@@ -219608,7 +222668,7 @@
        2,
        2,
        true,
-       1
+       0
       ],
       [
        "2025-06-29",
@@ -219625,8 +222685,8 @@
        "H",
        2,
        4,
-       false,
-       1
+       true,
+       0
       ],
       [
        "2025-07-20",
@@ -219635,7 +222695,7 @@
        4,
        1,
        true,
-       1
+       0
       ],
       [
        "2025-07-27",
@@ -219662,7 +222722,7 @@
        2,
        4,
        true,
-       1
+       0
       ],
       [
        "2025-09-20",
@@ -219671,7 +222731,7 @@
        2,
        2,
        true,
-       1
+       0
       ],
       [
        "2025-09-21",
@@ -219680,7 +222740,290 @@
        2,
        3,
        true,
+       0
+      ],
+      [
+       "2025-10-18",
+       "福井工業大学",
+       "H",
+       5,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
        1
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "300"
+    },
+    {
+     "name": "古川 海人",
+     "number": "17",
+     "position": "FB",
+     "seasons": [
+      "2025",
+      "2026"
+     ],
+     "apps": 34,
+     "starts": 34,
+     "goals": 4,
+     "first": "2025-05-10",
+     "last": "2026-12-19",
+     "numbers": {
+      "2025": "17",
+      "2026": "17"
+     },
+     "log": [
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-05",
+       "立命館ホリーズ",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-20",
+       "立命館ホリーズ",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       0
       ],
       [
        "2025-09-28",
@@ -219698,7 +223041,7 @@
        5,
        5,
        true,
-       2
+       0
       ],
       [
        "2025-10-25",
@@ -219725,7 +223068,25 @@
        2,
        3,
        true,
-       1
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
       ],
       [
        "2026-05-09",
@@ -219743,7 +223104,25 @@
        2,
        6,
        true,
-       2
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
       ],
       [
        "2026-05-24",
@@ -219764,13 +223143,40 @@
        0
       ],
       [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
        "2026-05-31",
        "Selrio島根",
        "A",
        3,
        5,
        true,
-       1
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
       ],
       [
        "2026-10-18",
@@ -219791,13 +223197,13 @@
        0
       ],
       [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
        true,
-       2
+       0
       ],
       [
        "2026-12-19",
@@ -219806,11 +223212,366 @@
        8,
        1,
        true,
-       2
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       1
       ]
      ],
-     "now": true,
-     "pid": "453"
+     "now": null,
+     "pid": "927"
+    },
+    {
+     "name": "齊藤 容",
+     "number": "16",
+     "position": "FB",
+     "seasons": [
+      "2025",
+      "2026"
+     ],
+     "apps": 34,
+     "starts": 34,
+     "goals": 4,
+     "first": "2025-05-10",
+     "last": "2026-12-19",
+     "numbers": {
+      "2025": "16",
+      "2026": "16"
+     },
+     "log": [
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-05",
+       "立命館ホリーズ",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-20",
+       "立命館ホリーズ",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-10-18",
+       "福井工業大学",
+       "H",
+       5,
+       5,
+       true,
+       1
+      ],
+      [
+       "2025-10-25",
+       "ALDER飯能",
+       "A",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-11-16",
+       "LIEBE栃木",
+       "H",
+       4,
+       2,
+       true,
+       1
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       1
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       1
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "924"
     },
     {
      "name": "三谷 元騎",
@@ -220123,8 +223884,311 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "343"
+    },
+    {
+     "name": "前田 陽太",
+     "number": "25",
+     "position": "MF",
+     "seasons": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "apps": 31,
+     "starts": 19,
+     "goals": 0,
+     "first": "2024-05-18",
+     "last": "2026-10-18",
+     "numbers": {
+      "2024": "37",
+      "2025": "25",
+      "2026": "25"
+     },
+     "log": [
+      [
+       "2024-05-18",
+       "福井工業大学",
+       "H",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2024-05-19",
+       "立命館ホリーズ",
+       "H",
+       1,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-06-22",
+       "BlueSticks SHIGA",
+       "H",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-06-23",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2024-07-06",
+       "LIEBE栃木",
+       "N",
+       1,
+       3,
+       true,
+       0
+      ],
+      [
+       "2024-07-20",
+       "ALDER飯能",
+       "N",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2024-10-13",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-01",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2024-12-14",
+       "立命館ホリーズ",
+       "N",
+       0,
+       8,
+       true,
+       0
+      ],
+      [
+       "2024-12-15",
+       "福井工業大学",
+       "N",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-06-28",
+       "Selrio島根",
+       "H",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-06-29",
+       "ALDER飯能",
+       "H",
+       0,
+       0,
+       true,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       true,
+       0
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       true,
+       0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       true,
+       0
+      ],
+      [
+       "2025-11-16",
+       "LIEBE栃木",
+       "H",
+       4,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "444"
     },
     {
      "name": "渡邉 廉也",
@@ -220428,32 +224492,29 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1377",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Watanabe Renya"
+     "now": null,
+     "pid": "1377"
     },
     {
-     "name": "爲國 龍次",
-     "number": "5",
-     "position": "FW",
+     "name": "吉田 登以",
+     "number": "27",
+     "position": "MF",
      "seasons": [
       "2023",
       "2024",
       "2025",
       "2026"
      ],
-     "apps": 27,
-     "starts": 21,
-     "goals": 6,
+     "apps": 28,
+     "starts": 12,
+     "goals": 1,
      "first": "2023-04-22",
      "last": "2026-12-19",
      "numbers": {
-      "2023": "5",
-      "2024": "5",
-      "2025": "5",
-      "2026": "5"
+      "2023": "29",
+      "2024": "29",
+      "2025": "27",
+      "2026": "27"
      },
      "log": [
       [
@@ -220463,7 +224524,7 @@
        11,
        0,
        false,
-       1
+       0
       ],
       [
        "2023-05-13",
@@ -220471,7 +224532,7 @@
        "H",
        3,
        0,
-       true,
+       false,
        0
       ],
       [
@@ -220480,7 +224541,7 @@
        "H",
        1,
        1,
-       true,
+       false,
        0
       ],
       [
@@ -220489,8 +224550,8 @@
        "N",
        3,
        1,
-       false,
-       1
+       true,
+       0
       ],
       [
        "2023-09-02",
@@ -220502,15 +224563,6 @@
        0
       ],
       [
-       "2023-09-09",
-       "小矢部RED OX",
-       "N",
-       2,
-       2,
-       true,
-       1
-      ],
-      [
        "2023-09-10",
        "BlueSticks SHIGA",
        "N",
@@ -220520,11 +224572,56 @@
        0
       ],
       [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
+       "2024-05-18",
+       "福井工業大学",
+       "H",
+       2,
        0,
-       6,
+       false,
+       0
+      ],
+      [
+       "2024-05-19",
+       "立命館ホリーズ",
+       "H",
+       1,
+       1,
+       false,
+       0
+      ],
+      [
+       "2024-07-06",
+       "LIEBE栃木",
+       "N",
+       1,
+       3,
+       false,
+       0
+      ],
+      [
+       "2024-07-20",
+       "ALDER飯能",
+       "N",
+       3,
+       4,
+       false,
+       0
+      ],
+      [
+       "2024-10-13",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       4,
+       1,
+       false,
+       1
+      ],
+      [
+       "2024-12-01",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       2,
+       1,
        true,
        0
       ],
@@ -220534,7 +224631,7 @@
        "H",
        2,
        2,
-       true,
+       false,
        0
       ],
       [
@@ -220543,7 +224640,7 @@
        "H",
        0,
        0,
-       true,
+       false,
        0
       ],
       [
@@ -220565,24 +224662,6 @@
        0
       ],
       [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       1
-      ],
-      [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       true,
-       1
-      ],
-      [
        "2025-09-15",
        "LIEBE栃木",
        "H",
@@ -220592,30 +224671,12 @@
        0
       ],
       [
-       "2025-09-20",
-       "立命館ホリーズ",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
+       "2025-11-16",
+       "LIEBE栃木",
        "H",
+       4,
        2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-10-18",
-       "福井工業大学",
-       "H",
-       5,
-       5,
-       true,
+       false,
        0
       ],
       [
@@ -220628,48 +224689,12 @@
        0
       ],
       [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
+       "2026-04-25",
+       "立命館ホリーズ",
        "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
        2,
-       1,
-       true,
-       1
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
        3,
-       5,
-       true,
+       false,
        0
       ],
       [
@@ -220678,6 +224703,33 @@
        "N",
        3,
        2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
        true,
        0
       ],
@@ -220687,7 +224739,7 @@
        "H",
        8,
        1,
-       false,
+       true,
        0
       ],
       [
@@ -220696,12 +224748,30 @@
        "H",
        8,
        1,
-       false,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
        0
       ]
      ],
-     "now": true,
-     "pid": "300"
+     "now": null,
+     "pid": "2295"
     },
     {
      "name": "石田 彪馬",
@@ -220960,260 +225030,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "858",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Ishida Hyouma"
-    },
-    {
-     "name": "前田 陽太",
-     "number": "25",
-     "position": "MF",
-     "seasons": [
-      "2024",
-      "2025",
-      "2026"
-     ],
-     "apps": 25,
-     "starts": 19,
-     "goals": 0,
-     "first": "2024-05-18",
-     "last": "2026-10-18",
-     "numbers": {
-      "2024": "37",
-      "2025": "25",
-      "2026": "25"
-     },
-     "log": [
-      [
-       "2024-05-18",
-       "福井工業大学",
-       "H",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2024-05-19",
-       "立命館ホリーズ",
-       "H",
-       1,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-06-22",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-06-23",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2024-07-06",
-       "LIEBE栃木",
-       "N",
-       1,
-       3,
-       true,
-       0
-      ],
-      [
-       "2024-07-20",
-       "ALDER飯能",
-       "N",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2024-10-13",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-01",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2024-12-14",
-       "立命館ホリーズ",
-       "N",
-       0,
-       8,
-       true,
-       0
-      ],
-      [
-       "2024-12-15",
-       "福井工業大学",
-       "N",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       true,
-       0
-      ],
-      [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
-       "LIEBE栃木",
-       "H",
-       4,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "444"
+     "now": null,
+     "pid": "858"
     },
     {
      "name": "花山 晶太",
@@ -221450,487 +225268,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "5121",
-     "now_team": "GIFU ASAHI BLUE DEVILS",
-     "now_checked": "2026-12-25",
-     "reading": "Hanayama Shota"
-    },
-    {
-     "name": "齊藤 容",
-     "number": "16",
-     "position": "FB",
-     "seasons": [
-      "2025",
-      "2026"
-     ],
-     "apps": 24,
-     "starts": 24,
-     "goals": 3,
-     "first": "2025-05-10",
-     "last": "2026-12-19",
-     "numbers": {
-      "2025": "16",
-      "2026": "16"
-     },
-     "log": [
-      [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       6,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       true,
-       0
-      ],
-      [
-       "2025-07-05",
-       "立命館ホリーズ",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-20",
-       "立命館ホリーズ",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-10-18",
-       "福井工業大学",
-       "H",
-       5,
-       5,
-       true,
-       1
-      ],
-      [
-       "2025-10-25",
-       "ALDER飯能",
-       "A",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
-       "LIEBE栃木",
-       "H",
-       4,
-       2,
-       true,
-       1
-      ],
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       1
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "924"
-    },
-    {
-     "name": "古川 海人",
-     "number": "17",
-     "position": "FB",
-     "seasons": [
-      "2025",
-      "2026"
-     ],
-     "apps": 24,
-     "starts": 24,
-     "goals": 2,
-     "first": "2025-05-10",
-     "last": "2026-12-19",
-     "numbers": {
-      "2025": "17",
-      "2026": "17"
-     },
-     "log": [
-      [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       6,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       true,
-       0
-      ],
-      [
-       "2025-07-05",
-       "立命館ホリーズ",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
-       2,
-       4,
-       true,
-       0
-      ],
-      [
-       "2025-09-20",
-       "立命館ホリーズ",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-10-18",
-       "福井工業大学",
-       "H",
-       5,
-       5,
-       true,
-       0
-      ],
-      [
-       "2025-10-25",
-       "ALDER飯能",
-       "A",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
-       "LIEBE栃木",
-       "H",
-       4,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       1
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       1
-      ]
-     ],
-     "now": true,
-     "pid": "927"
+     "now": null,
+     "pid": "5121"
     },
     {
      "name": "和田 吉広",
@@ -222160,139 +225499,233 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "357",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Wada Yoshihiro"
+     "now": null,
+     "pid": "357"
     },
     {
-     "name": "吉田 登以",
-     "number": "27",
-     "position": "MF",
+     "name": "戸田 大貴",
+     "number": "19",
+     "position": "FW",
      "seasons": [
-      "2023",
-      "2024",
-      "2025",
       "2026"
      ],
-     "apps": 23,
-     "starts": 9,
-     "goals": 1,
-     "first": "2023-04-22",
+     "apps": 20,
+     "starts": 4,
+     "goals": 10,
+     "first": "2026-04-25",
      "last": "2026-12-19",
      "numbers": {
-      "2023": "29",
-      "2024": "29",
-      "2025": "27",
-      "2026": "27"
+      "2026": "19"
      },
      "log": [
       [
-       "2023-04-22",
-       "法政大学",
-       "A",
-       11,
-       0,
-       false,
-       0
-      ],
-      [
-       "2023-05-13",
-       "駿河台大学",
-       "H",
-       3,
-       0,
-       false,
-       0
-      ],
-      [
-       "2023-05-14",
-       "BlueSticks SHIGA",
-       "H",
-       1,
-       1,
-       false,
-       0
-      ],
-      [
-       "2023-06-24",
-       "小矢部RED OX",
-       "N",
-       3,
-       1,
-       true,
-       0
-      ],
-      [
-       "2023-09-02",
-       "東京農業大学",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2023-09-10",
-       "BlueSticks SHIGA",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2024-05-18",
-       "福井工業大学",
-       "H",
-       2,
-       0,
-       false,
-       0
-      ],
-      [
-       "2024-05-19",
+       "2026-04-25",
        "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
        "H",
        1,
-       1,
-       false,
-       0
-      ],
-      [
-       "2024-07-06",
-       "LIEBE栃木",
-       "N",
-       1,
-       3,
-       false,
-       0
-      ],
-      [
-       "2024-07-20",
-       "ALDER飯能",
-       "N",
-       3,
        4,
        false,
+       1
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       1
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
        0
       ],
       [
-       "2024-10-13",
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       1
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       1
+      ],
+      [
+       "2026-10-18",
        "山梨学院OCTOBER EAGLES",
        "N",
-       4,
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
        1,
        false,
        1
       ],
       [
-       "2024-12-01",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       2,
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
        1,
+       false,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ]
+     ],
+     "now": null,
+     "pid": "8190"
+    },
+    {
+     "name": "若槻 翔馬",
+     "number": "14",
+     "position": "FW",
+     "seasons": [
+      "2025",
+      "2026"
+     ],
+     "apps": 20,
+     "starts": 4,
+     "goals": 3,
+     "first": "2025-05-10",
+     "last": "2026-12-19",
+     "numbers": {
+      "2025": "14",
+      "2026": "14"
+     },
+     "log": [
+      [
+       "2025-05-10",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       6,
        true,
        0
       ],
@@ -222320,8 +225753,8 @@
        "H",
        2,
        4,
-       true,
-       0
+       false,
+       1
       ],
       [
        "2025-07-20",
@@ -222329,7 +225762,25 @@
        "A",
        4,
        1,
-       true,
+       false,
+       0
+      ],
+      [
+       "2025-07-27",
+       "BlueSticks SHIGA",
+       "A",
+       3,
+       3,
+       false,
+       0
+      ],
+      [
+       "2025-09-14",
+       "GIFU ASAHI BLUE DEVILS",
+       "H",
+       3,
+       4,
+       false,
        0
       ],
       [
@@ -222338,8 +225789,53 @@
        "H",
        2,
        4,
+       false,
+       0
+      ],
+      [
+       "2025-09-20",
+       "立命館ホリーズ",
+       "A",
+       2,
+       2,
        true,
        0
+      ],
+      [
+       "2025-09-21",
+       "福井工業大学",
+       "H",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       true,
+       1
+      ],
+      [
+       "2025-10-18",
+       "福井工業大学",
+       "H",
+       5,
+       5,
+       false,
+       0
+      ],
+      [
+       "2025-10-25",
+       "ALDER飯能",
+       "A",
+       2,
+       1,
+       true,
+       1
       ],
       [
        "2025-11-16",
@@ -222360,12 +225856,203 @@
        0
       ],
       [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "926"
+    },
+    {
+     "name": "山中 惇生",
+     "number": "20",
+     "position": "MF",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 20,
+     "starts": 18,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "20"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
        "2026-10-18",
        "山梨学院OCTOBER EAGLES",
        "N",
        3,
        2,
-       false,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
        0
       ],
       [
@@ -222394,10 +226081,228 @@
        1,
        true,
        0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
       ]
      ],
-     "now": true,
-     "pid": "2295"
+     "now": null,
+     "pid": "2294"
+    },
+    {
+     "name": "野村 将汰",
+     "number": "4",
+     "position": "MF",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 20,
+     "starts": 14,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "4"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "1475"
     },
     {
      "name": "青山 将也",
@@ -222600,11 +226505,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "290",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Aoyama Masanari"
+     "now": null,
+     "pid": "290"
     },
     {
      "name": "野村 行",
@@ -222798,66 +226700,27 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "341",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Nomura Ko"
+     "now": null,
+     "pid": "341"
     },
     {
-     "name": "若槻 翔馬",
-     "number": "14",
-     "position": "FW",
+     "name": "髙島 一将",
+     "number": "21",
+     "position": "MF",
      "seasons": [
       "2025",
       "2026"
      ],
-     "apps": 17,
-     "starts": 4,
-     "goals": 3,
-     "first": "2025-05-10",
+     "apps": 19,
+     "starts": 3,
+     "goals": 0,
+     "first": "2025-07-20",
      "last": "2026-12-19",
      "numbers": {
-      "2025": "14",
-      "2026": "14"
+      "2025": "21",
+      "2026": "21"
      },
      "log": [
-      [
-       "2025-05-10",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       6,
-       true,
-       0
-      ],
-      [
-       "2025-06-28",
-       "Selrio島根",
-       "H",
-       2,
-       2,
-       false,
-       0
-      ],
-      [
-       "2025-06-29",
-       "ALDER飯能",
-       "H",
-       0,
-       0,
-       false,
-       0
-      ],
-      [
-       "2025-07-05",
-       "立命館ホリーズ",
-       "H",
-       2,
-       4,
-       false,
-       1
-      ],
       [
        "2025-07-20",
        "BlueSticks SHIGA",
@@ -222877,57 +226740,12 @@
        0
       ],
       [
-       "2025-09-14",
-       "GIFU ASAHI BLUE DEVILS",
-       "H",
-       3,
-       4,
-       false,
-       0
-      ],
-      [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
-       2,
-       4,
-       false,
-       0
-      ],
-      [
-       "2025-09-20",
-       "立命館ホリーズ",
-       "A",
-       2,
-       2,
-       true,
-       0
-      ],
-      [
-       "2025-09-21",
-       "福井工業大学",
-       "H",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
-       true,
-       1
-      ],
-      [
        "2025-10-18",
        "福井工業大学",
        "H",
        5,
        5,
-       false,
+       true,
        0
       ],
       [
@@ -222937,7 +226755,7 @@
        2,
        1,
        true,
-       1
+       0
       ],
       [
        "2025-11-16",
@@ -222945,6 +226763,15 @@
        "H",
        4,
        2,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
        false,
        0
       ],
@@ -222954,6 +226781,96 @@
        "A",
        2,
        3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
        false,
        0
       ],
@@ -222976,8 +226893,744 @@
        0
       ]
      ],
-     "now": true,
-     "pid": "926"
+     "now": null,
+     "pid": "7999"
+    },
+    {
+     "name": "山田 星碧",
+     "number": "13",
+     "position": "FW",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 18,
+     "starts": 14,
+     "goals": 4,
+     "first": "2026-04-25",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "13"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       1
+      ]
+     ],
+     "now": null,
+     "pid": "8015"
+    },
+    {
+     "name": "中西 和輝",
+     "number": "31",
+     "position": "FB",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 18,
+     "starts": 12,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "31"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "8189"
+    },
+    {
+     "name": "藤井 陽月",
+     "number": "12",
+     "position": "FW",
+     "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "apps": 18,
+     "starts": 0,
+     "goals": 0,
+     "first": "2022-04-23",
+     "last": "2026-12-19",
+     "numbers": {
+      "2022": "30",
+      "2023": "12",
+      "2024": "12",
+      "2025": "12",
+      "2026": "12"
+     },
+     "log": [
+      [
+       "2022-04-24",
+       "法政大学",
+       "N",
+       9,
+       2,
+       false,
+       0
+      ],
+      [
+       "2022-05-22",
+       "表示灯フラーテルホッケーチーム",
+       "N",
+       3,
+       1,
+       false,
+       0
+      ],
+      [
+       "2022-09-10",
+       "フリークス東京",
+       "N",
+       10,
+       1,
+       false,
+       0
+      ],
+      [
+       "2023-04-22",
+       "法政大学",
+       "A",
+       11,
+       0,
+       false,
+       0
+      ],
+      [
+       "2023-05-13",
+       "駿河台大学",
+       "H",
+       3,
+       0,
+       false,
+       0
+      ],
+      [
+       "2023-05-27",
+       "フリークス東京",
+       "N",
+       5,
+       3,
+       false,
+       0
+      ],
+      [
+       "2023-05-28",
+       "Selrio島根",
+       "A",
+       0,
+       1,
+       false,
+       0
+      ],
+      [
+       "2024-12-14",
+       "立命館ホリーズ",
+       "N",
+       0,
+       8,
+       false,
+       0
+      ],
+      [
+       "2024-12-15",
+       "福井工業大学",
+       "N",
+       2,
+       2,
+       false,
+       0
+      ],
+      [
+       "2025-07-20",
+       "BlueSticks SHIGA",
+       "A",
+       4,
+       1,
+       false,
+       0
+      ],
+      [
+       "2025-09-15",
+       "LIEBE栃木",
+       "H",
+       2,
+       4,
+       false,
+       0
+      ],
+      [
+       "2025-09-28",
+       "Selrio島根",
+       "A",
+       2,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "1364"
+    },
+    {
+     "name": "野村 健大郎",
+     "number": "2",
+     "position": "FB",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 18,
+     "starts": 16,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "2"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "5133"
     },
     {
      "name": "吉田 光志",
@@ -223133,138 +227786,40 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "2475"
     },
     {
-     "name": "藤井 陽月",
-     "number": "12",
+     "name": "佐伯 昂大",
+     "number": "23",
      "position": "FW",
      "seasons": [
-      "2022",
-      "2023",
-      "2024",
-      "2025",
       "2026"
      ],
-     "apps": 15,
-     "starts": 0,
-     "goals": 0,
-     "first": "2022-04-23",
+     "apps": 12,
+     "starts": 8,
+     "goals": 6,
+     "first": "2026-05-30",
      "last": "2026-12-19",
      "numbers": {
-      "2022": "30",
-      "2023": "12",
-      "2024": "12",
-      "2025": "12",
-      "2026": "12"
+      "2026": "23"
      },
      "log": [
       [
-       "2022-04-24",
-       "法政大学",
-       "N",
-       9,
-       2,
-       false,
-       0
-      ],
-      [
-       "2022-05-22",
-       "表示灯フラーテルホッケーチーム",
-       "N",
-       3,
-       1,
-       false,
-       0
-      ],
-      [
-       "2022-09-10",
-       "フリークス東京",
-       "N",
-       10,
-       1,
-       false,
-       0
-      ],
-      [
-       "2023-04-22",
-       "法政大学",
-       "A",
-       11,
-       0,
-       false,
-       0
-      ],
-      [
-       "2023-05-13",
-       "駿河台大学",
-       "H",
-       3,
-       0,
-       false,
-       0
-      ],
-      [
-       "2023-05-27",
-       "フリークス東京",
-       "N",
-       5,
-       3,
-       false,
-       0
-      ],
-      [
-       "2023-05-28",
-       "Selrio島根",
-       "A",
-       0,
-       1,
-       false,
-       0
-      ],
-      [
-       "2024-12-14",
-       "立命館ホリーズ",
-       "N",
-       0,
-       8,
-       false,
-       0
-      ],
-      [
-       "2024-12-15",
-       "福井工業大学",
-       "N",
-       2,
-       2,
-       false,
-       0
-      ],
-      [
-       "2025-07-20",
+       "2026-05-30",
        "BlueSticks SHIGA",
-       "A",
-       4,
+       "N",
+       2,
        1,
        false,
        0
       ],
       [
-       "2025-09-15",
-       "LIEBE栃木",
-       "H",
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
        2,
-       4,
-       false,
-       0
-      ],
-      [
-       "2025-09-28",
-       "Selrio島根",
-       "A",
-       2,
-       2,
+       1,
        false,
        0
       ],
@@ -223274,7 +227829,52 @@
        "A",
        3,
        5,
+       true,
+       1
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       1
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
        false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
+       0
+      ],
+      [
+       "2026-12-12",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       0,
+       true,
        0
       ],
       [
@@ -223283,8 +227883,8 @@
        "H",
        8,
        1,
-       false,
-       0
+       true,
+       1
       ],
       [
        "2026-12-19",
@@ -223292,81 +227892,70 @@
        "H",
        8,
        1,
-       false,
-       0
+       true,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       1
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       true,
+       1
       ]
      ],
-     "now": true,
-     "pid": "1364"
+     "now": null,
+     "pid": "2293"
     },
     {
-     "name": "髙島 一将",
-     "number": "21",
-     "position": "MF",
+     "name": "戸田 貴仁",
+     "number": "29",
+     "position": "FB",
      "seasons": [
-      "2025",
       "2026"
      ],
      "apps": 12,
-     "starts": 3,
+     "starts": 0,
      "goals": 0,
-     "first": "2025-07-20",
+     "first": "2026-05-09",
      "last": "2026-12-19",
      "numbers": {
-      "2025": "21",
-      "2026": "21"
+      "2026": "29"
      },
      "log": [
       [
-       "2025-07-20",
-       "BlueSticks SHIGA",
-       "A",
-       4,
-       1,
-       false,
-       0
-      ],
-      [
-       "2025-07-27",
-       "BlueSticks SHIGA",
-       "A",
-       3,
-       3,
-       false,
-       0
-      ],
-      [
-       "2025-10-18",
-       "福井工業大学",
-       "H",
-       5,
-       5,
-       true,
-       0
-      ],
-      [
-       "2025-10-25",
-       "ALDER飯能",
-       "A",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2025-11-16",
+       "2026-05-09",
        "LIEBE栃木",
        "H",
+       1,
        4,
-       2,
-       true,
+       false,
        0
       ],
       [
-       "2026-04-25",
-       "立命館ホリーズ",
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
        "A",
-       2,
+       0,
        3,
        false,
        0
@@ -223390,6 +227979,15 @@
        0
       ],
       [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
        "2026-05-31",
        "Selrio島根",
        "A",
@@ -223399,11 +227997,29 @@
        0
       ],
       [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
        false,
        0
       ],
@@ -223426,8 +228042,136 @@
        0
       ]
      ],
-     "now": true,
-     "pid": "7999"
+     "now": null,
+     "pid": "1476"
+    },
+    {
+     "name": "谷澤 颯希",
+     "number": "33",
+     "position": "FB",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 12,
+     "starts": 2,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-10-18",
+     "numbers": {
+      "2026": "33"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       true,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "8014"
     },
     {
      "name": "和久利 裕貴",
@@ -223547,11 +228291,8 @@
        1
       ]
      ],
-     "now": false,
-     "pid": "349",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Wakuri Hirotaka"
+     "now": null,
+     "pid": "349"
     },
     {
      "name": "冨山 誉純",
@@ -223662,121 +228403,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "342",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Tomiyama Takazumi"
-    },
-    {
-     "name": "戸田 大貴",
-     "number": "19",
-     "position": "FW",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 10,
-     "starts": 2,
-     "goals": 5,
-     "first": "2026-04-25",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "19"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       false,
-       1
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       1
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       1
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       1
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       1
-      ]
-     ],
-     "now": true,
-     "pid": "8190"
+     "now": null,
+     "pid": "342"
     },
     {
      "name": "浅川 海音",
@@ -223889,11 +228517,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1258",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Asakawa Umito"
+     "now": null,
+     "pid": "1258"
     },
     {
      "name": "渡辺 修一",
@@ -224002,26 +228627,23 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "355",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Watanabe Shuichi"
+     "now": null,
+     "pid": "355"
     },
     {
-     "name": "山中 惇生",
-     "number": "20",
-     "position": "MF",
+     "name": "太田 真斗良",
+     "number": "30",
+     "position": "FB",
      "seasons": [
       "2026"
      ],
      "apps": 10,
-     "starts": 9,
+     "starts": 6,
      "goals": 0,
      "first": "2026-04-25",
-     "last": "2026-12-19",
+     "last": "2026-10-18",
      "numbers": {
-      "2026": "20"
+      "2026": "30"
      },
      "log": [
       [
@@ -224030,24 +228652,24 @@
        "A",
        2,
        3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
        false,
        0
       ],
       [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
        2,
-       6,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
        true,
        0
       ],
@@ -224070,6 +228692,24 @@
        0
       ],
       [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       true,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       true,
+       0
+      ],
+      [
        "2026-05-31",
        "Selrio島根",
        "A",
@@ -224084,39 +228724,131 @@
        "N",
        3,
        2,
-       true,
+       false,
        0
       ],
       [
-       "2026-12-12",
-       "BlueSticks SHIGA",
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
        "N",
+       3,
        2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
+       false,
        0
       ]
      ],
-     "now": true,
-     "pid": "2294"
+     "now": null,
+     "pid": "2302"
+    },
+    {
+     "name": "山田 皇駕",
+     "number": "35",
+     "position": "MF",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 10,
+     "starts": 0,
+     "goals": 0,
+     "first": "2026-05-09",
+     "last": "2026-05-31",
+     "numbers": {
+      "2026": "35"
+     },
+     "log": [
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-30",
+       "BlueSticks SHIGA",
+       "N",
+       2,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "11695"
     },
     {
      "name": "福田 洸輔",
@@ -224229,121 +228961,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "2336",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Kosuke Fukuda"
-    },
-    {
-     "name": "野村 将汰",
-     "number": "4",
-     "position": "MF",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 10,
-     "starts": 7,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "4"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "1475"
+     "now": null,
+     "pid": "2336"
     },
     {
      "name": "渡邉 修一",
@@ -224445,314 +229064,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "355",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Watanabe Shuichi"
-    },
-    {
-     "name": "山田 星碧",
-     "number": "13",
-     "position": "FW",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 9,
-     "starts": 7,
-     "goals": 2,
-     "first": "2026-04-25",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "13"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       1
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       1
-      ]
-     ],
-     "now": true,
-     "pid": "8015"
-    },
-    {
-     "name": "中西 和輝",
-     "number": "31",
-     "position": "FB",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 9,
-     "starts": 6,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "31"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "8189"
-    },
-    {
-     "name": "野村 健大郎",
-     "number": "2",
-     "position": "FB",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 9,
-     "starts": 8,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "2"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       true,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       true,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "5133"
+     "now": null,
+     "pid": "355"
     },
     {
      "name": "為国 龍次",
@@ -224843,11 +229156,192 @@
        2
       ]
      ],
-     "now": false,
-     "pid": "300",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Tamekuni Ryuji"
+     "now": null,
+     "pid": "300"
+    },
+    {
+     "name": "北村 壮平",
+     "number": "28",
+     "position": "GK",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 8,
+     "starts": 2,
+     "goals": 0,
+     "first": "2026-04-25",
+     "last": "2026-10-18",
+     "numbers": {
+      "2026": "28"
+     },
+     "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
+       1,
+       4,
+       false,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-05-24",
+       "GIFU ASAHI BLUE DEVILS",
+       "A",
+       0,
+       3,
+       true,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ],
+      [
+       "2026-10-18",
+       "山梨学院OCTOBER EAGLES",
+       "N",
+       3,
+       2,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "2304"
+    },
+    {
+     "name": "永宮 幸樹",
+     "number": "38",
+     "position": "GK",
+     "seasons": [
+      "2026"
+     ],
+     "apps": 8,
+     "starts": 0,
+     "goals": 0,
+     "first": "2026-05-10",
+     "last": "2026-12-19",
+     "numbers": {
+      "2026": "38"
+     },
+     "log": [
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-05-31",
+       "Selrio島根",
+       "A",
+       3,
+       5,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ],
+      [
+       "2026-12-19",
+       "小矢部RED OX",
+       "H",
+       8,
+       1,
+       false,
+       0
+      ]
+     ],
+     "now": null,
+     "pid": "8017"
     },
     {
      "name": "中上 裕規",
@@ -224931,11 +229425,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1235",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Nakagami Hiroki"
+     "now": null,
+     "pid": "1235"
     },
     {
      "name": "前田 隆昭",
@@ -225019,85 +229510,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "338",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Maeda Takaaki"
-    },
-    {
-     "name": "佐伯 昂大",
-     "number": "23",
-     "position": "FW",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 6,
-     "starts": 4,
-     "goals": 3,
-     "first": "2026-05-30",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "23"
-     },
-     "log": [
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       1
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ],
-      [
-       "2026-12-12",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       0,
-       true,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       1
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       true,
-       1
-      ]
-     ],
-     "now": true,
-     "pid": "2293"
+     "now": null,
+     "pid": "338"
     },
     {
      "name": "吉田 晴航",
@@ -225170,99 +229584,34 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "10284"
     },
     {
-     "name": "戸田 貴仁",
-     "number": "29",
-     "position": "FB",
+     "name": "伊藤 稜峨",
+     "number": "39",
+     "position": "MF",
      "seasons": [
       "2026"
      ],
      "apps": 6,
-     "starts": 0,
-     "goals": 0,
-     "first": "2026-05-09",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "29"
-     },
-     "log": [
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "1476"
-    },
-    {
-     "name": "谷澤 颯希",
-     "number": "33",
-     "position": "FB",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 6,
-     "starts": 1,
+     "starts": 4,
      "goals": 0,
      "first": "2026-04-25",
-     "last": "2026-10-18",
+     "last": "2026-05-10",
      "numbers": {
-      "2026": "33"
+      "2026": "39"
      },
      "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
       [
        "2026-04-25",
        "立命館ホリーズ",
@@ -225278,48 +229627,39 @@
        "H",
        1,
        4,
-       false,
+       true,
        0
       ],
       [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
+       "2026-05-09",
+       "LIEBE栃木",
+       "H",
        1,
-       false,
+       4,
+       true,
        0
       ],
       [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
        2,
+       6,
+       true,
+       0
+      ],
+      [
+       "2026-05-10",
+       "アルカディア奈良",
+       "H",
+       2,
+       6,
        true,
        0
       ]
      ],
-     "now": true,
-     "pid": "8014"
+     "now": null,
+     "pid": "5124"
     },
     {
      "name": "宮越 大輔",
@@ -225385,270 +229725,34 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1103",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Miyakoshi Daisuke"
+     "now": null,
+     "pid": "1103"
     },
     {
-     "name": "太田 真斗良",
-     "number": "30",
+     "name": "矢田 佑斗",
+     "number": "34",
      "position": "FB",
      "seasons": [
       "2026"
      ],
-     "apps": 5,
-     "starts": 3,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-10-18",
-     "numbers": {
-      "2026": "30"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       true,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "2302"
-    },
-    {
-     "name": "山田 皇駕",
-     "number": "35",
-     "position": "MF",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 5,
-     "starts": 0,
-     "goals": 0,
-     "first": "2026-05-09",
-     "last": "2026-05-31",
-     "numbers": {
-      "2026": "35"
-     },
-     "log": [
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       false,
-       0
-      ],
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-30",
-       "BlueSticks SHIGA",
-       "N",
-       2,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "11695"
-    },
-    {
-     "name": "北村 壮平",
-     "number": "28",
-     "position": "GK",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 4,
-     "starts": 1,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-10-18",
-     "numbers": {
-      "2026": "28"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       false,
-       0
-      ],
-      [
-       "2026-05-24",
-       "GIFU ASAHI BLUE DEVILS",
-       "A",
-       0,
-       3,
-       true,
-       0
-      ],
-      [
-       "2026-10-18",
-       "山梨学院OCTOBER EAGLES",
-       "N",
-       3,
-       2,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "2304"
-    },
-    {
-     "name": "永宮 幸樹",
-     "number": "38",
-     "position": "GK",
-     "seasons": [
-      "2026"
-     ],
      "apps": 4,
      "starts": 0,
-     "goals": 0,
-     "first": "2026-05-10",
-     "last": "2026-12-19",
-     "numbers": {
-      "2026": "38"
-     },
-     "log": [
-      [
-       "2026-05-10",
-       "アルカディア奈良",
-       "H",
-       2,
-       6,
-       false,
-       0
-      ],
-      [
-       "2026-05-31",
-       "Selrio島根",
-       "A",
-       3,
-       5,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ],
-      [
-       "2026-12-19",
-       "小矢部RED OX",
-       "H",
-       8,
-       1,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "8017"
-    },
-    {
-     "name": "伊藤 稜峨",
-     "number": "39",
-     "position": "MF",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 3,
-     "starts": 2,
      "goals": 0,
      "first": "2026-04-25",
      "last": "2026-05-10",
      "numbers": {
-      "2026": "39"
+      "2026": "34"
      },
      "log": [
+      [
+       "2026-04-25",
+       "立命館ホリーズ",
+       "A",
+       2,
+       3,
+       false,
+       0
+      ],
       [
        "2026-04-25",
        "立命館ホリーズ",
@@ -225664,21 +229768,21 @@
        "H",
        1,
        4,
-       true,
+       false,
        0
       ],
       [
-       "2026-05-10",
-       "アルカディア奈良",
+       "2026-05-09",
+       "LIEBE栃木",
        "H",
-       2,
-       6,
-       true,
+       1,
+       4,
+       false,
        0
       ]
      ],
-     "now": true,
-     "pid": "5124"
+     "now": null,
+     "pid": "5119"
     },
     {
      "name": "芝田 悠揮",
@@ -225726,11 +229830,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "5123",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Shibata Yuki"
+     "now": null,
+     "pid": "5123"
     },
     {
      "name": "瀧 雅史",
@@ -225769,49 +229870,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1361",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Taki Masasi"
-    },
-    {
-     "name": "矢田 佑斗",
-     "number": "34",
-     "position": "FB",
-     "seasons": [
-      "2026"
-     ],
-     "apps": 2,
-     "starts": 0,
-     "goals": 0,
-     "first": "2026-04-25",
-     "last": "2026-05-10",
-     "numbers": {
-      "2026": "34"
-     },
-     "log": [
-      [
-       "2026-04-25",
-       "立命館ホリーズ",
-       "A",
-       2,
-       3,
-       false,
-       0
-      ],
-      [
-       "2026-05-09",
-       "LIEBE栃木",
-       "H",
-       1,
-       4,
-       false,
-       0
-      ]
-     ],
-     "now": true,
-     "pid": "5119"
+     "now": null,
+     "pid": "1361"
     },
     {
      "name": "野村 烈瑠",
@@ -225848,11 +229908,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1055",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Nomura Takeru"
+     "now": null,
+     "pid": "1055"
     },
     {
      "name": "高松 雄飛",
@@ -225889,11 +229946,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1257",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Takamatsu Yuhi"
+     "now": null,
+     "pid": "1257"
     },
     {
      "name": "吉田 敬以",
@@ -225921,11 +229975,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "5120",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Yoshida Kei"
+     "now": null,
+     "pid": "5120"
     },
     {
      "name": "宮川 直輝",
@@ -225953,11 +230004,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "8019",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Miyagawa Naoki"
+     "now": null,
+     "pid": "8019"
     },
     {
      "name": "小林 宏至",
@@ -225985,11 +230033,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "8020",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Kobayashi Hiroyuki"
+     "now": null,
+     "pid": "8020"
     },
     {
      "name": "松山 洋輔",
@@ -226017,11 +230062,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1365",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Matsuyama Yosuke"
+     "now": null,
+     "pid": "1365"
     },
     {
      "name": "渡部 魁斗",
@@ -226049,7 +230091,7 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "1234"
     },
     {
@@ -226078,11 +230120,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "7986",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Ishida Yuma"
+     "now": null,
+     "pid": "7986"
     },
     {
      "name": "関野 尚輝",
@@ -226110,7 +230149,7 @@
        0
       ]
      ],
-     "now": true,
+     "now": null,
      "pid": "1363"
     },
     {
@@ -226139,11 +230178,8 @@
        0
       ]
      ],
-     "now": false,
-     "pid": "1259",
-     "now_team": "",
-     "now_checked": "2026-12-25",
-     "reading": "Komano Takumi"
+     "now": null,
+     "pid": "1259"
     },
     {
      "name": "谷口 裕人",
@@ -226160,7 +230196,7 @@
      "numbers": {
       "2024": "38"
      },
-     "now": true,
+     "now": null,
      "pid": "879"
     }
    ],
