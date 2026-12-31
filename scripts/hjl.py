@@ -148,6 +148,16 @@ def team_url(year: int) -> str:
     return f"{HJL}/teams?teamID={TEAM_ID}&teamYear={year}"
 
 
+def latest_roster(fetch, year: int, team_id: str = TEAM_ID):
+    """その年の選手の一覧。まだ載っていなければ(年明けから新しい年の一覧が出るまで)、前の年の一覧を使う。
+    fetch はページを読む関数。読めなかったときは、そのままエラーにする"""
+    for y in (year, year - 1):
+        rows = roster(fetch(f"{HJL}/teams?teamID={team_id}&teamYear={y}"))
+        if rows:
+            return rows
+    return []
+
+
 def match_url(mid) -> str:
     return f"{HJL}/match_detail/?matchID={mid}"
 

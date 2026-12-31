@@ -37,6 +37,9 @@ VERSION = 5
 PHOTO_RULE = 2
 # ブローウィンズの試合ごとの記録に細かい成績(シュート成功数・スティールなど)を足したとき、1回だけ作り直す
 LOG_RULE = 2
+# ヴェルコスタのまとめ方の版。上げると、今日作り終えていても1回だけ作り直す
+# 1: 同じ試合は1回だけ数える・新しい年の選手の一覧がまだ無いときは前の年の一覧を使う(2027/01/01)
+VERCOSTA_RULE = 1
 # 元所属の選手のアルファベットの読み(reading)を入れ始めた(この版の前に今日の分を作っていても、1回だけ作り直す)
 READING_RULE = 1
 
@@ -296,6 +299,8 @@ def vercosta_matches(fetch, old_matches):
             done_years.add(str(year))  # 読めなかった年は前回の分を残す
             continue
         rows += [r for r in hjl.schedule(page) if r["mid"] and r["my"] is not None and r["opp"] is not None]
+    # 同じ試合は1回だけ数える(年明けは「今年」のページにも前の年の日程が載っている。入替戦はD1とD2の両方の表に載る)
+    rows = list({r["mid"]: r for r in reversed(rows)}.values())[::-1]
     years = {r["date"][:4] for r in rows}
     # 読み直さなかった年・読めなかった年の試合は前回の内容を残す
     out = [m for m in old_matches or [] if m.get("date", "")[:4] not in years]
@@ -345,6 +350,8 @@ def vercosta_matches(fetch, old_matches):
                            for p in players]
             m["periods"] = g.get("periods") or []
         out.append(m)
+    # 前回までのデータに同じ試合が重なって残っていても、1つにする
+    out = list({m.get("code") or (m["date"], m.get("time", ""), m.get("opp", "")): m for m in reversed(out)}.values())[::-1]
     out.sort(key=lambda x: (x["date"], x.get("time", "")))
     print(f"[過去の記録] ヴェルコスタ: {len(out)}試合(今回読んだ試合詳細のページ{read}件"
           + (f"・読み直さなかった年 {sorted(done_years)}" if done_years else "") + ("・残りは次回" if pending else "") + ")")
@@ -1024,7 +1031,7 @@ def vercosta_players_now(fetch, players, old_players=None, recheck_days=7):
         if tid == hjl.TEAM_ID:
             continue
         try:
-            rows = hjl.roster(fetch(f"{hjl.HJL}/teams?teamID={tid}&teamYear={today.year}"))
+            rows = hjl.latest_roster(fetch, today.year, tid)
         except Exception as e:
             failed += 1
             print(f"[WARN] 過去の記録: ホッケージャパンリーグの {tname} の選手の一覧を読めませんでした {e!r}")
@@ -1912,8 +1919,9 @@ def build(fetch, post_json, old, current=None):
     photo_rule_old = old.get("photo_rule") != PHOTO_RULE
     log_rule_old = old.get("log_rule") != LOG_RULE
     reading_rule_old = old.get("reading_rule") != READING_RULE
+    vercosta_rule_old = old.get("vercosta_rule") != VERCOSTA_RULE
     if old.get("date") == today and old.get("v") == VERSION and not old.get("pending") and not manual_missing \
-            and not vercosta_missing and not others_missing and not photo_rule_old and not log_rule_old and not reading_rule_old:
+            and not vercosta_missing and not others_missing and not photo_rule_old and not log_rule_old and not reading_rule_old and not vercosta_rule_old:
         return None
     teams = dict(old.get("teams") or {}) if old.get("v") == VERSION else {}
     old_teams = dict(old.get("teams") or {})
@@ -1950,7 +1958,7 @@ def build(fetch, post_json, old, current=None):
             # いまの選手(チーム・選手のページの一覧)。読めなければ、いまもいるかどうかは分からないままにする
             now_keys = cur_keys.get("VERCOSTA")
             try:
-                now_keys = {name_key(p["name"]) for p in hjl.roster(fetch(hjl.team_url(int(today[:4]))))} or now_keys
+                now_keys = {name_key(p["name"]) for p in hjl.latest_roster(fetch, int(today[:4]))} or now_keys
             except Exception as e:
                 print(f"[WARN] 過去の記録: ヴェルコスタの選手の一覧の取得に失敗 {e!r}")
             players = vercosta_players(got, now_keys)
@@ -2101,4 +2109,5 @@ def build(fetch, post_json, old, current=None):
             teams[key] = val
     former_readings(teams)
     return {"date": today, "v": VERSION, "pending": pending, "photo_rule": PHOTO_RULE, "log_rule": LOG_RULE, "reading_rule": READING_RULE,
+            "vercosta_rule": VERCOSTA_RULE,
             "updated_at": datetime.now(timezone.utc).isoformat(), "teams": teams}
