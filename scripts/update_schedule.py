@@ -130,10 +130,12 @@ def season_start_year(start_month: int) -> int:
 #   2026年10月ごろから:「HOME レギュラーシーズン 福井 12/19 (土) 15:05 location_on 会場 岐阜 sports_basketball 試合情報」
 #   2026年12月から:日付が「01/20」のように0付き(\d{1,2} で読める)。終わった試合・試合中は
 #   「HOME 12/20 (日) 12:05 レギュラーシーズン 福井 81 - 59 …」の並びで、この形には合わない(もう入っている試合なので読まなくてよい)
-# の両方に対応する(「福井」が1つでも2つでもよく、相手の名前の後は同じ名前か「sports_basketball」)
+#   2026/12/24から:アウェイの試合は左右が入れかわり「AWAY レギュラーシーズン 鹿児島 01/20 (水) 19:05 location_on 会場 福井 …」
+# のどれにも対応する(チームの名前は1つでも2つでもよく、右のチームの名前の後は同じ名前か「sports_basketball」。
+# 「福井」でないほうを相手にする)
 BW_PATTERN = re.compile(
-    r"(HOME|AWAY)\s+(\S+)\s+(?:福井\s+)+(\d{1,2})/(\d{1,2})\s*\(([月火水木金土日])\)\s*"
-    r"(\S+)?\s*location_on\s+(.+?)\s+(\S+)\s+(?:\8(?=\s|$)|sports_basketball)"
+    r"(HOME|AWAY)\s+(\S+)\s+(\S+)\s+(?:\3\s+)?(\d{1,2})/(\d{1,2})\s*\(([月火水木金土日])\)\s*"
+    r"(\S+)?\s*location_on\s+(.+?)\s+(\S+)\s+(?:\9(?=\s|$)|sports_basketball)"
 )
 
 
@@ -160,7 +162,11 @@ def scrape_blowinds():
             pages_ok += 1
             joined = " ".join(html_to_lines(page))
             for mt in BW_PATTERN.finditer(joined):
-                home_away, kind, mo, d, _dow, time, venue, opp = mt.groups()
+                home_away, kind, left, mo, d, _dow, time, venue, right = mt.groups()
+                if "福井" not in (left, right):
+                    print(f"[WARN] BW: {mo}/{d} の試合は、どちらが福井か分からないので読み飛ばします({left} - {right})")
+                    continue
+                opp = right if left == "福井" else left
                 if "プレシーズン" in kind:
                     continue
                 mo, d = int(mo), int(d)

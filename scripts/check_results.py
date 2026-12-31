@@ -574,7 +574,8 @@ def main():
         pages = [safe_fetch("BW", BLOWINDS_URL)]
         months = sorted({(dt.year, dt.month) for g, dt in pending if g.get("team", "blowinds") == "blowinds"})
         for y, m in months[-3:]:
-            pages.append(safe_fetch("BW", BLOWINDS_LIST_URL.format(year=y, month=m)))
+            # 一覧の year はシーズンが始まった年(2027年1月 → year=2026。update_schedule.py の bw_list_year と同じ)
+            pages.append(safe_fetch("BW", BLOWINDS_LIST_URL.format(year=y if m >= 7 else y - 1, month=m)))
         bw_page = blowinds_text(pages) or None
     bleague_page = safe_fetch("BLEAGUE", BLEAGUE_RECORD_URL) if "blowinds" in teams else None
     bleague = parse_bleague_record(bleague_page)
