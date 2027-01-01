@@ -2,7 +2,7 @@
   "BLOWINDS": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=2891&tab=1",
-    "updated_at": "2027-01-01T18:42:35.165087+00:00",
+    "updated_at": "2027-01-01T19:04:08.730382+00:00",
     "players": [
       {
         "number": "1",
@@ -4948,7 +4948,7 @@
   "BLOWINDS_OPP": {
     "season": "2026-27",
     "source_url": "https://www.bleague.jp/club_detail/?TeamID=725&tab=1",
-    "updated_at": "2027-01-01T18:42:36.374510+00:00",
+    "updated_at": "2027-01-01T19:04:44.699015+00:00",
     "players": [
       {
         "number": "0",
@@ -4972,6 +4972,27 @@
         "ftm": "24",
         "fta": "25",
         "game_log": [
+          {
+            "date": "2027-01-01",
+            "opp": "神戸",
+            "ha": "A",
+            "wl": "W",
+            "start": false,
+            "min": "14:43",
+            "pts": "9",
+            "fgm": "3",
+            "fga": "6",
+            "tpm": "3",
+            "tpa": "5",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "2",
+            "ast": "1",
+            "stl": "0",
+            "blk": "0",
+            "tov": "2",
+            "eff": "3"
+          },
           {
             "date": "2026-12-30",
             "opp": "川崎",
@@ -5055,27 +5076,6 @@
             "blk": "0",
             "tov": "1",
             "eff": "14"
-          },
-          {
-            "date": "2026-12-19",
-            "opp": "愛媛",
-            "ha": "H",
-            "wl": "L",
-            "start": false,
-            "min": "11:13",
-            "pts": "2",
-            "fgm": "1",
-            "fga": "4",
-            "tpm": "0",
-            "tpa": "1",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "0",
-            "ast": "0",
-            "stl": "0",
-            "blk": "0",
-            "tov": "0",
-            "eff": "0"
           }
         ],
         "url": "https://www.bleague.jp/roster_detail/?PlayerID=8712",
@@ -7919,6 +7919,27 @@
         },
         "log": [
           {
+            "date": "2027-01-01",
+            "opp": "神戸",
+            "ha": "A",
+            "wl": "W",
+            "start": false,
+            "min": "14:43",
+            "pts": "9",
+            "fgm": "3",
+            "fga": "6",
+            "tpm": "3",
+            "tpa": "5",
+            "ftm": "0",
+            "fta": "0",
+            "reb": "2",
+            "ast": "1",
+            "stl": "0",
+            "blk": "0",
+            "tov": "2",
+            "eff": "3"
+          },
+          {
             "date": "2026-12-30",
             "opp": "川崎",
             "ha": "H",
@@ -8001,27 +8022,6 @@
             "blk": "0",
             "tov": "1",
             "eff": "14"
-          },
-          {
-            "date": "2026-12-19",
-            "opp": "愛媛",
-            "ha": "H",
-            "wl": "L",
-            "start": false,
-            "min": "11:13",
-            "pts": "2",
-            "fgm": "1",
-            "fga": "4",
-            "tpm": "0",
-            "tpa": "1",
-            "ftm": "0",
-            "fta": "0",
-            "reb": "0",
-            "ast": "0",
-            "stl": "0",
-            "blk": "0",
-            "tov": "0",
-            "eff": "0"
           }
         ]
       }
