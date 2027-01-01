@@ -1,5 +1,43 @@
 [
   {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51890",
+    "team": "BLOWINDS",
+    "title": "【第16節】12/19(土)、20(日)vs 岐阜スゥープス 戦 企画席およびオプション販売について",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51890",
+    "published": "2026-11-17T09:00:00+09:00",
+    "detected_at": "2026-11-17T01:01:28.516791+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB_INFORMATION.jpg"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51889",
+    "team": "BLOWINDS",
+    "title": "【第16節】12/19（土）、20（日）vs 岐阜スゥープス戦 「はじめて応援キット」オプション販売決定のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51889",
+    "published": "2026-11-17T09:00:00+09:00",
+    "detected_at": "2026-11-17T01:01:28.516791+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/img/bg-game-header.png"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=51891",
+    "team": "BLOWINDS",
+    "title": "#10 ヒシグバータル・オーギル 選手 モンゴル代表選出のお知らせ",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=51891",
+    "published": "2026-11-17T09:00:00+09:00",
+    "detected_at": "2026-11-17T10:21:20.631639+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/common/%2310_2025-26_sam.jpg"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:15529134577581592262",
+    "team": "BLOWINDS",
+    "title": "「福井ブローウィンズ 無料招待」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA%2520%25E7%2584%25A1%25E6%2596%2599%25E6%258B%259B%25E5%25BE%2585%26mtype%3Dimage&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1ULNtH2eR762pCsm_irMBi",
+    "published": "2026-11-16T23:46:34Z",
+    "detected_at": "2026-11-17T03:21:17.021670+00:00"
+  },
+  {
     "id": "tag:google.com,2013:googlealerts/feed:6012069571307257462",
     "team": "RAC",
     "title": "「#福井丸岡RUCK」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
