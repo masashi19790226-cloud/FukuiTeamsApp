@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T00:41:39.971677+00:00",
- "cursor": 144,
+ "updated_at": "2027-01-01T01:01:20.320097+00:00",
+ "cursor": 7,
  "players": {
   "BLOWINDS|チョンディーブラウンジュニア": [
    {
@@ -68,6 +68,13 @@
    }
   ],
   "BLOWINDS|デヴィンウィリアムズ": [
+   {
+    "title": "ウィリアムズが退団 ブローウィンズ",
+    "link": "https://www.fukuishimbun.co.jp/articles/-/2785636",
+    "published": "2026-12-31T16:00:00+00:00",
+    "source": "福井新聞ONLINE",
+    "detected_at": "2027-01-01T01:01:20.320097+00:00"
+   },
    {
     "title": "横浜ビー・コルセアーズがアイザイア・リバースのインジュアリー ...",
     "link": "https://news.yahoo.co.jp/articles/eef0190a932595424d949d34a5443f3887032b88",

@@ -16,14 +16,6 @@
     "detected_at": "2026-11-17T05:21:13.413869+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:10368211991347989057",
-    "team": "UNITED",
-    "title": "「#福井ユナイテッドfc」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fei%3DUTF-8%26p%3D%2523%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%25A6%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2586%25E3%2583%2583%25E3%2583%2589fc%26mtype%3Dimage&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw1_NvY5zRwDEnvjQrT3w0Sh",
-    "published": "2026-11-17T00:59:04Z",
-    "detected_at": "2026-11-17T05:41:13.044581+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:9020052702150537774",
     "team": "RAC",
     "title": "【おじゃスポ】ユナイテッドJFL昇格ならず 1次ラウンド敗退 丸岡RUCK先制も浦安に逆転負け ...",
@@ -7419,5 +7411,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D52010&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2Exb4NxM1zIo-syb5dCP7e",
     "published": "2026-12-31T23:21:08Z",
     "detected_at": "2026-12-31T23:41:08.928821+00:00"
+  },
+  {
+    "id": "official-news:https://www.fukuiblowinds.com/news/detail/id=52010",
+    "team": "BLOWINDS",
+    "title": "2027年 新年のご挨拶",
+    "link": "https://www.fukuiblowinds.com/news/detail/id=52010",
+    "published": "2027-01-01T09:00:00+09:00",
+    "detected_at": "2027-01-01T01:01:22.195464+00:00",
+    "source": "ブローウィンズ公式",
+    "image": "https://www.fukuiblowinds.com/files/user/NEW%20YEAR.jpg"
   }
 ]
