@@ -24,14 +24,6 @@
     "detected_at": "2026-11-18T13:01:11.500649+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:8606394708750904247",
-    "team": "BLOWINDS",
-    "title": "【レポート】ハピラインふくいコラボイベント「福井ブローウィンズ列車」を実施しました！",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fukuiblowinds.com/news/detail/id%3D51888&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw22MJ2nDQ2QF7UVO0JoS40C",
-    "published": "2026-11-18T07:16:57Z",
-    "detected_at": "2026-11-18T13:01:11.500711+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:9843895953352149562",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ創設3年目の経済効果は43.9億円 昨季から9億円増加 来場者数がBプレミア ...",
@@ -7271,5 +7263,13 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search%3Fp%3D%2523%25E5%2585%2583%25E7%25A6%258F%25E4%25BA%2595%25E3%2583%2596%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25BA&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw09XSpEPSYBYdyO5GrTwI41",
     "published": "2027-01-01T06:59:03Z",
     "detected_at": "2027-01-02T06:21:06.394662+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:14416102722169813086",
+    "team": "BLOWINDS",
+    "title": "第19節 新潟アルビレックスBBvs福井ブローウィンズ 1/23 [B.ONE] - 動画配信 - U-NEXT",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://video.unext.jp/livedetail/LIV0000018185&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1FmyJ1EsyMVANZY9Su73Qu",
+    "published": "2027-01-02T04:56:04Z",
+    "detected_at": "2027-01-02T07:21:06.269973+00:00"
   }
 ]
