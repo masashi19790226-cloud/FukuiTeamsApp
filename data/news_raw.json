@@ -8,14 +8,6 @@
     "detected_at": "2026-11-18T04:41:12.926692+00:00"
   },
   {
-    "id": "tag:google.com,2013:googlealerts/feed:341723041726903421",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズ - 敦賀市",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.city.tsuruga.lg.jp/uploaded/attachment/16010.pdf&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2Ob0CVXe2zTecHDutWrhTa",
-    "published": "2026-11-18T00:36:18Z",
-    "detected_at": "2026-11-18T04:41:12.926721+00:00"
-  },
-  {
     "id": "bing:https://www.fnn.jp/articles/-/1155046",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ創設3年目の経済効果は43.9億円 昨季から9億円 ...",
@@ -7307,5 +7299,21 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://spaia.jp/basketball/bleague/b1/game-detail%3Fgame_id%3D507545&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw2guXwk9rOlG6thS-xXKzPW",
     "published": "2027-01-01T07:59:28Z",
     "detected_at": "2027-01-01T18:01:05.602910+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:18240189808467749242",
+    "team": "BLOWINDS",
+    "title": "【速報】福井ブローウィンズvs新潟アルビレックスBB B.ONE 4/4 バスケットボール 2027年4月4日",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://web.playerapp.tokyo/live/196870&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw1IxVqBBOsvqM0fDGnBP9O7",
+    "published": "2027-01-01T10:48:01Z",
+    "detected_at": "2027-01-02T00:41:08.415222+00:00"
+  },
+  {
+    "id": "tag:google.com,2013:googlealerts/feed:18143474214122745797",
+    "team": "BLOWINDS",
+    "title": "福井ブローウィンズのトライアウト・セレクション（福井県） | みんなのバスケ情報局",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://basketball.awesome-linus.com/accounts/fukui-blowinds&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0ehjSxn6JQdM3dRrYda05Y",
+    "published": "2027-01-01T03:11:29Z",
+    "detected_at": "2027-01-02T00:41:08.415251+00:00"
   }
 ]
