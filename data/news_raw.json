@@ -7239,5 +7239,15 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://search.yahoo.co.jp/realtime/search/interest/theme/035216a3115d71042033%3FtweetId%3D2139150954767561078%26ifr%3Dtl_inttw%26rkf%3D1&ct=ga&cd=CAIyGjIwMjUyYmU1N2VmNTdlY2I6Y29tOmphOlVT&usg=AOvVaw0Hod64dv9gMF4qsmoY7Dvf",
     "published": "2027-01-02T07:55:50Z",
     "detected_at": "2027-01-02T08:21:07.284009+00:00"
+  },
+  {
+    "id": "bing:https://www.chunichi.co.jp/article/1360893",
+    "team": "BLOWINDS",
+    "title": "ウィリアムズ退団ブローウィンズ",
+    "link": "https://www.chunichi.co.jp/article/1360893",
+    "published": "2026-12-31T12:05:00+00:00",
+    "source": "中日新聞Web",
+    "image": "https://www.bing.com/th?id=ONUT.QFGOTuYGqh4op6S3WYCG9g&pid=News&w=160&h=160&c=7",
+    "detected_at": "2027-01-02T12:21:08.662086+00:00"
   }
 ]
