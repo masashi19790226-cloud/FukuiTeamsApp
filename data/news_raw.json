@@ -60,16 +60,6 @@
     "detected_at": "2026-11-18T13:01:11.500711+00:00"
   },
   {
-    "id": "bing:https://news.yahoo.co.jp/articles/5b51f5cd2289f5914d607842020fd60acd8c7738",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの昨シーズンの経済波及効果は過去最高の43.9億 ...",
-    "link": "https://news.yahoo.co.jp/articles/5b51f5cd2289f5914d607842020fd60acd8c7738",
-    "published": "2026-11-18T03:21:00+00:00",
-    "source": "Yahoo!ニュース",
-    "image": "https://www.bing.com/th?id=ONUT.bZ_jmde_9IaED2qP41GDJw&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-18T14:21:21.642563+00:00"
-  },
-  {
     "id": "tag:google.com,2013:googlealerts/feed:9843895953352149562",
     "team": "BLOWINDS",
     "title": "福井ブローウィンズ創設3年目の経済効果は43.9億円 昨季から9億円増加 来場者数がBプレミア ...",
@@ -100,16 +90,6 @@
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/fkiutd_official/status/2122991734099705988&ct=ga&cd=CAIyGjM5ODkzMzVkMGRkMjgyYTI6Y29tOmphOlVT&usg=AOvVaw3lcuKsnKcsyoyZlTcXRaTE",
     "published": "2026-11-18T10:02:46Z",
     "detected_at": "2026-11-18T16:39:17.006740+00:00"
-  },
-  {
-    "id": "bing:https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026111807311997",
-    "team": "BLOWINDS",
-    "title": "福井ブローウィンズの昨シーズンの経済波及効果は過去最高の43.9億 ...",
-    "link": "https://topics.smt.docomo.ne.jp/article/fbc/region/fbc-2026111807311997",
-    "published": "2026-11-18T03:21:00+00:00",
-    "source": "dメニューニュース",
-    "image": "https://www.bing.com/th?id=ONUT.9jNz_gTsx3cnjAAw-Wgd6w&pid=News&w=160&h=160&c=7",
-    "detected_at": "2026-11-18T18:21:14.847348+00:00"
   },
   {
     "id": "tag:google.com,2013:googlealerts/feed:6196173987146789174",
